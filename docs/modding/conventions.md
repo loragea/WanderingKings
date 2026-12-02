@@ -1,0 +1,47 @@
+# Scripting conventions
+
+This doc says how the mod's script is named, laid out and localized, and how it overrides the base game. It applies to every file the game loads from this repository.
+
+## The `wk_` prefix
+
+Every key the mod adds starts with `wk_`: bookmarks and bookmark groups, events and their namespaces, scripted effects and triggers, script values, modifiers, flags and variables, on_actions, localization keys, and new titles, cultures, faiths, dynasties and characters. A vanilla key the mod changes keeps its vanilla name.
+
+The prefix keeps the mod's keys apart from vanilla's and from other mods', so that a vanilla update cannot collide with them.
+
+## File names
+
+- A new file is named `wk_<subject>.txt` (or `.yml`, `.gui`, `.dds`), in the folder where the game reads its kind, for example `common/on_action/wk_game_start.txt`.
+- A file that carries a vanilla file's name replaces that file whole. The mod does this only on purpose, and every such file is listed below with its reason.
+- Files are UTF-8 with a byte-order mark, as vanilla's are, and indented with tabs.
+
+## Overriding vanilla
+
+Change as little of vanilla as works, so that game updates and DLC keep working. In order of preference:
+
+1. **Add, do not replace.** Most databases take new keys from any file. Title history from several files is added together, so a mod file can add a dated entry to a vanilla title without replacing vanilla's history file.
+2. **Hook in.** To add to a vanilla on_action, give it an `on_actions = { wk_... }` entry in a `wk_` file and put the effects in the mod's own on_action, as `common/on_action/_on_actions.info` describes.
+3. **Override one key.** Where a database lets a later definition of a key replace the earlier one, redefine only that key in a `wk_` file.
+4. **Override the file.** Only where none of the above can work. Copy into the mod only what it keeps, and say in the file why each kept part stays.
+
+The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla folders, including files a later update adds, which is wider than the mod needs so far.
+
+### Vanilla files the mod overrides whole
+
+| File | Content | Reason |
+| --- | --- | --- |
+| `common/on_action/game_start.txt` | empty | Vanilla's game-start setup is written for its own dates, characters and titles. An on_action holds only one effect block, so it cannot be trimmed from another file. The mod's setup is in `common/on_action/wk_game_start.txt`, which keeps the date-independent parts of vanilla's with the reason for each. |
+
+## Localization
+
+- English is written first and is the source for other languages.
+- Files are `localization/<language>/wk_<subject>_l_<language>.yml`, one file per subject.
+- Each file starts with a byte-order mark and the language line (`l_english:`), and each key is indented by one space.
+- A vanilla key the mod rewords goes in `localization/<language>/replace/`, in a `wk_` file, so that it wins over vanilla's.
+
+## Assets
+
+Vanilla images, icons and sounds are reused wherever they fit the period. A reused file is copied under the mod's own name when the game looks a file up by key, and the script that uses it says where it came from.
+
+## Validation
+
+The mod is checked with ck3-tiger. Where tiger lags behind the game and reports valid script, such as a token added in 1.21 that vanilla uses, the report is suppressed with a `# tiger-ignore(...)` comment as narrow as works (a key or text filter, a line or block before a whole file) that says why. A comment that follows the parentheses must not contain a comma.
