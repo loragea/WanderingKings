@@ -1,0 +1,4 @@
+﻿# Empty on purpose: overrides vanilla's file of the same name so that the 867,
+# 1066 and 1178 bookmarks do not appear. They would start vanilla's dates on the
+# mod's game-start setup, which no longer sets them up.
+# The mod's bookmarks are in wk_bookmarks.txt.

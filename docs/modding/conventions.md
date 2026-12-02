@@ -10,7 +10,7 @@ The prefix keeps the mod's keys apart from vanilla's and from other mods', so th
 
 ## File names
 
-- A new file is named `wk_<subject>.txt` (or `.yml`, `.gui`, `.dds`), in the folder where the game reads its kind, for example `common/on_action/wk_game_start.txt`.
+- A new file is named `wk_<subject>.txt` (or `.yml`, `.gui`, `.dds`), in the folder where the game reads its kind, for example `common/bookmarks/bookmarks/wk_bookmarks.txt`.
 - A file that carries a vanilla file's name replaces that file whole. The mod does this only on purpose, and every such file is listed below with its reason.
 - Files are UTF-8 with a byte-order mark, as vanilla's are, and indented with tabs.
 
@@ -30,11 +30,14 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 | File | Content | Reason |
 | --- | --- | --- |
 | `common/on_action/game_start.txt` | empty | Vanilla's game-start setup is written for its own dates, characters and titles. An on_action holds only one effect block, so it cannot be trimmed from another file. The mod's setup is in `common/on_action/wk_game_start.txt`, which keeps the date-independent parts of vanilla's with the reason for each. |
+| `common/bookmarks/bookmarks/00_bookmarks.txt` | empty | Hides the 867, 1066 and 1178 bookmarks, which would start vanilla dates on the mod's setup. |
+| `common/bookmarks/groups/00_bookmark_groups.txt` | empty | Hides the empty 867, 1066 and 1178 year groups. |
+| `common/bookmarks/challenge_characters/00_challenge_characters.txt` | empty | Hides the challenge characters, which start at vanilla dates. |
 
 ## Localization
 
 - English is written first and is the source for other languages.
-- Files are `localization/<language>/wk_<subject>_l_<language>.yml`, one file per subject.
+- Files are `localization/<language>/wk_<subject>_l_<language>.yml`, one file per subject, for example `localization/english/wk_bookmarks_l_english.yml`.
 - Each file starts with a byte-order mark and the language line (`l_english:`), and each key is indented by one space.
 - A vanilla key the mod rewords goes in `localization/<language>/replace/`, in a `wk_` file, so that it wins over vanilla's.
 

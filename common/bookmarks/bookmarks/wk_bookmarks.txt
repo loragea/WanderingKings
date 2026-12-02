@@ -1,0 +1,14 @@
+﻿# The mod's bookmarks. Vanilla's are hidden by the empty override of
+# 00_bookmarks.txt in this folder.
+
+# 1 January 373. No bookmark characters yet: the player picks any ruler on the
+# map. Characters, portraits and location images come with the 373 history.
+# The images in gfx/interface/bookmarks/ and gfx/interface/icons/bookmark_buttons/
+# are vanilla's Call of the Empire images, reused until the mod has its own.
+wk_bm_373 = {
+	start_date = 373.1.1
+	is_playable = yes
+	recommended = yes
+	group = wk_bm_group_373
+	weight = { value = 100 }
+}

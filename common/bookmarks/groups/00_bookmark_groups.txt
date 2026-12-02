@@ -1,0 +1,3 @@
+﻿# Empty on purpose: overrides vanilla's file of the same name, whose 867, 1066
+# and 1178 groups would otherwise show as empty years on the bookmark screen.
+# The mod's groups are in wk_bookmark_groups.txt.
