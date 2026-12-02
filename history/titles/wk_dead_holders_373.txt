@@ -1,0 +1,80 @@
+﻿# Vanilla title history that is wrong at the mod's start date.
+#
+# Vanilla history gives these titles a holder before 373 and no new holder
+# before that holder's death, so on 1 January 373 each would be held by a dead
+# character. The mod leaves each vacant from the holder's death, the date
+# vanilla's own character history gives. These entries are added to vanilla's
+# history for the same titles, not a replacement of it. They go when the mod
+# writes its own history for these titles.
+
+d_et_bordeaux = {
+	330.1.1 = { holder = 0 } # et_bordeaux_867_11 died
+}
+
+d_et_bourges = {
+	354.1.1 = { holder = 0 } # et_bourges_867_12 died
+}
+
+d_et_eauze = {
+	314.1.1 = { holder = 0 } # et_eauze_867_7 died
+}
+
+d_et_jerusalem = {
+	350.1.1 = { holder = 0 } # et_jerusalem_867_29 died
+}
+
+d_et_toledo = {
+	335.1.1 = { holder = 0 } # et_toledo_867_18 died
+}
+
+c_cangzhou = {
+	330.1.1 = { holder = 0 } # han_donghai_liu_14 died
+}
+
+c_hanzhou = {
+	246.1.1 = { holder = 0 } # han_lean_jiang_78 died
+}
+
+c_jiangning = {
+	370.1.1 = { holder = 0 } # han_lean_jiang_131 died
+}
+
+c_qingzhou = {
+	300.1.1 = { holder = 0 } # han_yang_taishan_29 died
+}
+
+c_xiangyang = {
+	278.12.27 = { holder = 0 } # han_yang_taishan_17 died
+}
+
+d_xinan = {
+	316.1.1 = { holder = 0 } # serbi_tuoba_10 died
+}
+
+e_minister_censor = {
+	220.1.1 = { holder = 0 } # han_xi_gaoping_1 died
+}
+
+e_minister_chancellor = {
+	339.9.18 = { holder = 0 } # han_wang_langya_16 died
+}
+
+e_minister_grand_marshal = {
+	350.1.1 = { holder = 0 } # han_yangzhai_chu_1 died
+}
+
+e_minister_of_personnel = {
+	300.1.1 = { holder = 0 } # han_hedong_liu_7 died
+}
+
+k_hebei = {
+	301.4.13 = { holder = 0 } # imperial_jin_3_9 died
+}
+
+k_baekje = {
+	298.9.1 = { holder = 0 } # korean_buyeo_56 died
+}
+
+k_champa = {
+	220.1.1 = { holder = 0 } # cham_antekings_01 died
+}
