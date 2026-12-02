@@ -15,7 +15,8 @@
 # regencies, house unity and legitimacy tweaks, cultural acceptance between
 # vanilla cultures, starting innovations for vanilla cultures, tributary setup,
 # special buildings, universities and regional crafts placed for medieval dates,
-# struggles, the HRE and Byzantine setups, adventurer camp purposes for named
+# struggles, the HRE setup, the Byzantine starting setups (Armenian vassals,
+# backwater counties, the Varangian Guard), adventurer camp purposes for named
 # characters, Japanese and Korean setup, Guelphs and Ghibellines, historical
 # merchant companies, monastic and military orders, the Hungarian migration rule,
 # the Ruler of Munster and Norman conquest rules, achievements, and debug
@@ -741,6 +742,295 @@ on_game_start = {
 			culture:ongud = { add_culture_tradition = tradition_steppe_tolerance }
 			culture:uyghur = { add_culture_tradition = tradition_steppe_tolerance }
 			#culture:turkish = { add_culture_tradition = tradition_horse_lords }
+		}
+
+		# Roads to Power: the counties that matter to the Roman empire titles, which
+		# fire the emperor and Roman restoration events. Holds at any date.
+		if = {
+			limit = { has_ep3_dlc_trigger = yes }
+			title:c_antiocheia = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_jerusalem = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_alexandria = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_abbadan = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_edessa = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_bari = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_siracusa = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_roma = { # Vaticano
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_roma_urbs = { # Roma
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_ravenna = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_tunis = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_tangiers = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_murcia = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_lombardia = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_trier = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_cumberland = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_northumberland = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_chandax = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_tourraine = {
+				set_important_location = {
+					title = title:e_byzantium
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					enter_realm_event = ep3_emperor_yearly.2000
+				}
+			}
+			title:c_byzantion = {
+				set_important_location = {
+					title = title:e_byzantium
+					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
+					enter_realm_event = roman_restoration.1200
+				}
+				set_important_location = {
+					title = title:h_roman_empire
+					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
+					enter_realm_event = roman_restoration.1200
+				}
+				set_important_location = {
+					title = title:h_eastern_roman_empire
+					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
+					enter_realm_event = roman_restoration.1200
+				}
+			}
 		}
 
 		# Khans of the Steppe: permafrost modifiers on the northern counties.
