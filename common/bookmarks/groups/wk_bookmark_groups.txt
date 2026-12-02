@@ -1,0 +1,6 @@
+﻿# The mod's bookmark groups, one per start year. Vanilla's are hidden by the
+# empty override of 00_bookmark_groups.txt in this folder.
+
+wk_bm_group_373 = {
+	default_start_date = 373.1.1
+}

@@ -1,0 +1,4 @@
+﻿# Empty on purpose: overrides vanilla's file of the same name, whose game-start
+# setup is written for 867, 1066 and 1178. An on_action can hold only one effect
+# block, so the setup cannot be trimmed from another file. The mod's own setup,
+# with the parts of vanilla's it keeps, is in wk_game_start.txt.

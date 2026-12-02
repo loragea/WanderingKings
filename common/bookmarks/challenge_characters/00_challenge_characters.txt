@@ -1,0 +1,2 @@
+﻿# Empty on purpose: overrides vanilla's file of the same name. Its challenge
+# characters start at 867, 1066 and 1178, which the mod does not set up.
