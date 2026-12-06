@@ -251,7 +251,8 @@ on_game_start = {
 			}
 		}
 
-		# Cathar: declared at the Council of Tours (1163) - block at 867 and 1066, leave 1178 convertible.
+		# Cathar: condemned at the Council of Tours (1163). Vanilla's date test
+		# holds at 373, so it is blocked.
 		if = {
 			limit = { game_start_date <= 1066.9.15 }
 			faith:cathar = {
@@ -261,7 +262,8 @@ on_game_start = {
 			}
 		}
 
-		# Bogomilist: condemned by the Synod of Constantinople (~1029) - block at 867 only.
+		# Bogomilist: condemned by the Synod of Constantinople (~1029). Vanilla's
+		# date test holds at 373, so it is blocked.
 		if = {
 			limit = { game_start_date <= 867.1.1 }
 			faith:bogomilist = {
@@ -2506,7 +2508,6 @@ on_game_start_after_lobby = {
 		}
 
 		# Elders and disciples, continued from the block above.
-		#elder/disciple setup (continued from above)
 		every_in_list = {
 			list = disciple
 			save_scope_as = disciple
