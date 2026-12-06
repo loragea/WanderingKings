@@ -7,21 +7,22 @@
 # here instead.
 #
 # What stays: blocks copied from vanilla 1.21.0.3 that work at any start date and
-# that the game's mechanics, DLC fallbacks or game rules rely on. Each one says
-# why it stays. Where a kept block was shortened, the comment says what was cut.
+# that the game's mechanics, DLC content, DLC fallbacks or game rules rely on.
+# Each one says why it stays. Where a kept block was shortened or adapted to
+# 373, the comment says what changed.
 #
 # What was dropped: everything tied to vanilla's 867, 1066 and 1178 starts or to
 # their characters and titles. That covers bookmark story setups, historical
 # regencies, house unity and legitimacy tweaks, cultural acceptance between
 # vanilla cultures, starting innovations for vanilla cultures, tributary setup,
-# special buildings, universities and regional crafts placed for medieval dates,
-# struggles, the HRE setup, the Byzantine starting setups (Armenian vassals,
-# backwater counties, the Varangian Guard), adventurer camp purposes for named
-# characters, Japanese and Korean setup, Guelphs and Ghibellines, historical
-# merchant companies, monastic and military orders, the Hungarian migration rule,
-# the Ruler of Munster and Norman conquest rules, achievements, and debug
-# portraits. The mod's own start setup (acceptance, regencies, modifiers and the
-# like) is added here as the 373 history is written.
+# regional crafts of medieval date, struggles, the HRE setup, the Byzantine
+# starting setups (Armenian vassals, backwater counties, the Varangian Guard),
+# adventurer camp purposes for named characters, Japanese and Korean setup,
+# Guelphs and Ghibellines, historical merchant companies, monastic and military
+# orders, the Hungarian migration rule, the Ruler of Munster and Norman conquest
+# rules, achievements, and debug portraits. The mod's own start setup
+# (acceptance, regencies, modifiers and the like) is added here as the 373
+# history is written.
 
 # ck3-tiger does not yet know these 1.21 script tokens, which vanilla uses
 # throughout; its reports about them are suppressed in this file only.
@@ -32,6 +33,7 @@
 # tiger-ignore(file, text="`any_trade_good_category`")
 # tiger-ignore(file, text="`is_governor`")
 # tiger-ignore(file, text="`add_special_district_slot`")
+# tiger-ignore(file, text="`add_special_district`")
 
 # Empty scope
 on_game_start = {
@@ -101,6 +103,99 @@ on_game_start = {
 					}
 				}
 			}
+		}
+
+		# Special buildings and natural wonders from the content packs, the Silk
+		# Road markets, then universities. They go before the holy-site block,
+		# which gives a fallback slot only where a barony has none.
+		# A building that stood in 373 is placed built; one that came later gets
+		# only its slot, so players can build it. Where the date could not be
+		# told, vanilla's built state is kept and the line says so.
+
+		# Content pack 3
+		if = {
+			limit = {
+				has_cp3_dlc_trigger = yes
+			}
+			title:b_barcelona.title_province = { add_special_district_slot = drassanes_01_district } # medieval shipyards
+			title:b_merv.title_province = { add_special_district_slot = kyz_kala_01_district } # Sasanian or later
+			title:b_cluny.title_province = { add_special_district_slot = cluny_abbey_01_district } # founded 910
+			title:b_york.title_province = { add_special_district = york_walls_01_district } # the walls of Roman Eboracum stood
+			title:b_damascus.title_province = { add_special_district_slot = damascus_mosque_01_district } # Umayyad, 8th century
+			title:b_lhasa.title_province = { add_special_district_slot = jokhang_01_district } # 7th century
+			title:b_schmalkalden.title_province = { add_special_district_slot = wartburg_01_district } # 11th century
+			title:b_lalibela.title_province = { add_special_district_slot = beta_giyorgis_01_district } # 12th-13th century
+			title:b_novgorod.title_province = { add_special_district_slot = holy_wisdom_01_district } # 11th century
+			title:b_kano.title_province = { add_special_district_slot = kano_walls_01_district } # medieval
+			title:b_somapur.title_province = { add_special_district_slot = somapura_university_01_district } # 8th century
+			title:b_firenze.title_province = { add_special_district_slot = duomo_florence_01_district } # 13th century
+			title:b_konarak.title_province = { add_special_district_slot = konark_temple_01_district } # 13th century
+			title:b_fes.title_province = { add_special_district_slot = al_qarawiyyin_university_01_district } # founded 859
+			title:b_kairouan.title_province = { add_special_district_slot = kairouan_basins_01_district } # 9th century
+			title:b_al-ghaba.title_province = { add_special_district_slot = ghana_palace_01_district } # attested from 1068
+			title:b_visegrad_hun.title_province = { add_special_district_slot = visegrad_castle_01_district } # 13th century
+			title:b_leczyca.title_province = { add_special_district_slot = wawel_cathedral_01_district } # 12th century
+			title:b_vatapi.title_province = { add_special_district_slot = vatapi_caves_01_district } # 6th century
+			title:b_jaisalmer.title_province = { add_special_district_slot = jaisalmer_fort_01_district } # 12th century
+		}
+
+		# Content pack 6
+		if = {
+			limit = {
+				has_cp6_dlc_trigger = yes
+			}
+			title:b_kathmandu.title_province = { add_special_district_slot = boudhanath_01_district } # 5th century or later
+			title:b_sanchi.title_province = { add_special_district = sanchi_stupa_01_district } # 3rd century BC
+			title:b_avranches.title_province = { add_special_district_slot = mont_st_michel_01_district } # founded 708
+			title:b_yazd.title_province = { add_special_district_slot = yazd_mosque_01_district } # 12th century
+		}
+
+		# Content pack 8
+		if = {
+			limit = { has_cp8_dlc_trigger = yes }
+			title:b_kamakura.title_province = { add_special_district_slot = buddha_kamakura_01_district } # 1250s
+			title:b_kizuki_taisha.title_province = { add_special_district = izumo_taisha_01_district } # date unknown; vanilla's built state kept
+			title:b_Goryeo_Jeolla_Jeonju.title_province = { add_special_district_slot = stone_pagoda_01_district } # Mireuksa, 7th century
+			title:b_Liao_Xijing.title_province = { add_special_district = goguryeo_tomb_01_district } # which tomb is unclear; vanilla's built state kept
+			title:b_qingchi.title_province = { add_special_district_slot = iron_lion_cangzhou_01_district } # 950s
+			title:b_fuqu.title_province = { add_special_district = confucius_temple_01_district } # Qufu, from the 5th century BC
+			title:b_yangzhai.title_province = { add_special_district_slot = dengfeng_observatory_01_district } # 8th century and later
+			title:b_chengji.title_province = { add_special_district_slot = maijishan_grottoes_01_district } # begun in the late 4th century
+			title:b_changsha.title_province = { add_special_district_slot = yuelu_academy_01_district } # founded 976
+			title:b_qiantang.title_province = { add_special_district_slot = citadel_linan_01_district } # 12th century
+			title:b_nanhai.title_province = { add_special_district_slot = fanfang_guangzhou_01_district } # Tang
+			title:b_my_son.title_province = { add_special_district_slot = my_son_sanctuary_01_district } # founded late in the 4th century
+			title:b_long_hung.title_province = { add_special_district = ha_long_bay_01_district } # natural
+			title:b_dali_1.title_province = { add_special_district_slot = three_pagodas_dali_01_district } # 9th century
+			title:b_sukhothai.title_province = { add_special_district_slot = thuriang_kilns_01_district } # 13th century
+			title:b_koh_ker.title_province = { add_special_district_slot = pyramid_lingapura_01_district } # 10th century
+			title:b_SUM_Muara_Takus.title_province = { add_special_district_slot = muara_takus_01_district } # medieval
+			title:b_JAV_Daha.title_province = { add_special_district_slot = wilwatikta_palace_01_district } # 14th century
+			title:b_BOR_Brunei.title_province = { add_special_district = gunung_api_01_district } # natural
+			title:b_PHI_Bool.title_province = { add_special_district = chocolate_hills_01_district } # natural
+			title:b_SUL_Malangke.title_province = { add_special_district = suwalesi_megaliths_01_district } # date unknown; vanilla's built state kept
+			title:b_angkor.title_province = { add_special_district_slot = temples_angkor_01_district } # 9th century and later
+		}
+
+		# Silk Road markets (All Under Heaven or Silk and Silver). Built where the
+		# city was a trading place by 373; the dates of Lahur, Gurganj and Tabriz
+		# could not be told, so vanilla's built state is kept for them.
+		if = {
+			limit = {
+				OR = {
+					has_tgp_dlc_trigger = yes # All Under Heaven
+					has_gdp_dlc_trigger = yes # Silk & Silver
+				}
+			}
+			title:b_zhouzhi.title_province = { add_special_district = changan_market_01_district } # Chang'an
+			title:b_potala.title_province = { add_special_district_slot = lhasa_market_01_district } # Lhasa, founded 7th century
+			title:b_lahur.title_province = { add_special_district = lahur_bazaar_01_district } # Lahur
+			title:b_dunhuang_2.title_province = { add_special_district = dunhuang_market_01_district } # Dunhuang
+			title:b_gurganj.title_province = { add_special_district = gurganj_bazaar_01_district } # Gurganj
+			title:b_tabriz.title_province = { add_special_district = tabriz_bazaar_01_district } # Tabriz
+			title:b_hamadan.title_province = { add_special_district = hamadan_bazaar_01_district } # Hamadan
+			title:b_kashgar.title_province = { add_special_district = sunday_bazaar_01_district } # Kashgar
+			title:b_herat.title_province = { add_special_district = herat_bazaar_01_district } # Herat
 		}
 
 		# Gives every holy site a special district slot, so holy-site buildings can be built.
@@ -179,6 +274,70 @@ on_game_start = {
 		set_global_variable = {
 			name = num_catholic_crusades
 			value = 0
+		}
+
+		# University slots, built by players later; vanilla places them at any date.
+		### UNIVERSITIES ###
+		title:b_fes.title_province = {
+			if = {
+				limit = {
+					has_special_district_slot = no #Depends on DLC
+				}
+				add_special_district_slot = generic_university_district
+			}
+		}
+		title:b_somapur.title_province = {
+			if = {
+				limit = {
+					has_special_district_slot = no #Depends on DLC
+				}
+				add_special_district_slot = generic_university_district
+			}
+		}
+		#title:b_bologna.title_province = { add_special_district_slot = generic_university_district } # Added in province history
+		title:b_salamanca.title_province = { add_special_district_slot = generic_university_district }
+		title:b_madrid.title_province = { add_special_district_slot = generic_university_district }
+		#title:b_oxford.title_province = { add_special_district_slot = generic_university_district } # Added in province history
+		title:b_cambridge.title_province = { add_special_district_slot = generic_university_district }
+		title:b_padua.title_province = { add_special_district_slot = generic_university_district }
+		title:b_coimbra.title_province = { add_special_district_slot = generic_university_district }
+		title:b_napoli.title_province = { add_special_district_slot = generic_university_district }
+		title:b_milano.title_province = { add_special_district_slot = generic_university_district }
+		title:b_vienna.title_province = { add_special_district_slot = generic_university_district }
+		title:b_praha.title_province = { add_special_district_slot = generic_university_district }
+		title:b_perugia.title_province = { add_special_district_slot = generic_university_district }
+		title:b_malappuram.title_province = { add_special_district_slot = generic_university_district }
+		title:b_janakpur.title_province = { add_special_district_slot = generic_university_district }
+		title:b_uppsala.title_province = { add_special_district_slot = generic_university_district }
+		title:b_montlhery.title_province = { add_special_district_slot = generic_university_district } # Technically should be Paris, but that's occupied by Notre Dame
+		title:b_qartajana.title_province = { add_special_district_slot = generic_university_district } # Technically should be Tunis, but that's occupied by a cathedral
+		title:b_wazwan.title_province = { add_special_district_slot = generic_university_district } # Technically should be Isfahan, but that's occupied by the Friday Mosque
+		title:b_sarsar.title_province = { add_special_district_slot = generic_university_district } # Technically should be Baghdad, but that's occupied by the House of Wisdom
+		title:b_speyer.title_province = { add_special_district_slot = generic_university_district } # 1350ish, should be in Heidelberg but that's a church
+		title:b_krakow.title_province = { add_special_district_slot = generic_university_district } # 1364
+		title:b_rostock.title_province = { add_special_district_slot = generic_university_district } # 1400ish
+		title:b_turin.title_province = { add_special_district_slot = generic_university_district } # 1400ish
+		title:b_ferrara.title_province = { add_special_district_slot = generic_university_district } # 1400ish
+		title:b_leipzig.title_province = { add_special_district_slot = generic_university_district } # 1400ish, a city holding
+		title:b_messina.title_province = { add_special_district_slot = generic_university_district }  # 1400ish, should be in Catania but that's a church
+		if = {
+			limit = {
+				has_cp3_dlc_trigger = yes
+			}
+			title:b_sitges.title_province = { add_special_district_slot = generic_university_district } # Should be Barcelona but that location has another building now
+		}
+		else = {
+			title:b_barcelona.title_province = { add_special_district_slot = generic_university_district } # 1450ish, but still fun to build
+		}
+		title:b_dumbarton.title_province = { add_special_district_slot = generic_university_district } # 1450ish, but still fun to build
+		title:b_bidar.title_province = { add_special_district_slot = generic_university_district } # 1450ish, but still fun to build
+		if = {
+			limit = {
+				has_cp8_dlc_trigger = no
+			}
+			title:b_changsha.title_province = {
+				add_special_district_slot = generic_university_district
+			}
 		}
 
 		# The Great Wall: the Qin and Han walls stood long before 373.
