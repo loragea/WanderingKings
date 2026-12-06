@@ -120,7 +120,7 @@ on_game_start = {
 				has_cp3_dlc_trigger = yes
 			}
 			title:b_barcelona.title_province = { add_special_district_slot = drassanes_01_district } # medieval shipyards
-			title:b_merv.title_province = { add_special_district_slot = kyz_kala_01_district } # Sasanian or later
+			title:b_merv.title_province = { add_special_district_slot = kyz_kala_01_district } # 6th-7th century
 			title:b_cluny.title_province = { add_special_district_slot = cluny_abbey_01_district } # founded 910
 			title:b_york.title_province = { add_special_district = york_walls_01_district } # the walls of Roman Eboracum stood
 			title:b_damascus.title_province = { add_special_district_slot = damascus_mosque_01_district } # Umayyad, 8th century
@@ -156,9 +156,9 @@ on_game_start = {
 		if = {
 			limit = { has_cp8_dlc_trigger = yes }
 			title:b_kamakura.title_province = { add_special_district_slot = buddha_kamakura_01_district } # 1250s
-			title:b_kizuki_taisha.title_province = { add_special_district = izumo_taisha_01_district } # date unknown; vanilla's built state kept
+			title:b_kizuki_taisha.title_province = { add_special_district_slot = izumo_taisha_01_district } # first recorded 659
 			title:b_Goryeo_Jeolla_Jeonju.title_province = { add_special_district_slot = stone_pagoda_01_district } # Mireuksa, 7th century
-			title:b_Liao_Xijing.title_province = { add_special_district = goguryeo_tomb_01_district } # which tomb is unclear; vanilla's built state kept
+			title:b_Liao_Xijing.title_province = { add_special_district = goguryeo_tomb_01_district } # Goguryeo royal stone tombs stood at Gungnae (Ji'an) before 373
 			title:b_qingchi.title_province = { add_special_district_slot = iron_lion_cangzhou_01_district } # 950s
 			title:b_fuqu.title_province = { add_special_district = confucius_temple_01_district } # Qufu, from the 5th century BC
 			title:b_yangzhai.title_province = { add_special_district_slot = dengfeng_observatory_01_district } # 8th century and later
@@ -180,8 +180,8 @@ on_game_start = {
 		}
 
 		# Silk Road markets (All Under Heaven or Silk and Silver). Built where the
-		# city was a trading place by 373; the dates of Lahur, Gurganj and Tabriz
-		# could not be told, so vanilla's built state is kept for them.
+		# city was a trading place by 373, as a slot where it was not. The dates of
+		# Gurganj and Tabriz could not be told, so vanilla's built state is kept.
 		if = {
 			limit = {
 				OR = {
@@ -191,7 +191,7 @@ on_game_start = {
 			}
 			title:b_zhouzhi.title_province = { add_special_district = changan_market_01_district } # Chang'an
 			title:b_potala.title_province = { add_special_district_slot = lhasa_market_01_district } # Lhasa, founded 7th century
-			title:b_lahur.title_province = { add_special_district = lahur_bazaar_01_district } # Lahur
+			title:b_lahur.title_province = { add_special_district_slot = lahur_bazaar_01_district } # Lahore, not attested as a city before the 7th century
 			title:b_dunhuang_2.title_province = { add_special_district = dunhuang_market_01_district } # Dunhuang
 			title:b_gurganj.title_province = { add_special_district = gurganj_bazaar_01_district } # Gurganj
 			title:b_tabriz.title_province = { add_special_district = tabriz_bazaar_01_district } # Tabriz
