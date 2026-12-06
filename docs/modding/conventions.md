@@ -29,7 +29,7 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 
 | File | Content | Reason |
 | --- | --- | --- |
-| `common/on_action/game_start.txt` | empty | Vanilla's game-start setup is written for its own dates, characters and titles. An on_action holds only one effect block, so it cannot be trimmed from another file. The mod's setup is in `common/on_action/wk_game_start.txt`, which keeps every part of vanilla's that is not tied to vanilla's dates, characters or titles, with the reason for each. Buildings vanilla places built are placed as slots where they postdate 373. |
+| `common/on_action/game_start.txt` | empty | Vanilla's game-start setup is written for its own dates, characters and titles. An on_action holds only one effect block, so it cannot be trimmed from another file. The mod's setup is in `common/on_action/wk_game_start.txt`, which keeps every part of vanilla's that is not tied to vanilla's dates, characters or titles, with the reason for each. Buildings vanilla places built are placed as slots where they postdate 373. Where a dropped part must be replaced by the mod's own setup for 373, such as the Silk Road innovation lists, the file says so where vanilla had it. |
 | `common/bookmarks/bookmarks/00_bookmarks.txt` | empty | Hides the 867, 1066 and 1178 bookmarks, which would start vanilla dates on the mod's setup. |
 | `common/bookmarks/groups/00_bookmark_groups.txt` | empty | Hides the empty 867, 1066 and 1178 year groups. |
 | `common/bookmarks/challenge_characters/00_challenge_characters.txt` | empty | Hides the challenge characters, which start at vanilla dates. |
