@@ -2293,7 +2293,10 @@ on_game_start_after_lobby = {
 						}
 					}
 					save_scope_as = republican_founder
-					# tiger-ignore(block) ck3-tiger does not know the 1.21 fields of create_dynamic_title
+					# ck3-tiger does not know the 1.21 fields of create_dynamic_title or its
+					# county tier, which vanilla uses in gdp_republic_effects.txt.
+					# tiger-ignore(block, key=choice)
+					# tiger-ignore(block, key=unknown-field)
 					create_dynamic_title = {
 						name = NEW_PATRICIAN_TITLE_NAME
 						tier = county
