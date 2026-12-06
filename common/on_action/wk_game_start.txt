@@ -1180,17 +1180,14 @@ on_game_start = {
 			title:c_byzantion = {
 				set_important_location = {
 					title = title:e_byzantium
-					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
 					enter_realm_event = roman_restoration.1200
 				}
 				set_important_location = {
 					title = title:h_roman_empire
-					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
 					enter_realm_event = roman_restoration.1200
 				}
 				set_important_location = {
 					title = title:h_eastern_roman_empire
-					# tiger-ignore(key=strict-scopes) the event background trigger tests scope:activity with ?=
 					enter_realm_event = roman_restoration.1200
 				}
 			}
@@ -3458,8 +3455,9 @@ on_game_start_after_lobby = {
 			}
 			# needed for error suppression as all characters are added to the list in the history
 			# Vanilla's never-run block tells the game's validator that the list holds
-			# characters. ck3-tiger reads this scope as none, so it reports the block
-			# and, depending on which it reads first, the list below.
+			# characters. ck3-tiger reads this scope as none, so it reports the block.
+			# On some runs only (three in ten when tested), it also reports the list
+			# in the loop below, depending on which it reads first.
 			# tiger-ignore(block, key=scopes)
 			if = {
 				limit = {
