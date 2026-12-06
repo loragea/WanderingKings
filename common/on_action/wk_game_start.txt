@@ -2640,8 +2640,16 @@ on_game_start_after_lobby = {
 			}
 		}
 
+		# Game rules: extra administrative realms. Applies the historic options to
+		# the holders of the titles each rule names. Every title is tested with ?=,
+		# so a rule whose title has no holder at 373 does nothing, and the options
+		# offered in the lobby keep working for whoever holds those titles.
+		# scope:ignore_culture is optional: the effect sets it for Arabia and tests
+		# it with exists, but ck3-tiger reports it as unset.
+		# tiger-ignore(key=strict-scopes, text="scope:ignore_culture")
+		apply_historic_administrative_game_rule_effect = yes
+
 		# Game rule: extra administrative realms for players.
-		# Cut from vanilla: the historical realms, which are all vanilla titles.
 		if = {
 			limit = { has_dlc_feature = roads_to_power }
 			if = {
