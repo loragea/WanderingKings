@@ -14,7 +14,8 @@
 # What was dropped: everything tied to vanilla's 867, 1066 and 1178 starts or to
 # their characters and titles. That covers bookmark story setups, historical
 # regencies, house unity and legitimacy tweaks, cultural acceptance between
-# vanilla cultures, starting innovations for vanilla cultures, tributary setup,
+# vanilla cultures, starting innovations for vanilla cultures (including the
+# Silk Road lists, which the mod's own setup must seed), tributary setup,
 # regional crafts of medieval date, struggles, the HRE setup, the Byzantine
 # starting setups (Armenian vassals, backwater counties, the Varangian Guard),
 # adventurer camp purposes for named characters, Japanese and Korean setup,
@@ -1347,6 +1348,14 @@ on_game_start = {
 				}
 			}
 		}
+
+		# Cut from vanilla: the starting innovations of vanilla cultures
+		# (tgp_silk_road_innovation_setup_effect, lacquerware_innovation_setup_effect
+		# and fp1_culture_innovation_setup_effect), set for medieval dates.
+		# Outside Chinese-heritage cultures, a Silk Road innovation depends on each
+		# culture's silk_road_unlocked_innovations list, which the first effect
+		# seeds. The mod's own innovation setup must seed those lists through
+		# tgp_silk_road_innovation_setup_add_effect for the cultures of 373.
 
 		# Grace period before natural disasters.
 		set_global_variable = {
