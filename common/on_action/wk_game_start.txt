@@ -2652,8 +2652,9 @@ on_game_start_after_lobby = {
 		}
 
 		# Game rules: extra administrative realms. Applies the historic options to
-		# the holders of the titles each rule names. Every title is tested with ?=,
-		# so a rule whose title has no holder at 373 does nothing, and the options
+		# the holders of the titles each rule names. Each title is tested with
+		# exists and its holder taken with ?=, so a rule whose title has no
+		# holder at 373 does nothing, and the options
 		# offered in the lobby keep working for whoever holds those titles.
 		# scope:ignore_culture is optional: the effect sets it for Arabia and tests
 		# it with exists, but ck3-tiger reports it as unset.
