@@ -1,0 +1,249 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# Frankish names of the fourth to sixth centuries: the Frankish kings and Roman
+# officers of Ammianus (Mallobaudes, Merobaudes, Bauto, Richomeres, Arbogast),
+# and the Merovingians and their nobles in Gregory of Tours. Houses take the
+# patronymic form of a Frank attested by 373.
+wk_name_list_frankish = {
+	dynasty_names = {
+		wk_dynn_ascaring wk_dynn_charietting wk_dynn_gennobauding wk_dynn_laniogaising
+		wk_dynn_malariching wk_dynn_mallobauding wk_dynn_merogaising wk_dynn_teutomering
+	}
+	cadet_dynasty_names = {
+		wk_dynn_ascaring wk_dynn_charietting wk_dynn_gennobauding wk_dynn_laniogaising
+		wk_dynn_malariching wk_dynn_mallobauding wk_dynn_merogaising wk_dynn_teutomering
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		Ansovald Arbogast Ascaric Austrovald Badegisel Bauto Berthefried Bobo Bonitus Boso
+		Chararic Charibert Charietto Childebert Childeric Chilperic Chloderic Chlodio Chlodomer
+		Chlothar Chramn Chrodin Clodoald Clovis Gararic Genobaud Godin Gogo Gundovald Gundulf
+		Guntram Laniogaisus Leudast Leudegisel Malarich Mallobaudes Marcomer Merobaudes
+		Merogaisus Merovech Ragnachar Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno
+		Teutomeres Theudebald Theudebert Theuderic Ursio Waddo Wandalen
+	}
+	female_names = {
+		Albofled Aregund Audofleda Audovera Austrechild Basina Bertha Berthegund Chlodosind
+		Chrodechild Chunsina Deuteria Fredegund Ingoberga Ingund Lanthechild Marcatrude
+		Marcovefa Merofled Radegund Theudechild Theudogild Ultrogotha Wisigard
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Alamannic names of the fourth to sixth centuries: the kings and nobles of
+# Ammianus, from Chnodomar at Strasbourg to Macrian and Fraomar, Gibuld of the
+# Life of Severinus, and Butilin and Leuthari of the 550s. The sources name no
+# Alamannic woman of these centuries; women take the Frankish names.
+# It takes in, at lower weight, the names of wk_name_list_frankish.
+wk_name_list_alamannic = {
+	dynasty_names = {
+		wk_dynn_chnodomaring wk_dynn_vadomaring wk_dynn_macrianing wk_dynn_hortaring
+		wk_dynn_fraomaring wk_dynn_agenariching wk_dynn_gundomading
+	}
+	cadet_dynasty_names = {
+		wk_dynn_chnodomaring wk_dynn_vadomaring wk_dynn_macrianing wk_dynn_hortaring
+		wk_dynn_fraomaring wk_dynn_agenariching wk_dynn_gundomading
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Agenarich Agilo Bitheridus Butilin Chnodomar Crocus Fraomar Gibuld Gundomad Hariobaud
+			Hortar Latinus Leuthari Macrian Mederich Priarius Rando Scudilo Serapio Suomar Urius
+			Ursicinus Vadomar Vestralp Vithicabius
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Ansovald Arbogast Ascaric Austrovald Badegisel Bauto Berthefried Bobo Bonitus Boso
+			Chararic Charibert Charietto Childebert Childeric Chilperic Chloderic Chlodio Chlodomer
+			Chlothar Chramn Chrodin Clodoald Clovis Gararic Genobaud Godin Gogo Gundovald Gundulf
+			Guntram Laniogaisus Leudast Leudegisel Malarich Mallobaudes Marcomer Merobaudes
+			Merogaisus Merovech Ragnachar Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno
+			Teutomeres Theudebald Theudebert Theuderic Ursio Waddo Wandalen
+		}
+	}
+	female_names = {
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bertha Berthegund Chlodosind
+			Chrodechild Chunsina Deuteria Fredegund Ingoberga Ingund Lanthechild Marcatrude
+			Marcovefa Merofled Radegund Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Quadic and Marcomannic names: the kings of Tacitus and Dio (Maroboduus,
+# Vannius, Ballomar, Ariogaesus), those of Ammianus (Gabinius, Araharius,
+# Agilimund, Viduarius, Vitrodorus) and Fritigil, queen of the Marcomanni about
+# 396. The culture adds the Alamannic list, since both were Suebi.
+# It takes in, at lower weight, the names of wk_name_list_alamannic, wk_name_list_frankish.
+wk_name_list_quadi = {
+	dynasty_names = {
+		wk_dynn_vanniing wk_dynn_gabiniing wk_dynn_viduariing
+	}
+	cadet_dynasty_names = {
+		wk_dynn_vanniing wk_dynn_gabiniing wk_dynn_viduariing
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Agilimund Araharius Ariogaesus Ballomar Battarius Catualda Furtius Gabinius Italicus
+			Maroboduus Sido Tudrus Vangio Vannius Vibilius Viduarius Vitrodorus
+		}
+		# from wk_name_list_alamannic
+		1 = {
+			Agenarich Agilo Bitheridus Butilin Chnodomar Crocus Fraomar Gibuld Gundomad Hariobaud
+			Hortar Latinus Leuthari Macrian Mederich Priarius Rando Scudilo Serapio Suomar Urius
+			Ursicinus Vadomar Vestralp Vithicabius
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Ansovald Arbogast Ascaric Austrovald Badegisel Bauto Berthefried Bobo Bonitus Boso
+			Chararic Charibert Charietto Childebert Childeric Chilperic Chloderic Chlodio Chlodomer
+			Chlothar Chramn Chrodin Clodoald Clovis Gararic Genobaud Godin Gogo Gundovald Gundulf
+			Guntram Laniogaisus Leudast Leudegisel Malarich Mallobaudes Marcomer Merobaudes
+			Merogaisus Merovech Ragnachar Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno
+			Teutomeres Theudebald Theudebert Theuderic Ursio Waddo Wandalen
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Fritigil
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bertha Berthegund Chlodosind
+			Chrodechild Chunsina Deuteria Fredegund Ingoberga Ingund Lanthechild Marcatrude
+			Marcovefa Merofled Radegund Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Saxon names of the fifth and sixth centuries: the founders of the Saxon
+# kingdoms in Britain in the Chronicle and Bede, the ancestors their
+# genealogies give (Wecta, Witta, Wihtgils, Gewis, Elesa), and the heroes of
+# the Hildebrand lay. Houses are those ancestors in patronymic form. Only
+# one Saxon woman of these centuries is named; women take in Anglian and
+# Frankish names.
+# It takes in, at lower weight, the names of wk_name_list_anglian, wk_name_list_frankish (female).
+wk_name_list_saxon = {
+	dynasty_names = {
+		wk_dynn_gewissing wk_dynn_elesing wk_dynn_freawining wk_dynn_wihtgilsing wk_dynn_wecting
+	}
+	cadet_dynasty_names = {
+		wk_dynn_gewissing wk_dynn_elesing wk_dynn_freawining wk_dynn_wihtgilsing wk_dynn_wecting
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Aelle Aesc Ceawlin Ceol Cerdic Cissa Creoda Cutha Cuthwulf Cymen Cynric Elesa Eormenric
+			Esla Freawine Gewis Hadubrand Hengest Heribrant Hiltibrant Horsa Octa Sledd Wecta Wig
+			Wihtgils Witta Wlencing
+		}
+		# from wk_name_list_anglian
+		1 = {
+			Adda Aethelric Angeltheow Cnebba Cynewald Eomer Eoppa Esa Frithuwulf Garmund Glappa
+			Hemming Hussa Icel Ida Ingui Offa Pybba Theodric Tytila Wehha Wermund Wihtlaeg Wuffa
+			Yffi
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Ricula
+		}
+		# from wk_name_list_anglian
+		1 = {
+			Acha Bebba Thryth
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bertha Berthegund Chlodosind
+			Chrodechild Chunsina Deuteria Fredegund Ingoberga Ingund Lanthechild Marcatrude
+			Marcovefa Merofled Radegund Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Anglian names of the fifth and sixth centuries: the kings of Angel in Widsith
+# and the Mercian genealogy (Wihtlaeg, Wermund, Offa, Angeltheow), and the first
+# Anglian kings of Mercia, Northumbria and East Anglia in Bede and the
+# genealogies. Houses are the kings of Angel in patronymic form. Women take in
+# Saxon and Frankish names, as few Anglian women before 600 are named.
+# It takes in, at lower weight, the names of wk_name_list_saxon, wk_name_list_frankish (female).
+wk_name_list_anglian = {
+	dynasty_names = {
+		wk_dynn_offing wk_dynn_wermunding wk_dynn_wihtlaeging wk_dynn_garmunding
+		wk_dynn_angeltheowing
+	}
+	cadet_dynasty_names = {
+		wk_dynn_offing wk_dynn_wermunding wk_dynn_wihtlaeging wk_dynn_garmunding
+		wk_dynn_angeltheowing
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Adda Aethelric Angeltheow Cnebba Creoda Cynewald Eomer Eoppa Esa Frithuwulf Garmund
+			Glappa Hemming Hussa Icel Ida Ingui Offa Pybba Theodric Tytila Wehha Wermund Wihtlaeg
+			Wuffa Yffi
+		}
+		# from wk_name_list_saxon
+		1 = {
+			Aelle Aesc Ceawlin Ceol Cerdic Cissa Cutha Cuthwulf Cymen Cynric Elesa Eormenric Esla
+			Freawine Gewis Hadubrand Hengest Heribrant Hiltibrant Horsa Octa Sledd Wecta Wig
+			Wihtgils Witta Wlencing
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Acha Bebba Thryth
+		}
+		# from wk_name_list_saxon
+		1 = {
+			Ricula
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bertha Berthegund Chlodosind
+			Chrodechild Chunsina Deuteria Fredegund Ingoberga Ingund Lanthechild Marcatrude
+			Marcovefa Merofled Radegund Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}

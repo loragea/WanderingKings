@@ -1,0 +1,59 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# Latin names of the western empire in the fourth century, in the forms of the
+# Prosopography of the Later Roman Empire, vol. 1, except the emperors' names that
+# English references anglicize (Valentinian, Gratian, Julian, Jovian, Constantine).
+# A man is known by his cognomen, which is his given name here; the dynasty is
+# his nomen, shown before it as the culture's name order sets (Petronius Probus).
+# A cadet house takes a second nomen, as polyonymous senators carried one;
+# the engine shows it in the dynasty's place, as Ceionius Rufius Albinus is
+# also cited Rufius Albinus. No nomen is also a given name. The engine has one
+# dynasty name for both sexes, so a woman shows the masculine nomen.
+wk_name_list_latin = {
+	dynasty_names = {
+		wk_dynn_acilius wk_dynn_alfenius wk_dynn_amnius wk_dynn_anicius wk_dynn_antonius
+		wk_dynn_aradius wk_dynn_aurelius wk_dynn_caecina wk_dynn_caelius wk_dynn_ceionius
+		wk_dynn_clodius wk_dynn_egnatius wk_dynn_fabius wk_dynn_faltonius wk_dynn_flavius
+		wk_dynn_furius wk_dynn_insteius wk_dynn_junius wk_dynn_lucilius wk_dynn_maecius
+		wk_dynn_memmius wk_dynn_naeratius wk_dynn_nonius wk_dynn_petronius wk_dynn_pompeius
+		wk_dynn_postumius wk_dynn_ragonius wk_dynn_tarrutenius wk_dynn_tullius wk_dynn_turcius
+		wk_dynn_valerius wk_dynn_vettius wk_dynn_volusius wk_dynn_vulcacius
+	}
+	cadet_dynasty_names = {
+		wk_dynn_aconius wk_dynn_agorius wk_dynn_auchenius wk_dynn_cornelius wk_dynn_fulvius
+		wk_dynn_gavius wk_dynn_magnius wk_dynn_publilius wk_dynn_rufius
+	}
+	dynasty_name_first = yes
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		Ablabius Adelphius Aemilianus Albinus Alypius Amantius Ambrosius Anatolius Antoninus
+		Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus
+		Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus
+		Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius
+		Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus
+		Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius
+		Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus
+		Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus
+		Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Patricius Paulinus Philippus
+		Placidus Postumianus Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius
+		Romanus Rufinus Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus
+		Silvanus Simplicius Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus
+		Ursulus Valens Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus
+		Viventius Volusianus
+	}
+	female_names = {
+		Aemilia Albina Antonia Aquilina Asella Avita Blaesilla Caecilia Constantia Constantina
+		Demetrias Eustochium Eutropia Fabiola Faltonia Fausta Felicitas Furia Galla Helena Julia
+		Juliana Justina Laeta Lea Licinia Lucina Marcella Marina Maxima Melania Paula Paulina
+		Perpetua Placidia Principia Proba Rufina Serena Severa Sulpicia Titiana Valeria Victoria
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 20
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+}

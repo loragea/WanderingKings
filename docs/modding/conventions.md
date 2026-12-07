@@ -54,3 +54,33 @@ Vanilla images, icons and sounds are reused wherever they fit the period. A reus
 ## Validation
 
 The mod is checked with ck3-tiger. Where tiger lags behind the game and reports valid script, such as a token added in 1.21 that vanilla uses, the report is suppressed with a `# tiger-ignore(...)` comment as narrow as works (a key or text filter, a line or block before a whole file) that says why. A comment that follows the parentheses must not contain a comma.
+
+## Cultures
+
+The cultures, heritages and languages of 1 January 373 are defined in `common/culture`, one file per heritage group: `cultures/wk_<heritage>.txt` and the name lists in `name_lists/wk_<heritage>.txt`. A people the mod adds gets a `wk_` culture key, such as `wk_isaurian`. Where a vanilla culture stands for a people of 373, the mod keeps its key, so that vanilla content keyed on it keeps working, and redefines it whole in the mod's file for its heritage: the game takes the later definition of a culture. Each such file says what it changed from vanilla and why. Vanilla cultures that do not exist at the start stay as vanilla defines them, unused.
+
+| Vanilla culture | In | Changed |
+| --- | --- | --- |
+| `roman` | `wk_latin.txt` | traditions (with Roads to Power the Roman ceremonies, in place of Roman legacy, noble adoption and Roman law), name list, name order |
+| `greek` | `wk_greek.txt` | traditions (formation fighting, legalism, philosophers, religious patronage and, with Roads to Power, the Roman ceremonies, in place of the tagmata, palace politics and cultivated sophistication), name list, name order |
+| `pictish` | `wk_brythonic.txt` | traditions (coastal raiding, or seafaring without The Northern Lords, in place of poetry) |
+| `irish` | `wk_goidelic.txt` | traditions (coastal raiding, or seafaring without The Northern Lords, in place of monastic communities and maritime mercantilism) |
+| `basque` | `wk_iberian.txt` | traditions (mountain homes in place of the Visigothic codes) |
+| `assyrian` | `wk_syriac.txt` | traditions (language scholars in place of loyal soldiers and philosophers), name list, ethnicities (no Turks); named Syrian |
+| `swabian` | `wk_west_germanic.txt` | ethos (bellicose for communal), language (Central Germanic for High German), traditions (swords for hire, hill dwellers and forest fighters in place of mountain homes, parochialism and hard work), name list, clothing; named Alamannic |
+| `old_saxon` | `wk_west_germanic.txt` | coastal raiding added with The Northern Lords, name list; named Saxon |
+| `frisian` | `wk_west_germanic.txt` | heritage (North Sea Germanic for Central Germanic) |
+| `langobard` | `wk_west_germanic.txt` | buildings, clothing, coat of arms, ethnicities |
+| `swedish`, `geatish`, `norwegian` | `wk_north_germanic.txt` | creation date and parents; rune stones dropped; `swedish` seafaring and hereditary hierarchy in place of zealotry and the assembly; `norwegian` fishermen in place of storytellers and maritime mercantilism; name list; `swedish` named Suionic |
+
+Each file's comment gives the reason for each change. Vanilla splits the Norse into these cultures between 950 and 990 by copying the unused `norse` culture's traditions onto them; `common/on_action/wk_culture_setup.txt` sets at the start the global variable that marks the split done, so it never runs.
+
+**Languages.** A language the mod adds is in `common/culture/pillars/wk_languages.txt`: `wk_language_gothic`, the East Germanic tongue of the Goths and their kin, whom vanilla gives the Central Germanic language.
+
+**Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`, without being redefined where nothing else changes: `remenkimi` is Coptic, `hebrew` Jewish and `bavlim` Babylonian Jewish. `heritage_byzantine` is named Greek, the speech of its cultures, since the eastern empire of 373 is Roman and holds Syrians and Copts as well. The West Germanic peoples of 373 fall in two vanilla heritages: `heritage_central_germanic`, named Continental Germanic, holds the Rhine and Elbe peoples (Alamanni, Franks, Quadi, Langobards); `heritage_west_germanic`, named North Sea Germanic, holds the Saxons, Angles and Frisians, so that vanilla's content on that heritage (the witan, the longbow, the burhs, the Danelaw) and any English culture that diverges from them keep it.
+
+**Name lists.** Given names are their own localization keys, shared with vanilla where vanilla has the name; the names vanilla lacks are in `localization/english/wk_culture_names_l_english.yml`, which a character history with the same name uses as well. Dynasty and house names of the lists are keyed `wk_dynn_<name>` in the same file. A list says in its comment where its names come from. A people with few attested names takes in, at lower weight, the names of the stock it shared, in the same list.
+
+**Roman names.** A late Roman was known by his nomen and cognomen, as Petronius Probus. The Latin and Greek cultures show the dynasty first (`name_order_convention = dynasty_always_first`), with nomina as dynasty names and cognomina as given names; no nomen in their lists is also a given name, so no man is called Symmachus Symmachus. A cadet house takes a second nomen, which the engine shows in place of the first, as Ceionius Rufius Albinus is also cited Rufius Albinus. Left to itself, the engine often names a landed founder's house from his title (Alfenius-Viterbo), so `common/scripted_effects/wk_cadet_houses.txt` overrides vanilla's `create_cadet_house_with_name_effect`, which the cadet-house decision and the conversion interaction use, to pick the second nomen from the culture's cadet pool for `roman` and `greek`; the pool there and the name list's `cadet_dynasty_names` are changed together. A cadet house made by other vanilla script, such as the merchant republics', can still take the engine's name.
+
+The engine gives a dynasty or house one name for both sexes, and neither the name lists nor the cultures can give a feminine form, so a woman shows the masculine nomen: a Proba of the Anicii shows as Anicius Proba. Changing this would mean overriding the engine's name-format localization for every culture, which the mod does not do.

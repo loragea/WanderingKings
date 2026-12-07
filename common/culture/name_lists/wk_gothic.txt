@@ -1,0 +1,295 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# Gothic names: the Tervingi and Greuthungi of Ammianus, the Gothic martyrs
+# of the Passion of Saba and the Gothic calendar, the Amal line of Jordanes,
+# and the Goths of the fifth and sixth centuries in Italy and Spain, whose
+# names continue the same stock. Dynasties: the Amals and Balths of Jordanes;
+# the others are invented, in the patronymic form of a Gothic king of
+# Jordanes who lived before 373.
+wk_name_list_gothic = {
+	dynasty_names = {
+		wk_dynn_amal wk_dynn_balth wk_dynn_athaling wk_dynn_ansiling wk_dynn_hisarning
+		wk_dynn_geberiching wk_dynn_achiulfing wk_dynn_hunuiling
+	}
+	cadet_dynasty_names = {
+		wk_dynn_amal wk_dynn_balth wk_dynn_athaling wk_dynn_ansiling wk_dynn_hisarning
+		wk_dynn_geberiching wk_dynn_achiulfing wk_dynn_hunuiling
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+		Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+		Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
+		Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
+		Ildibad Lagariman Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha
+		Ovida Reccared Respa Rothesteus Ruias Sansalas Sarus Sidimund Sigeric Sigesar Sueridus
+		Swerilas Teia Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius
+		Tribigild Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia
+		Wereka Winguric Witiges
+	}
+	female_names = {
+		Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+		Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+		Ragnahild Sunilda Theodegotha Virko
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Vandal names: the Hasding kings from Visimar to Gelimer and their kin in
+# Jordanes and Procopius. The culture adds the Gothic list, since the Vandals
+# spoke the same tongue (Procopius, Wars 3.2.5).
+# It takes in, at lower weight, the names of wk_name_list_gothic.
+wk_name_list_vandal = {
+	dynasty_names = {
+		wk_dynn_hasding wk_dynn_siling
+	}
+	cadet_dynasty_names = {
+		wk_dynn_hasding wk_dynn_siling
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Ammatas Fridamal Gaiseric Geilaris Gelimer Gento Gibamund Godas Godigisel Gunderic
+			Gunthamund Hilderic Hoamer Huneric Stilicho Theoderic Thrasamund Tzazon Visimar
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
+			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
+			Ildibad Lagariman Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha
+			Ovida Reccared Respa Rothesteus Ruias Sansalas Sarus Sidimund Sigeric Sigesar Sueridus
+			Swerilas Teia Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius
+			Tribigild Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia
+			Wereka Winguric Witiges
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Amalafrida
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Alla Amalaberga Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva Gaatha
+			Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho Ragnahild
+			Sunilda Theodegotha Virko
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Burgundian names: the kings of the Burgundian law (Gibica, Gundomar, Gislahar,
+# Gundahar), their successors to Godomar, and Hariulf of the royal people,
+# buried at Trier in the fourth century. The culture adds the Gothic list.
+# It takes in, at lower weight, the names of wk_name_list_gothic.
+wk_name_list_burgundian = {
+	dynasty_names = {
+		wk_dynn_gibicung wk_dynn_hanhavalding
+	}
+	cadet_dynasty_names = {
+		wk_dynn_gibicung wk_dynn_hanhavalding
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Chilperic Gibica Gislahar Godegisel Godomar Gundahar Gundioc Gundobad Gundomar Hanhavald
+			Hariulf Sigeric Sigismund
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
+			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
+			Ildibad Lagariman Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha
+			Ovida Reccared Respa Rothesteus Ruias Sansalas Sarus Sidimund Sigesar Sueridus Swerilas
+			Teia Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius
+			Tribigild Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia
+			Wereka Winguric Witiges
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Caretene Chrotechildis Ostrogotho Sedeleuba
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ragnahild Sunilda
+			Theodegotha Virko
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Gepid names: Fastida of the third century, Ardaric at Attila's side, and the
+# kings and princes of the fifth and sixth centuries. The culture adds the
+# Gothic list.
+# It takes in, at lower weight, the names of wk_name_list_gothic.
+# Houses: Fastida, king about 250, and Berig, who led Goths and Gepids from Scandza (Getica 25, 94).
+wk_name_list_gepid = {
+	dynasty_names = {
+		wk_dynn_fastiding wk_dynn_bering
+	}
+	cadet_dynasty_names = {
+		wk_dynn_fastiding wk_dynn_bering
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Ardaric Cunimund Elemund Fastida Mundo Thrasaric Thraustila Thurisind Thurismod
+			Trapstila Ustrigotthus
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
+			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
+			Ildibad Lagariman Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha
+			Ovida Reccared Respa Rothesteus Ruias Sansalas Sarus Sidimund Sigeric Sigesar Sueridus
+			Swerilas Teia Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius
+			Tribigild Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia
+			Wereka Winguric Witiges
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Austrigusa Rosamund
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Rugian names: the kings of Noricum in Eugippius' Life of Severinus and their
+# kin. The culture adds the Gothic list.
+# It takes in, at lower weight, the names of wk_name_list_gothic.
+# No Rugian is named before the fifth century; the houses are invented.
+wk_name_list_rugian = {
+	dynasty_names = {
+		wk_dynn_hrodiling wk_dynn_austiling
+	}
+	cadet_dynasty_names = {
+		wk_dynn_hrodiling wk_dynn_austiling
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Eraric Feletheus Ferderuchus Flaccitheus Frederic
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+			Ediulf Egathrax Eriulf Ermanaric Euric Fravitta Fritigern Gainas Gapt Geberic Gensimund
+			Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil Ildibad Lagariman
+			Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha Ovida Reccared Respa
+			Rothesteus Ruias Sansalas Sarus Sidimund Sigeric Sigesar Sueridus Swerilas Teia
+			Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius Tribigild
+			Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia Wereka
+			Winguric Witiges
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Giso
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Herulian names: Naulobatus of the third century, Rodulf of Jordanes, and the
+# Heruli in Roman service in Procopius. The culture adds the Gothic list.
+# It takes in, at lower weight, the names of wk_name_list_gothic.
+# Houses: Naulobatus, of the 260s, and an invented one.
+wk_name_list_herulian = {
+	dynasty_names = {
+		wk_dynn_naulobating wk_dynn_hariling
+	}
+	cadet_dynasty_names = {
+		wk_dynn_naulobating wk_dynn_hariling
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Aluith Aordus Aruth Beros Datius Fulcaris Grepes Naulobatus Ochus Pharas Philemuth
+			Rodulf Sindual Suartuas Todasius Uligagus Visandus
+		}
+		# from wk_name_list_gothic
+		1 = {
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
+			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
+			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
+			Ildibad Lagariman Leovigild Liuva Modares Munderic Nidada Odotheus Oduulf Ostrogotha
+			Ovida Reccared Respa Rothesteus Ruias Sansalas Sarus Sidimund Sigeric Sigesar Sueridus
+			Swerilas Teia Theodahad Theodoric Theudis Thiudimir Thorismud Thorismund Totila Triarius
+			Tribigild Tuluin Ulfila Valamir Videric Vidimir Vinitharius Vithimiris Vultuulf Wallia
+			Wereka Winguric Witiges
+		}
+	}
+	female_names = {
+		# from wk_name_list_gothic
+		1 = {
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}

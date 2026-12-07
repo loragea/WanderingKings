@@ -1,0 +1,128 @@
+﻿# The North Germanic cultures of 1 January 373: the peoples of southern
+# Sweden and Norway. Vanilla's keys swedish, geatish and norwegian are
+# overridden here whole. Changed from vanilla, and why:
+# - all three: created and parents go, which split them from the Norse in 900;
+#   here they are the peoples of Scandza Jordanes lists (Getica 16 to 25), and
+#   the Norse and Danes form later. The rune stones, a Viking-age custom, go.
+#   The name list is the runic names and the Iron Age legends'.
+# - swedish, named Suionic: Tacitus' Suiones are strong in fleets and obey one
+#   king with no limit on his power (Germania 44), so seafaring and hereditary
+#   hierarchy replace vanilla's assembly and zealotry.
+# - norwegian: the skalds' storytelling and the Viking-age trade of maritime
+#   mercantilism go; the fishermen of the coast come in.
+# Everything else is vanilla's, including the retinue (tradition_hird) that
+# stands in for coastal raiding without The Northern Lords: Tacitus describes
+# the chief's following (Germania 13 to 14).
+#
+# Vanilla's yearly split of the Norse, which would rewrite these cultures
+# from the unused norse culture, is stopped in common/on_action/wk_culture_setup.txt.
+
+# The Suiones, strong at sea, under kings with strong power (Tacitus,
+# Germania 44).
+swedish = {
+	color = { 0.25 0.5 0.75 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_north_germanic
+	language = language_norse
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_seafaring
+		tradition_hereditary_hierarchy
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_hird
+	}
+
+	name_list = wk_name_list_scandinavian
+
+	coa_gfx = { swedish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { northern_unit_gfx }
+	house_coa_frame = house_frame_21
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 1.0 1.0 }
+
+	ethnicities = {
+		70 = caucasian_northern_blond
+		15 = caucasian_northern_ginger
+		10 = caucasian_northern_brown_hair
+		5 = caucasian_northern_dark_hair
+	}
+}
+
+# The Geats of the lakes and plains south of the Suiones.
+geatish = {
+	color = { 200 175 40 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_north_germanic
+	language = language_norse
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_things
+		tradition_staunch_traditionalists
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_hird
+	}
+
+	name_list = wk_name_list_scandinavian
+
+	coa_gfx = { norse_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { northern_unit_gfx }
+	house_coa_frame = house_frame_21
+
+	ethnicities = {
+		70 = caucasian_northern_blond
+		15 = caucasian_northern_ginger
+		10 = caucasian_northern_brown_hair
+		5 = caucasian_northern_dark_hair
+	}
+}
+
+# The peoples of the Norwegian coast and valleys.
+norwegian = {
+	color = { 210 150 255 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_north_germanic
+	language = language_norse
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_things
+		tradition_fishermen
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_hird
+	}
+
+	name_list = wk_name_list_scandinavian
+
+	coa_gfx = { norwegian_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { northern_unit_gfx }
+	house_coa_frame = house_frame_21
+	house_coa_mask_offset = { 0.0 0.0 }
+	house_coa_mask_scale = { 1.0 1.0 }
+
+	ethnicities = {
+		70 = caucasian_northern_blond
+		15 = caucasian_northern_ginger
+		10 = caucasian_northern_brown_hair
+		5 = caucasian_northern_dark_hair
+	}
+}

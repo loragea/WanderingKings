@@ -1,0 +1,70 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# Moorish names of the Roman period: Tacfarinas and Mazippa in Tacitus, Aedemon,
+# Faraxen of the third century, the house of Nubel and Igmazen in Ammianus 29.5,
+# Masties and Masuna of the inscriptions, and the princes of Procopius and
+# Corippus. These are few, so the older Numidian and Mauretanian kings are
+# added at low weight. Women's names are fewer still: Firmus' sister Cyria and
+# Gildo's daughter Salvina bore Latin names, and the list takes in the Latin.
+# It takes in, at lower weight, the names of wk_name_list_numidian_kings, wk_name_list_latin.
+wk_name_list_moorish = {
+	dynasty_names = {
+		wk_dynn_nubelid wk_dynn_faraxenid wk_dynn_tacfarinatid wk_dynn_masinissid
+	}
+	cadet_dynasty_names = {
+		wk_dynn_nubelid wk_dynn_faraxenid wk_dynn_tacfarinatid wk_dynn_masinissid
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		6 = {
+			Aedemon Antalas Bezina Carcasan Cusina Dius Faraxen Firmus Garmul Gildo Guenfan Iabdas
+			Iaudas Ierna Ifisdaias Igmazen Mascezel Masties Mastigas Mastinas Masuna Mazippa Mazuca
+			Nubel Ortaias Sammac Tacfarinas
+		}
+		# from wk_name_list_numidian_kings
+		1 = {
+			Adherbal Bocchus Bogud Gauda Gulussa Hiempsal Juba Jugurtha Masinissa Massiva Micipsa
+			Syphax
+		}
+		# from wk_name_list_latin
+		1 = {
+			Ablabius Adelphius Aemilianus Albinus Alypius Amantius Ambrosius Anatolius Antoninus
+			Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus
+			Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus
+			Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius
+			Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus
+			Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius
+			Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus
+			Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus
+			Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Patricius Paulinus Philippus
+			Placidus Postumianus Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius
+			Romanus Rufinus Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus
+			Silvanus Simplicius Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus
+			Ursulus Valens Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus
+			Viventius Volusianus
+		}
+	}
+	female_names = {
+		# its own
+		6 = {
+			Cyria Salvina
+		}
+		# from wk_name_list_latin
+		1 = {
+			Aemilia Albina Antonia Aquilina Asella Avita Blaesilla Caecilia Constantia Constantina
+			Demetrias Eustochium Eutropia Fabiola Faltonia Fausta Felicitas Furia Galla Helena Julia
+			Juliana Justina Laeta Lea Licinia Lucina Marcella Marina Maxima Melania Paula Paulina
+			Perpetua Placidia Principia Proba Rufina Serena Severa Sulpicia Titiana Valeria Victoria
+		}
+	}
+	pat_grf_name_chance = 40
+	mat_grf_name_chance = 5
+	father_name_chance = 10
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+}

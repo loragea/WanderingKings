@@ -1,0 +1,88 @@
+﻿# The Greek-heritage cultures of 1 January 373.
+#
+# greek is vanilla's key (common/culture/cultures/00_byzantine.txt), overridden
+# here whole, so that vanilla content keyed on culture:greek keeps working.
+# Changed from vanilla, and why:
+# - traditions: vanilla's Roads to Power set is the medieval empire's. Dropped:
+#   the imperial tagmata, which the mod gives no culture at the start; the
+#   palace politics, which unlock the Varangian guard; the cultivated
+#   sophistication, a court culture of the middle Byzantine period, for which
+#   the philosophers of the eastern schools stand (Themistius, Libanius); and
+#   the fallbacks Roman legacy and Byzantine succession, which no culture gets.
+#   Kept: the Roman ceremonies with Roads to Power, and religious patronage,
+#   which vanilla gives with or without it (Valens favours the Homoian church).
+#   Formation fighting and written law, vanilla's fallbacks, are given
+#   outright. The legionary system joins them once its innovations exist
+#   (issues #56 and #58 in the project repository).
+# - name list: the Greek names of the fourth century, the nomen shown first.
+# Everything else is vanilla's.
+greek = {
+	color = greek
+
+	ethos = ethos_bureaucratic
+	heritage = heritage_byzantine
+	language = language_greek
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_formation_fighting
+		tradition_legalistic
+		tradition_philosopher_culture
+		tradition_religious_patronage
+	}
+	dlc_tradition = {
+		trait = tradition_ep3_roman_ceremonies
+		requires_dlc_flag = roads_to_power
+	}
+
+	name_list = wk_name_list_greek
+	name_order_convention = dynasty_always_first
+
+	coa_gfx = { byzantine_group_coa_gfx }
+	building_gfx = { byzantine_building_gfx }
+	clothing_gfx = { byzantine_clothing_gfx }
+	unit_gfx = { eastern_unit_gfx }
+	house_coa_frame = house_frame_02
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		86 = mediterranean_byzantine
+		9 = mediterranean_fair_hair
+		5 = mediterranean_ginger
+	}
+}
+
+# The Isaurians of the Taurus: hill people who keep the peace one year and raid
+# the next, and seize ships on the coast (Ammianus 14.2.1 to 2). Greek-speaking
+# by 373, with the Greek cities' gear and dress.
+wk_isaurian = {
+	color = { 0.6 0.4 0.25 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_byzantine
+	language = language_greek
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_mountaineers
+		tradition_mountain_homes
+		tradition_practiced_pirates
+	}
+
+	name_list = wk_name_list_isaurian
+
+	coa_gfx = { byzantine_group_coa_gfx }
+	building_gfx = { byzantine_building_gfx }
+	clothing_gfx = { byzantine_clothing_gfx }
+	unit_gfx = { eastern_unit_gfx }
+	house_coa_frame = house_frame_02
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		80 = mediterranean_byzantine
+		12 = mediterranean_dark_hair
+		8 = mediterranean_fair_hair
+	}
+}

@@ -1,0 +1,81 @@
+﻿# The Brythonic cultures of 1 January 373.
+
+# The Britons of the diocese: Brittonic speech, with Latin in the towns and
+# villas. Built on vanilla's welsh, which stays for the Welsh who form later.
+# The grain of the province fed the Rhine armies (Ammianus 18.2.3), the
+# uplands and the north were thinly Romanized, and the bards of the Celtic
+# peoples are an old custom.
+wk_british = {
+	color = { 0.75 0.2 0.2 }
+
+	ethos = ethos_stoic
+	heritage = heritage_brythonic
+	language = language_brythonic
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_agrarian
+		tradition_highland_warriors
+		tradition_poetry
+	}
+
+	name_list = wk_name_list_british
+
+	coa_gfx = { welsh_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { welsh_clothing_gfx western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		5 = caucasian_blond
+		30 = caucasian_ginger
+		35 = caucasian_brown_hair
+		30 = caucasian_dark_hair
+	}
+}
+
+# pictish is vanilla's key (common/culture/cultures/00_brythonic.txt),
+# overridden here whole. Changed from vanilla, and why: the Picts raided the
+# diocese by sea with the Scots in 367 (Ammianus 27.8.5), so with The Northern
+# Lords they are coastal warriors, in place of vanilla's poetry; without it,
+# seafarers. Everything else is vanilla's.
+pictish = {
+	color = hsv { 0.58 1.00 0.72 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_brythonic
+	language = language_brythonic
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_concubines
+		tradition_highland_warriors
+		tradition_hill_dwellers
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_seafaring
+	}
+
+	name_list = name_list_pictish
+
+	coa_gfx = { scottish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		5 = caucasian_blond
+		30 = caucasian_ginger
+		35 = caucasian_brown_hair
+		30 = caucasian_dark_hair
+	}
+}

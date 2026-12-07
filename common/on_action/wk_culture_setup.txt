@@ -1,0 +1,19 @@
+﻿# Setup of the cultures of 373 at game start, added to vanilla's on_game_start.
+
+on_game_start = {
+	on_actions = { wk_culture_setup }
+}
+
+wk_culture_setup = {
+	effect = {
+		# Vanilla splits the Norse into Swedes, Norwegians, Danes, Geats and
+		# Icelanders between 950 and 990 (common/on_action/yearly_on_actions.txt,
+		# event global_culture.0011), copying the unused norse culture's traditions
+		# over the mod's Scandinavian cultures. Its trigger asks that this global
+		# variable is not set; setting it is the narrowest way to stop the split.
+		set_global_variable = {
+			name = norse_culture_split
+			value = yes
+		}
+	}
+}
