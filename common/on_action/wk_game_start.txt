@@ -3610,12 +3610,13 @@ on_game_start_after_lobby = {
 		# Starting holy-site relics; since 1.20 a holy site without one is inactive.
 		historical_artifacts.0050
 		# Cut from vanilla: historical_artifacts.0023. Besides the starting banners
-		# and relics of royal courts, it gives regalia to the holders of vanilla's
-		# titles, which at 373 would hand Valens the Crown of Justinian and the
-		# Pentapyrgion and the Bishop of Rome the papal tiara. Three of its Persian
-		# artifacts test that a kingdom exists rather than that it is held, and
-		# fail at 373, where those kingdoms have no holder. The mod's own artifact
-		# setup will give the courts of 373 their banners and treasures.
+		# and relics of royal courts, and the Dynastic Imperial Seals of independent
+		# merit-government courts with All Under Heaven (the Jin court at 373), it
+		# gives regalia to the holders of vanilla's titles, which at 373 would hand
+		# Valens the Crown of Justinian and the Pentapyrgion and the Bishop of Rome
+		# the papal tiara. Three of its Persian artifacts test that a kingdom exists
+		# rather than that it is held, and fail at 373, where those kingdoms have no
+		# holder. The mod's own starting artifacts for 373 are loragea/WK-PM#48.
 		# Coronations: crowns for crowned rulers who lack one.
 		coronation_events.0302
 	}
