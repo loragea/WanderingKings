@@ -6,6 +6,12 @@
 # vanilla's own character history gives. These entries are added to vanilla's
 # history for the same titles, not a replacement of it. They go when the mod
 # writes its own history for these titles.
+#
+# Counties are not listed: the game refuses holder = 0 for a county ("set to be
+# destroyed") and keeps the dead holder. Five counties have one at 373
+# (c_cangzhou, c_hanzhou, c_jiangning, c_qingzhou, c_xiangyang); the game logs
+# each as a hole in history, as it logs every county with no holder, until the
+# mod's own history gives them a living one.
 
 d_et_bordeaux = {
 	330.1.1 = { holder = 0 } # et_bordeaux_867_11 died
@@ -25,26 +31,6 @@ d_et_jerusalem = {
 
 d_et_toledo = {
 	335.1.1 = { holder = 0 } # et_toledo_867_18 died
-}
-
-c_cangzhou = {
-	330.1.1 = { holder = 0 } # han_donghai_liu_14 died
-}
-
-c_hanzhou = {
-	246.1.1 = { holder = 0 } # han_lean_jiang_78 died
-}
-
-c_jiangning = {
-	370.1.1 = { holder = 0 } # han_lean_jiang_131 died
-}
-
-c_qingzhou = {
-	300.1.1 = { holder = 0 } # han_yang_taishan_29 died
-}
-
-c_xiangyang = {
-	278.12.27 = { holder = 0 } # han_yang_taishan_17 died
 }
 
 d_xinan = {
