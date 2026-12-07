@@ -33,12 +33,19 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 | `common/bookmarks/bookmarks/00_bookmarks.txt` | empty | Hides the 867, 1066 and 1178 bookmarks, which would start vanilla dates on the mod's setup. |
 | `common/bookmarks/groups/00_bookmark_groups.txt` | empty | Hides the empty 867, 1066 and 1178 year groups. |
 | `common/bookmarks/challenge_characters/00_challenge_characters.txt` | empty | Hides the challenge characters, which start at vanilla dates. |
+| `common/culture/eras/00_culture_eras.txt` | the five eras | The mod inserts its antique era, `wk_culture_era_late_antiquity`, between vanilla's tribal and early medieval keys, and moves the early medieval era's year and modifiers. The engine orders eras as they are defined, not by year, so a new era in a file of its own would come after vanilla's four; the file is replaced whole to put the antique era second. |
 
 ### Vanilla keys the mod overrides
 
 | Key | In | Value | Reason |
 | --- | --- | --- | --- |
 | `NCulture.FIRST_ERA_START_YEAR` | `common/defines/wk_defines.txt` | 1 (vanilla 476) | A bookmark dated before this year hangs the game at "Initializing Game". The mod's first era starts with the calendar, as the tribal era does. |
+| `building_holding_early_medieval_trigger` | `common/scripted_triggers/wk_building_requirement_triggers.txt` | asks for Late Antiquity | The second tier of the holding districts opens with the mod's antique era, in which the empires of 373 start. |
+| `legitimacy_era_value` and the five legitimacy gains vanilla halves before the early medieval era | `common/script_values/wk_legitimacy_values.txt` | Late Antiquity counts as vanilla's early medieval era | The empires of 373 need and gain legitimacy as a vanilla early medieval realm does; only the Iron Age is halved. |
+| `armored_horsemen`, `mangonel`, `cloud_ladder` | `common/men_at_arms_types/wk_maa_types.txt` | shown from Late Antiquity | Display only: vanilla shows them before they can be recruited from the early medieval era. |
+| `convert_to_feudalism_liege_converted_decision` | `common/decisions/wk_major_decisions.txt` | a liege in Late Antiquity is ahead of an Iron Age vassal | The bonus holdings for a tribal vassal behind his liege's era count the antique era. |
+
+A key redefined in a later file replaces vanilla's for scripted triggers, script values, men-at-arms types and decisions, so these copy only the entry they change, whole, and mark the change.
 
 ## Localization
 

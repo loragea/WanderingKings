@@ -1,0 +1,177 @@
+﻿# Wandering Kings: the five culture eras.
+#
+# This file replaces vanilla's common/culture/eras/00_culture_eras.txt whole, on
+# purpose (see docs/modding/conventions.md). The mod inserts its own antique
+# era, Late Antiquity, between vanilla's tribal and early medieval keys, moves
+# the early medieval era's year and modifiers, and keeps the high and late
+# medieval eras as vanilla has them. The design is WK-PM
+# docs/systems/technology-eras.md.
+#
+# The engine orders eras as they are defined, not by year: an era added in a
+# file that loads after vanilla's would come after the late medieval era. That
+# is why the file is replaced whole, with the antique era second. The years
+# rise in the same order. A culture cannot enter an era before its year, and
+# cannot leave an era that has no innovations. In history, join_era must name
+# the era after the culture's current one, so a culture is put in a later era
+# by joining each era in turn.
+
+# Iron Age. Vanilla's first era, unchanged: no modifiers. The mod's first era
+# starts with the calendar; NCulture.FIRST_ERA_START_YEAR in
+# common/defines/wk_defines.txt matches it.
+culture_era_tribal = {
+	year = 0
+}
+
+# Late Antiquity, the mod's antique era. It takes over what vanilla gives its
+# early medieval era: one more tradition slot, men-at-arms maintenance up 15
+# percent, and the second tier of the holding districts (the mod's override of
+# building_holding_early_medieval_trigger asks for this era). Court position
+# salaries and activity costs are script values that check vanilla's era keys,
+# so they still rise with the Early Middle Ages and the tooltips for them stay
+# there. The year is before 373, so the era is open from the start.
+# Its window illustration and frame, which the game looks up by the era's key,
+# are copies of vanilla's early medieval ones under this key.
+wk_culture_era_late_antiquity = {
+	year = 300
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+
+	culture_modifier = {
+		culture_tradition_max_add = 1
+	}
+
+	character_modifier = {
+		men_at_arms_maintenance = 0.15
+	}
+
+	custom = unlock_early_medieval_holding_tiers
+}
+
+# Early Middle Ages. Vanilla's key, opened in 600 instead of 843, without the
+# tradition slot, the maintenance rise and the holding tier that Late Antiquity
+# has taken, so that a culture in the later eras has vanilla's slots and costs.
+# The court position, activity and men-at-arms upgrade lines are vanilla's.
+culture_era_early_medieval = {
+	year = 600
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+
+	custom = more_expensive_court_positions
+	custom = increased_activity_cost
+
+	##################################################
+	# MAA Upgrades
+
+	# Cultural 
+	## Longbowmen
+	maa_upgrade = {
+		men_at_arms = longbowmen
+		damage = 10
+		toughness = 2
+	}
+
+	## Gakgung Archers
+	maa_upgrade = {
+		men_at_arms = gakgung_archers
+		damage = 5
+		toughness = 2
+	}
+}
+
+# High and Late Middle Ages: vanilla's, unchanged.
+culture_era_high_medieval = {
+	year = 1050
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+	
+	culture_modifier = {
+		culture_tradition_max_add = 1
+	}
+	
+	character_modifier = {
+		mercenary_hire_cost_mult = 0.15
+		men_at_arms_maintenance = 0.15
+	}
+
+	custom = more_expensive_court_positions
+	custom = increased_activity_cost
+	custom = unlock_high_medieval_holding_tiers
+	
+	##################################################
+	# MAA Upgrades
+
+	# Cultural 
+	## Longbowmen
+	maa_upgrade = {
+		men_at_arms = longbowmen
+		damage = 10
+		toughness = 2
+	}
+
+	## Gakgung Archers
+	maa_upgrade = {
+		men_at_arms = gakgung_archers
+		damage = 6
+		toughness = 2
+	}
+
+	## Fire Lancers
+	maa_upgrade = {
+		men_at_arms = fire_lancers
+		damage = 5
+		screen = 3
+	}
+}
+
+culture_era_late_medieval = {
+	year = 1200
+	invalid_for_government = tribal_government
+	invalid_for_government = nomad_government
+	invalid_for_government = herder_government
+	invalid_for_government = wanua_government
+	
+	culture_modifier = {
+		culture_tradition_max_add = 1
+	}
+
+	character_modifier = {
+		mercenary_hire_cost_mult = 0.15
+		men_at_arms_maintenance = 0.15
+	}
+
+	custom = more_expensive_court_positions
+	custom = increased_activity_cost
+	custom = unlock_late_medieval_holding_tiers
+	
+
+	##################################################
+	# MAA Upgrades
+
+	# Cultural 
+	## Longbowmen
+	maa_upgrade = {
+		men_at_arms = longbowmen
+		damage = 10
+		toughness = 2
+	}
+
+	## Gakgung Archers
+	maa_upgrade = {
+		men_at_arms = gakgung_archers
+		damage = 8
+		toughness = 2
+	}
+
+	## Fire Lancers
+	maa_upgrade = {
+		men_at_arms = fire_lancers
+		damage = 8
+		screen = 5
+	}
+}

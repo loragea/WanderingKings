@@ -1,0 +1,153 @@
+﻿# Wandering Kings: decisions the mod's eras change.
+#
+# Each entry here replaces vanilla's decision of the same key, copied whole from
+# vanilla 1.21.1.1 (the file named above it).
+
+# From common/decisions/80_major_decisions.txt. A tribal vassal who feudalizes
+# after his liege gets bonus cities and temples when the liege's culture is in a
+# later era than his own. Vanilla checks the three medieval eras; the mod adds
+# its antique era, Late Antiquity, so that a tribal vassal of a feudal liege in
+# that era, such as an Arab chief under the Persian King of Kings, gets the
+# bonus (WK-PM docs/systems/technology-eras.md). The decision is shown only
+# under a feudal, clan or Japanese feudal liege, so it never applies under the
+# administrative Roman emperors. The rest is vanilla's.
+convert_to_feudalism_liege_converted_decision = {
+	picture = {
+		trigger = {
+			has_tgp_dlc_trigger = yes
+			liege = {
+				culture = { has_cultural_pillar = heritage_japonic }
+			}
+		}
+		reference = "gfx/interface/illustrations/decisions/tgp_dominance.dds"
+	}
+	picture = {
+		trigger = {
+			liege = {
+				government_has_flag = government_is_clan
+			}
+		}
+		reference = "gfx/interface/illustrations/event_scenes/bp1_courtyard_mena.dds"
+	}
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	sort_order = 100
+	desc = convert_to_feudalism_liege_converted_decision_desc
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 72
+		duchy = 36
+		kingdom = 36
+		empire = 36
+		hegemony = 36
+	}
+
+	is_shown = {
+		government_has_flag = government_is_tribal
+		liege ?= {
+			OR = {
+				government_has_flag = government_is_feudal
+				government_has_flag = government_is_clan
+				government_has_flag = government_is_japan_feudal
+			}
+		}
+	}
+
+	is_valid = {
+		OR = {
+			has_realm_law = tribal_authority_1
+			has_realm_law = tribal_authority_2
+			has_realm_law = tribal_authority_3
+		}
+		custom_description = {
+			text = faith_is_reformed
+			subject = root
+			faith = { NOT = { has_doctrine_parameter = unreformed } }
+		}
+		trigger_if = {
+			limit = { government_has_flag = government_is_wanua }
+			faith = { has_doctrine = doctrine_monotheist }
+		}
+		custom_description = {
+			text = recent_conversion_to_tribalism
+			NOT = { has_character_flag = just_converted_to_tribalism }
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		custom_tooltip = {
+			text = permafrost_feudal_ban
+			NOT = { culture = { has_cultural_parameter = permafrost_cannot_become_feudal } }
+		}
+	}
+
+	cost = {
+		prestige = 250
+	}
+
+	effect = {
+		trigger_event = major_decisions.0001
+		save_scope_as = actor
+		# Bonus Cities and Temples only when the liege's culture is in a later era than ours
+		save_scope_value_as = {
+			name = feudalize_bonus_holdings
+			value = no
+		}
+		if = {
+			limit = {
+				liege ?= {
+					OR = {
+						AND = { # Wandering Kings: the mod's antique era
+							culture = { has_cultural_era_or_later = wk_culture_era_late_antiquity }
+							root.culture = {
+								NOT = { has_cultural_era_or_later = wk_culture_era_late_antiquity }
+							}
+						}
+						AND = {
+							culture = { has_cultural_era_or_later = culture_era_early_medieval }
+							root.culture = {
+								NOT = { has_cultural_era_or_later = culture_era_early_medieval }
+							}
+						}
+						AND = {
+							culture = { has_cultural_era_or_later = culture_era_high_medieval }
+							root.culture = {
+								NOT = { has_cultural_era_or_later = culture_era_high_medieval }
+							}
+						}
+						AND = {
+							culture = { has_cultural_era_or_later = culture_era_late_medieval }
+							root.culture = {
+								NOT = { has_cultural_era_or_later = culture_era_late_medieval }
+							}
+						}
+					}
+				}
+			}
+			save_scope_value_as = {
+				name = feudalize_bonus_holdings
+				value = yes
+			}
+		}
+		convert_whole_realm_to_feudalism_effect = yes
+		hidden_effect = {
+			every_vassal = {
+				trigger_event = {
+					id = major_decisions.0002
+					days = 3
+				}
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

@@ -1,0 +1,13 @@
+﻿# Wandering Kings: building requirement triggers the mod's eras change.
+#
+# Each trigger here replaces vanilla's trigger of the same key in
+# common/scripted_triggers/00_building_requirement_triggers.txt.
+
+# The second tier of the castle, city, temple and temple citadel holding
+# districts. Vanilla opens it with the early medieval era; the mod opens it with
+# its antique era, Late Antiquity, so that the Roman and Persian cities of 373
+# can build it (WK-PM docs/systems/technology-eras.md). The building files that
+# read this trigger are vanilla's.
+building_holding_early_medieval_trigger = {
+	culture = { has_cultural_era_or_later = wk_culture_era_late_antiquity }
+}
