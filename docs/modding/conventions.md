@@ -34,6 +34,12 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 | `common/bookmarks/groups/00_bookmark_groups.txt` | empty | Hides the empty 867, 1066 and 1178 year groups. |
 | `common/bookmarks/challenge_characters/00_challenge_characters.txt` | empty | Hides the challenge characters, which start at vanilla dates. |
 
+### Vanilla keys the mod overrides
+
+| Key | In | Value | Reason |
+| --- | --- | --- | --- |
+| `NCulture.FIRST_ERA_START_YEAR` | `common/defines/wk_defines.txt` | 1 (vanilla 476) | A bookmark dated before this year hangs the game at "Initializing Game". The mod's first era starts with the calendar, as the tribal era does. |
+
 ## Localization
 
 - English is written first and is the source for other languages.

@@ -1,0 +1,12 @@
+﻿# Wandering Kings: defines the mod changes. Each key here replaces vanilla's
+# value from common/defines/00_defines.txt; every other define keeps vanilla's.
+
+NCulture = {
+	# Vanilla sets 476. A bookmark dated before this year hangs the game at
+	# "Initializing Game", with nothing in the logs, so the 373 bookmark needs an
+	# earlier year. The mod's first era starts at the beginning of the calendar,
+	# as culture_era_tribal does (year 0 in common/culture/eras/00_culture_eras.txt).
+	# 1 is the value tested to load the 373 bookmark. No vanilla script, GUI or
+	# localization reads this define.
+	FIRST_ERA_START_YEAR = 1
+}
