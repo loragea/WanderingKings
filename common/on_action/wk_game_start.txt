@@ -27,10 +27,12 @@
 
 # ck3-tiger does not yet know these 1.21 script tokens, which vanilla uses
 # throughout. Only its unknown-field reports that name them are suppressed, and
-# in this file only.
+# in this file only. Tiger checks nothing after an unknown token, neither the
+# rest of a link chain nor the block it opens, so lines that use these tokens
+# are checked against vanilla by hand. trade_market, which starts link chains,
+# is suppressed only on its lines.
 # tiger-ignore(file, key=unknown-field, text="`add_great_district`")
 # tiger-ignore(file, key=unknown-field, text="`has_special_district_slot`")
-# tiger-ignore(file, key=unknown-field, text="`trade_market`")
 # tiger-ignore(file, key=unknown-field, text="`prosperity_level`")
 # tiger-ignore(file, key=unknown-field, text="`any_trade_good_category`")
 # tiger-ignore(file, key=unknown-field, text="`is_governor`")
@@ -2939,9 +2941,12 @@ on_game_start_after_lobby = {
 					if = {
 						limit = {
 							is_from_ruler_designer = yes
-							exists = location.barony.trade_market.trade_market_owner.title_province
+							# ck3-tiger does not know trade_market and checks nothing after it: this chain is checked against vanilla by hand
+							# tiger-ignore(key=unknown-field, text="`trade_market`")
+							exists = location.barony.trade_market.trade_market_capital.title_province
 						}
-						location.barony.trade_market.trade_market_owner.title_province = { save_temporary_scope_as = merchant_market_capital }
+						# tiger-ignore(key=unknown-field, text="`trade_market`")
+						location.barony.trade_market.trade_market_capital.title_province = { save_temporary_scope_as = merchant_market_capital }
 						random_held_title = {
 							limit = { is_noble_family_title = yes }
 							# tiger-ignore(key=strict-scopes) saved just above through trade_market which ck3-tiger does not know
