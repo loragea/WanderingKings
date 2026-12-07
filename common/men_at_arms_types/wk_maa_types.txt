@@ -1,0 +1,160 @@
+﻿# Wandering Kings: men-at-arms types whose display the mod's eras change.
+#
+# Each entry here replaces vanilla's entry of the same key, copied whole from
+# vanilla 1.21.1.1 (the file named above it). The only change is in
+# should_show_when_unavailable: vanilla shows these regiments, before a culture
+# can recruit them, from the early medieval era; the mod shows them from its
+# antique era, Late Antiquity, in which the Roman and Persian cultures of 373
+# start (WK-PM docs/systems/technology-eras.md). Who can recruit them is
+# decided by can_recruit, which asks for an innovation and is vanilla's.
+
+# Provision costs, as vanilla's men-at-arms files set them.
+@provisions_cost_cavalry_expensive = 21
+@provisions_cost_special_moderate = 12
+
+# From common/men_at_arms_types/00_maa_types.txt.
+armored_horsemen = {
+	type = heavy_cavalry
+
+	damage = 100
+	toughness = 35
+	pursuit = 20
+	screen = 0
+
+	# ck3-tiger does not yet know this 1.21 field, which vanilla uses on many regiments.
+	# tiger-ignore(key=unknown-field)
+	control_value = 8
+
+	terrain_bonus = {
+		plains = { damage = 30 }
+		drylands = { damage = 30 }
+		hills = { damage = -20 }
+		mountains = { damage = -75 }
+		desert_mountains = { damage = -75 }
+		wetlands = { damage = -75 toughness = -10 pursuit = -10 }
+	}
+
+	counters = {
+		archers = 1
+		gunpowder = 1
+	}
+
+	can_recruit = {
+		culture = {
+			has_innovation = innovation_arched_saddle
+		}
+		NOR = {
+			government_has_flag = government_is_in_steppe
+			government_has_flag = government_is_merchant
+		}
+		NOT = {
+			culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+		}
+	}
+
+	should_show_when_unavailable = {
+		government_allows = subject_men_at_arms
+		culture = { has_cultural_era_or_later = wk_culture_era_late_antiquity } # vanilla: culture_era_early_medieval
+		NOT = { has_access_to_maa = nomad_lancers }
+	}
+
+	access_through_subject = {
+		NOT = { has_access_to_maa = nomad_lancers }
+	}
+
+	winter_bonus = {
+		normal_winter = { damage = -10 toughness = -5 }
+		harsh_winter = { damage = -20 toughness = -10 }
+	}
+
+	buy_cost = { gold = heavy_cavalry_recruitment_cost }
+	low_maintenance_cost = { gold = heavy_cavalry_low_maint_cost }
+	high_maintenance_cost = { gold = heavy_cavalry_high_maint_cost }
+	provision_cost = @provisions_cost_cavalry_expensive
+
+	stack = 50
+	ai_quality = { value = culture_ai_weight_heavy_cavalry }
+
+	illustration = {
+		trigger = {
+			should_use_asian_maa_graphics = yes
+		}
+
+		reference = heavy_cavalry_asia
+	}
+
+	illustration = {
+		reference = heavy_cavalry
+	}
+}
+# From common/men_at_arms_types/00_maa_types.txt.
+mangonel = {
+	type = siege_weapon
+	fights_in_main_phase = no
+
+	damage = 0
+	toughness = 12
+
+	siege_tier = 2
+	siege_value = 0.3
+
+	can_recruit = {
+		culture = {
+			has_innovation = innovation_mangonel
+			culture_uses_eastern_siege_weapons_trigger = no
+		}
+		NOR = {
+			government_has_flag = government_is_in_steppe
+			government_has_flag = government_is_merchant
+		}
+	}
+
+	should_show_when_unavailable = {
+		government_allows = subject_men_at_arms
+		culture = { has_cultural_era_or_later = wk_culture_era_late_antiquity } # vanilla: culture_era_early_medieval
+	}
+
+	buy_cost = { gold = mangonel_recruitment_cost }
+	low_maintenance_cost = { gold = mangonel_low_maint_cost }
+	high_maintenance_cost = { gold = mangonel_high_maint_cost }
+	provision_cost = @provisions_cost_special_moderate
+
+	stack = 10
+	allowed_in_hired_troops = no
+}
+# From common/men_at_arms_types/10_tgp_maa_types.txt.
+cloud_ladder = {
+	type = siege_weapon
+	fights_in_main_phase = no
+
+	damage = 0
+	toughness = 12
+
+	siege_tier = 2
+	siege_value = 0.3
+
+	can_recruit = {
+		culture = {
+			has_innovation = innovation_mangonel
+			culture_uses_eastern_siege_weapons_trigger = yes
+		}
+		NOR = {
+			government_has_flag = government_is_in_steppe
+			government_has_flag = government_is_merchant
+		}
+	}
+
+	should_show_when_unavailable = {
+		government_allows = subject_men_at_arms
+		culture = { has_cultural_era_or_later = wk_culture_era_late_antiquity } # vanilla: culture_era_early_medieval
+	}
+
+	buy_cost = { gold = cloud_ladder_recruitment_cost }
+	low_maintenance_cost = { gold = cloud_ladder_low_maint_cost }
+	high_maintenance_cost = { gold = cloud_ladder_high_maint_cost }
+	provision_cost = @provisions_cost_special_moderate
+
+	stack = 10
+	allowed_in_hired_troops = no
+	icon = cloud_ladder
+}
