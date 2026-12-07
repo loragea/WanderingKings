@@ -1,0 +1,273 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# Frankish names: the Frankish kings and Roman officers of Ammianus and the
+# fourth century (Mallobaudes, Merobaudes, Bauto, Richomeres, Arbogast), the
+# Merovingians and their nobles in Gregory of Tours. Dynasties: the Merovings,
+# Arnulfings and Agilolfings are attested later; the rest are invented, in the
+# patronymic form of a fourth-century Frankish name.
+wk_name_list_frankish = {
+	dynasty_names = {
+		wk_dynn_meroving wk_dynn_arnulfing wk_dynn_agilolfing wk_dynn_mallobauding
+		wk_dynn_gennobauding wk_dynn_marcomering wk_dynn_richomering wk_dynn_teutomering
+		wk_dynn_chlodioning wk_dynn_ascaring
+	}
+	cadet_dynasty_names = {
+		wk_dynn_meroving wk_dynn_arnulfing wk_dynn_agilolfing wk_dynn_mallobauding
+		wk_dynn_gennobauding wk_dynn_marcomering wk_dynn_richomering wk_dynn_teutomering
+		wk_dynn_chlodioning wk_dynn_ascaring
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		Aega Ansegisel Ansovald Arbogast Arnulf Ascaric Austrovald Badegisel Bauto Berthar
+		Berthefried Bobo Bonitus Boso Carloman Chararic Charibert Charietto Childebert Childeric
+		Chilperic Chloderic Chlodio Chlodomer Chlodulf Chlothar Chramn Chrodin Chrodobert
+		Clodoald Clovis Dagobert Drogo Erchinoald Faro Gararic Gennobaudes Genobaud Godin Gogo
+		Grimoald Gundovald Gundulf Guntram Herpin Hugobert Landeric Laniogaisus Leudast
+		Leudegisel Malarich Mallobaudes Marcomer Merobaudes Merogaisus Merovech Pippin Ragnachar
+		Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno Teutomeres Theudebald Theudebert
+		Theuderic Ursio Waddo Wandalen Warnachar
+	}
+	female_names = {
+		Albofled Aregund Audofleda Audovera Austrechild Basina Bathild Begga Bertha Berthegund
+		Bilichild Chlodosind Chrodechild Chrodtrude Chunsina Deuteria Fredegund Gertrude
+		Himnechild Ingoberga Ingund Itta Lanthechild Marcatrude Marcovefa Merofled Nanthild
+		Plectrude Radegund Ragnetrude Theudechild Theudogild Ultrogotha Wisigard
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Alamannic names: the kings and nobles of Ammianus, from Chnodomar at
+# Strasbourg to Macrian and Fraomar, the Alamanni in Roman service, and the
+# Alamannic dukes and nobles of the sixth to eighth centuries. Women's names
+# come from the later Alamannic and Swabian nobility, as the earlier sources
+# name none.
+# It takes in, at lower weight, the names of wk_name_list_frankish.
+wk_name_list_alamannic = {
+	dynasty_names = {
+		wk_dynn_chnodomaring wk_dynn_vadomaring wk_dynn_macrianing wk_dynn_hortaring
+		wk_dynn_fraomaring wk_dynn_agenariching wk_dynn_gundomading
+	}
+	cadet_dynasty_names = {
+		wk_dynn_chnodomaring wk_dynn_vadomaring wk_dynn_macrianing wk_dynn_hortaring
+		wk_dynn_fraomaring wk_dynn_agenariching wk_dynn_gundomading
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Agenarich Agilo Berthold Bitheridus Butilin Chnodomar Crocus Fraomar Gibuld Gotfrid
+			Gundomad Gunzo Hariobaud Hortar Huoching Lantfrid Latinus Leuthari Macrian Mederich Nebi
+			Priarius Rando Scudilo Serapio Suomar Theudebald Uncilin Urius Ursicinus Vadomar
+			Vestralp Vithicabius Willehari
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Aega Ansegisel Ansovald Arbogast Arnulf Ascaric Austrovald Badegisel Bauto Berthar
+			Berthefried Bobo Bonitus Boso Carloman Chararic Charibert Charietto Childebert Childeric
+			Chilperic Chloderic Chlodio Chlodomer Chlodulf Chlothar Chramn Chrodin Chrodobert
+			Clodoald Clovis Dagobert Drogo Erchinoald Faro Gararic Gennobaudes Genobaud Godin Gogo
+			Grimoald Gundovald Gundulf Guntram Herpin Hugobert Landeric Laniogaisus Leudast
+			Leudegisel Malarich Mallobaudes Marcomer Merobaudes Merogaisus Merovech Pippin Ragnachar
+			Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno Teutomeres Theudebert Theuderic
+			Ursio Waddo Wandalen Warnachar
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Adalinda Berta Gerberga Hadwig Hildegard Hiltrude Imma Irmingard Kunigunde Liutgard
+			Odilia Reginlint Swanahild Theutberga
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bathild Begga Bertha Berthegund
+			Bilichild Chlodosind Chrodechild Chrodtrude Chunsina Deuteria Fredegund Gertrude
+			Himnechild Ingoberga Ingund Itta Lanthechild Marcatrude Marcovefa Merofled Nanthild
+			Plectrude Radegund Ragnetrude Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Quadic and Marcomannic names: the kings of Tacitus and Dio (Maroboduus,
+# Vannius, Ballomar, Ariogaesus), those of Ammianus (Gabinius, Araharius,
+# Agilimund, Viduarius, Vitrodorus) and Fritigil, queen of the Marcomanni about
+# 396. The culture adds the Alamannic list, since both were Suebi.
+# It takes in, at lower weight, the names of wk_name_list_alamannic, wk_name_list_frankish.
+wk_name_list_quadi = {
+	dynasty_names = {
+		wk_dynn_vanniing wk_dynn_gabiniing wk_dynn_viduariing
+	}
+	cadet_dynasty_names = {
+		wk_dynn_vanniing wk_dynn_gabiniing wk_dynn_viduariing
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Agilimund Araharius Ariogaesus Ballomar Battarius Catualda Furtius Gabinius Italicus
+			Maroboduus Sido Tudrus Vangio Vannius Vibilius Viduarius Vitrodorus
+		}
+		# from wk_name_list_alamannic
+		1 = {
+			Agenarich Agilo Berthold Bitheridus Butilin Chnodomar Crocus Fraomar Gibuld Gotfrid
+			Gundomad Gunzo Hariobaud Hortar Huoching Lantfrid Latinus Leuthari Macrian Mederich Nebi
+			Priarius Rando Scudilo Serapio Suomar Theudebald Uncilin Urius Ursicinus Vadomar
+			Vestralp Vithicabius Willehari
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Aega Ansegisel Ansovald Arbogast Arnulf Ascaric Austrovald Badegisel Bauto Berthar
+			Berthefried Bobo Bonitus Boso Carloman Chararic Charibert Charietto Childebert Childeric
+			Chilperic Chloderic Chlodio Chlodomer Chlodulf Chlothar Chramn Chrodin Chrodobert
+			Clodoald Clovis Dagobert Drogo Erchinoald Faro Gararic Gennobaudes Genobaud Godin Gogo
+			Grimoald Gundovald Gundulf Guntram Herpin Hugobert Landeric Laniogaisus Leudast
+			Leudegisel Malarich Mallobaudes Marcomer Merobaudes Merogaisus Merovech Pippin Ragnachar
+			Rauching Richomeres Sigibert Sigobert Sunnegisil Sunno Teutomeres Theudebert Theuderic
+			Ursio Waddo Wandalen Warnachar
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Fritigil
+		}
+		# from wk_name_list_alamannic
+		1 = {
+			Adalinda Berta Gerberga Hadwig Hildegard Hiltrude Imma Irmingard Kunigunde Liutgard
+			Odilia Reginlint Swanahild Theutberga
+		}
+		# from wk_name_list_frankish
+		1 = {
+			Albofled Aregund Audofleda Audovera Austrechild Basina Bathild Begga Bertha Berthegund
+			Bilichild Chlodosind Chrodechild Chrodtrude Chunsina Deuteria Fredegund Gertrude
+			Himnechild Ingoberga Ingund Itta Lanthechild Marcatrude Marcovefa Merofled Nanthild
+			Plectrude Radegund Ragnetrude Theudechild Theudogild Ultrogotha Wisigard
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Saxon names: the founders of the Saxon kingdoms in Britain in the Chronicle
+# and Bede, the continental Saxons of the eighth and ninth centuries, and the
+# Hildebrand lay. Dynasties are the royal houses of the early kingdoms in their
+# patronymic form.
+# It takes in, at lower weight, the names of wk_name_list_anglian.
+wk_name_list_saxon = {
+	dynasty_names = {
+		wk_dynn_cerdicing wk_dynn_oiscing wk_dynn_aescing wk_dynn_cissing wk_dynn_widukinding
+		wk_dynn_liudolfing
+	}
+	cadet_dynasty_names = {
+		wk_dynn_cerdicing wk_dynn_oiscing wk_dynn_aescing wk_dynn_cissing wk_dynn_widukinding
+		wk_dynn_liudolfing
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Abbio Aelle Aesc Altfrid Bruno Caedwalla Ceawlin Centwine Cenwalh Ceol Ceolwulf Cerdic
+			Cissa Cutha Cuthwulf Cwichelm Cymen Cynegils Cynric Eadbald Ecbert Eormenric Erconberht
+			Hadubrand Hathumar Hengest Heribrant Hessi Hiltibrant Horsa Immed Ine Liudger Liudolf
+			Octa Offa Saeberht Saeward Sebbi Sigeberht Sighere Sledd Swaefred Swithhelm Thankmar
+			Unwan Warin Wichmann Widukind Wlencing
+		}
+		# from wk_name_list_anglian
+		1 = {
+			Adda Aethelhere Aethelric Aldwulf Angeltheow Anna Cnebba Creoda Cynewald Eanfrith Ecgric
+			Edwin Eni Eomer Eoppa Eowa Esa Frithuwulf Garmund Glappa Hemming Hussa Icel Ida Ingui
+			Osric Oswald Oswiu Penda Pybba Raedwald Theodric Tytila Wehha Wermund Wiglaf Wihtlaeg
+			Wuffa Wuscfrea Yffi
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Aebbe Aelfthryth Aethelburh Cuthburh Cwenburh Eadburh Eanswith Eormenhild Gerberga
+			Hathui Hathumod Imma Liutgard Mildred Oda Reginlind Saethryth Seaxburh
+		}
+		# from wk_name_list_anglian
+		1 = {
+			Acha Aelfflaed Aethelthryth Bebba Begu Breguswith Cyneburh Cyneswith Eanflaed Ecgburh
+			Eormenburh Heiu Hereswith Hild Hildelith Mildburh Mildgyth Osthryth Thryth Werburh
+			Wihtburh Wilburh
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
+
+# Anglian names: the kings of Angel in Widsith and the Mercian genealogy
+# (Wihtlaeg, Wermund, Offa, Angeltheow), and the Anglian kings and queens of
+# Mercia, Northumbria and East Anglia in Bede. Dynasties are the royal houses
+# of the Anglian kingdoms in their patronymic form.
+# It takes in, at lower weight, the names of wk_name_list_saxon.
+wk_name_list_anglian = {
+	dynasty_names = {
+		wk_dynn_icling wk_dynn_wuffing wk_dynn_iding wk_dynn_yffing wk_dynn_offing
+		wk_dynn_wermunding
+	}
+	cadet_dynasty_names = {
+		wk_dynn_icling wk_dynn_wuffing wk_dynn_iding wk_dynn_yffing wk_dynn_offing
+		wk_dynn_wermunding
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Adda Aethelhere Aethelric Aldwulf Angeltheow Anna Cnebba Creoda Cynewald Eanfrith Ecgric
+			Edwin Eni Eomer Eoppa Eowa Esa Frithuwulf Garmund Glappa Hemming Hussa Icel Ida Ingui
+			Offa Osric Oswald Oswiu Penda Pybba Raedwald Sigeberht Theodric Tytila Wehha Wermund
+			Wiglaf Wihtlaeg Wuffa Wuscfrea Yffi
+		}
+		# from wk_name_list_saxon
+		1 = {
+			Abbio Aelle Aesc Altfrid Bruno Caedwalla Ceawlin Centwine Cenwalh Ceol Ceolwulf Cerdic
+			Cissa Cutha Cuthwulf Cwichelm Cymen Cynegils Cynric Eadbald Ecbert Eormenric Erconberht
+			Hadubrand Hathumar Hengest Heribrant Hessi Hiltibrant Horsa Immed Ine Liudger Liudolf
+			Octa Saeberht Saeward Sebbi Sighere Sledd Swaefred Swithhelm Thankmar Unwan Warin
+			Wichmann Widukind Wlencing
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Acha Aebbe Aelfflaed Aethelburh Aethelthryth Bebba Begu Breguswith Cwenburh Cyneburh
+			Cyneswith Eanflaed Ecgburh Eormenburh Heiu Hereswith Hild Hildelith Mildburh Mildgyth
+			Osthryth Seaxburh Thryth Werburh Wihtburh Wilburh
+		}
+		# from wk_name_list_saxon
+		1 = {
+			Aelfthryth Cuthburh Eadburh Eanswith Eormenhild Gerberga Hathui Hathumod Imma Liutgard
+			Mildred Oda Reginlind Saethryth
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+}
