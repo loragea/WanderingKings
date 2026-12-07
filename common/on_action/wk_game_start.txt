@@ -6,7 +6,7 @@
 # trimmed from outside; the mod owns on_game_start and on_game_start_after_lobby
 # here instead.
 #
-# What stays: blocks copied from vanilla 1.21.0.3 that work at any start date and
+# What stays: blocks copied from vanilla 1.21.1.1 that work at any start date and
 # that the game's mechanics, DLC content, DLC fallbacks or game rules rely on.
 # Each one says why it stays. Where a kept block was shortened or adapted to
 # 373, the comment says what changed.
@@ -18,11 +18,12 @@
 # Silk Road lists, which the mod's own setup must seed), tributary setup,
 # regional crafts of medieval date, struggles, the HRE setup, the Byzantine
 # starting setups (Armenian vassals, backwater counties, the Varangian Guard),
-# adventurer camp purposes for named characters, Japanese and Korean setup,
-# Guelphs and Ghibellines, historical merchant companies, monastic and military
-# orders, the Hungarian migration rule, the Ruler of Munster and Norman conquest
-# rules, achievements, and debug portraits. The mod's own start setup
-# (acceptance, regencies, modifiers and the like) is added here as the 373
+# adventurer camp purposes for named characters, the Norse adventurer events,
+# Japanese and Korean setup, historical house relations and blocs, Guelphs and
+# Ghibellines, historical merchant companies, monastic and military orders, the
+# Hungarian migration rule, the Ruler of Munster and Norman conquest rules,
+# achievements, the easter-egg duel, and debug portraits. The mod's own start
+# setup (acceptance, regencies, modifiers and the like) is added here as the 373
 # history is written.
 
 # ck3-tiger does not yet know these 1.21 script tokens, which vanilla uses
@@ -44,6 +45,9 @@ on_game_start = {
 	effect = {
 		# Marks the first day; vanilla script checks this variable.
 		set_global_variable = { name = is_game_start_date days = 1 }
+		# Tenet statuses come from faith history at the start date; vanilla calls this
+		# at every start.
+		setup_rite_tenet_permissions_effect = yes
 
 		# Ten years without epidemics at the start, at any date.
 		set_global_variable = {
@@ -92,6 +96,37 @@ on_game_start = {
 							change_government = tribal_government
 						}
 					}
+				}
+			}
+		}
+
+		# Without All Under Heaven, its mandala, wanua and governance districts are removed.
+		# ck3-tiger does not know these two 1.21 tokens, which vanilla uses throughout.
+		# tiger-ignore(block, key=unknown-field, text="`province_has_district`")
+		# tiger-ignore(block, key=unknown-field, text="`remove_district_type`")
+		if = {
+			limit = {
+				has_tgp_dlc_trigger = no
+			}
+			every_province = {
+				limit = {
+					OR = {
+						province_has_district = mandala_district
+						province_has_district = tribal_wanua_district
+						province_has_district = governance_district
+					}
+				}
+				if = {
+					limit = { province_has_district = mandala_district }
+					remove_district_type = mandala_district
+				}
+				if = {
+					limit = { province_has_district = tribal_wanua_district }
+					remove_district_type = tribal_wanua_district
+				}
+				if = {
+					limit = { province_has_district = governance_district }
+					remove_district_type = governance_district
 				}
 			}
 		}
@@ -1447,8 +1482,10 @@ on_game_start = {
 
 on_game_start_after_lobby = {
 	effect = {
-		# Succession is calculated once, at the end of this block.
+		# Succession and rite divergence are calculated once, at the end of this block.
 		disable_succession_calculation = yes
+		# tiger-ignore(key=unknown-field, text="`disable_rite_divergence`") an effect vanilla uses here
+		disable_rite_divergence = yes
 
 		# Keeps the Great Steppe from firing its season-change event on the first day.
 		situation:the_great_steppe ?= {
@@ -2128,11 +2165,13 @@ on_game_start_after_lobby = {
 			else_if = {
 				limit = {
 					government_has_flag = government_is_herder
-					gold > 0
 				}
-				remove_short_term_gold = gold
-				add_gold = { 1 10 }
-				# We're fine with them having 10 gold max
+				if = {
+					limit = { gold > 0 }
+					remove_short_term_gold = gold
+					add_gold = { 1 10 }
+					# We're fine with them having 10 gold max
+				}
 
 				if = {
 					limit = {
@@ -2976,16 +3015,6 @@ on_game_start_after_lobby = {
 							add_realm_law_skip_effects = company_purpose_family
 							merchant_company_law_remove_purpose_effect = yes
 						}
-						if = {
-							limit = {
-								OR = {
-									has_realm_law = company_size_medium
-									has_realm_law = company_size_large
-									has_realm_law = company_size_huge
-								}
-							}
-							add_realm_law_skip_effects = company_size_small
-						}
 					}
 					# Starting company purposes.
 					if = {
@@ -3014,8 +3043,8 @@ on_game_start_after_lobby = {
 					if = {
 						limit = { is_ai = yes }
 						set_starting_company_size_effect = yes
-						set_starting_company_acumen_effect = yes
 					}
+					set_starting_company_acumen_effect = yes # player's acumen should also match starting size
 				}
 				### GDP REPUBLIC SETUP ###
 				else_if = {
@@ -3369,7 +3398,7 @@ on_game_start_after_lobby = {
 		every_ruler = {
 			limit = {
 				has_treasury = yes
-				# tiger-ignore(key=unknown-field, text="`is_treasury_budget_controller`") a 1.21.1 trigger that vanilla uses here
+				# tiger-ignore(key=unknown-field, text="`is_treasury_budget_controller`") a trigger vanilla uses here
 				is_treasury_budget_controller = yes
 			}
 			tgp_treasury_setup_effect = yes
@@ -3571,6 +3600,8 @@ on_game_start_after_lobby = {
 		set_global_variable = game_has_started
 
 		enable_and_run_succession_calculation = yes
+		# tiger-ignore(key=unknown-field, text="`enable_rite_divergence`") an effect vanilla uses here
+		enable_rite_divergence = yes
 	}
 
 	events = {
