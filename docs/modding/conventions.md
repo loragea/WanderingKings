@@ -70,6 +70,7 @@ The cultures, heritages and languages of 1 January 373 are defined in `common/cu
 | `swabian` | `wk_west_germanic.txt` | language, traditions, name list, clothing; named Alamannic |
 | `old_saxon` | `wk_west_germanic.txt` | heritage, traditions, name list; named Saxon |
 | `langobard` | `wk_west_germanic.txt` | buildings, clothing, coat of arms, ethnicities |
+| `swedish`, `geatish`, `norwegian` | `wk_north_germanic.txt` | creation date and parents, traditions, name list; `swedish` named Suionic |
 
 **Languages.** A language the mod adds is in `common/culture/pillars/wk_languages.txt`: `wk_language_gothic`, the East Germanic tongue of the Goths and their kin, whom vanilla gives the Central Germanic language.
 
