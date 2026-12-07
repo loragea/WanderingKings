@@ -33,6 +33,7 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 | `common/bookmarks/bookmarks/00_bookmarks.txt` | empty | Hides the 867, 1066 and 1178 bookmarks, which would start vanilla dates on the mod's setup. |
 | `common/bookmarks/groups/00_bookmark_groups.txt` | empty | Hides the empty 867, 1066 and 1178 year groups. |
 | `common/bookmarks/challenge_characters/00_challenge_characters.txt` | empty | Hides the challenge characters, which start at vanilla dates. |
+| `common/culture/eras/00_culture_eras.txt` | the five eras | The mod inserts its antique era, `wk_culture_era_late_antiquity`, between vanilla's tribal and early medieval keys, and moves the early medieval era's year and modifiers. The engine orders eras as they are defined, not by year, so a new era in a file of its own would come after vanilla's four; the file is replaced whole to put the antique era second. |
 
 ### Vanilla keys the mod overrides
 
