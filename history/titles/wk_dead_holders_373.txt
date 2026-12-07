@@ -3,9 +3,11 @@
 # Vanilla history gives these titles a holder before 373 and no new holder
 # before that holder's death, so on 1 January 373 each would be held by a dead
 # character. The mod leaves each vacant from the holder's death, the date
-# vanilla's own character history gives. These entries are added to vanilla's
-# history for the same titles, not a replacement of it. They go when the mod
-# writes its own history for these titles.
+# vanilla's own character history gives; where vanilla makes the holder on the
+# day he dies, from the day after, since vanilla's entry for that day wins.
+# These entries are added to vanilla's history for the same titles, not a
+# replacement of it. They go when the mod writes its own history for these
+# titles.
 #
 # Counties are not listed: the game refuses holder = 0 for a county ("set to be
 # destroyed") and keeps the dead holder. Five counties have one at 373
@@ -26,7 +28,11 @@ d_et_eauze = {
 }
 
 d_et_jerusalem = {
-	350.1.1 = { holder = 0 } # et_jerusalem_867_29 died
+	350.1.2 = { holder = 0 } # et_jerusalem_867_29 died on 350.1.1, the day vanilla makes him holder
+}
+
+d_patriarchate_in_the_east = {
+	371.1.1 = { holder = 0 } # 166250 died
 }
 
 d_et_toledo = {
