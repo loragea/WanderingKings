@@ -68,3 +68,89 @@ christian_faith = {
 		}
 	}
 }
+
+wk_novatian = {
+	373.1.1 = {
+		created = yes
+
+		permitted = {
+			tenet_asceticism
+			tenet_vows_of_poverty
+			tenet_apostolic_succession
+			tenet_dulia
+		}
+
+		prohibited = {
+			tenet_adoptionism
+			tenet_gnosticism
+			tenet_polyamory
+			tenet_simony
+			tenet_confession
+		}
+
+		known = {
+			tenet_aniconism
+			tenet_literalism
+			tenet_religious_legal_pronouncements
+			tenet_pentarchy
+		}
+	}
+}
+
+wk_donatist = {
+	373.1.1 = {
+		created = yes
+
+		rites = {
+			wk_donatist = {}
+			wk_rogatist = {}
+		}
+
+		permitted = {
+			tenet_communion
+			tenet_asceticism
+			tenet_dulia
+			tenet_legalism
+		}
+
+		prohibited = {
+			tenet_adoptionism
+			tenet_gnosticism
+			tenet_polyamory
+			tenet_simony
+			tenet_pentarchy
+		}
+
+		known = {
+			tenet_aniconism
+			tenet_literalism
+			tenet_religious_legal_pronouncements
+			tenet_adaptive
+		}
+	}
+}
+
+wk_eunomian = {
+	373.1.1 = {
+		created = yes
+
+		permitted = {
+			tenet_literalism
+			tenet_legalism
+		}
+
+		prohibited = {
+			tenet_adoptionism
+			tenet_gnosticism
+			tenet_polyamory
+			tenet_simony
+		}
+
+		known = {
+			tenet_asceticism
+			tenet_aniconism
+			tenet_religious_legal_pronouncements
+			tenet_pentarchy
+		}
+	}
+}

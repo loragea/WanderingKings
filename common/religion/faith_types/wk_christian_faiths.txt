@@ -1,6 +1,7 @@
 ﻿# The Christian faiths of 373: the catholic church, whose contesting parties
-# and regional churches are rites (common/religion/rite_types/wk_christian_rites.txt).
-# Its state at the start is in history/faiths/wk_christianity.txt.
+# and regional churches are rites (common/religion/rite_types/wk_christian_rites.txt),
+# and the communions that keep their own hierarchy outside it. Their state at
+# the start is in history/faiths/wk_christianity.txt.
 
 # The catholic church of 373. Overrides vanilla's christian_faith
 # (common/religion/faith_types/00_faith_types.txt) by key: vanilla content
@@ -86,5 +87,85 @@ christian_faith = {
 		WaterGodSheHe = CHARACTER_SHEHE_HE
 		WaterGodHerHis = CHARACTER_HERHIS_HIS
 		WaterGodHerHim = CHARACTER_HERHIM_HIM
+	}
+}
+
+# The Novatians: a rigorist church since 251, Nicene in doctrine, with its own
+# bishops in many cities; strongest in Phrygia and Paphlagonia. A federation
+# of bishops with no single head.
+wk_novatian = {
+	main_rite = wk_novatian
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.4 0.55 0.8 }
+		icon = custom_faith_dove
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Constantinople, where they keep a bishop of their own; Rome, Novatian's
+	# city; Pazus, where their Phrygian bishops met in synod.
+	eminent_holy_sites = {
+		constantinople
+		rome
+	}
+
+	holy_sites = {
+		wk_pazus
+	}
+
+	doctrines = {
+		doctrine_no_head
+	}
+}
+
+# The Donatists: the majority church of Numidia, with its own bishop of
+# Carthage, who rebaptize converts from the catholic church. The bishop of
+# Carthage is their primate, so the faith may raise a head.
+wk_donatist = {
+	main_rite = wk_donatist
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.25 0.55 0.35 }
+		icon = custom_faith_lamb
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Carthage, their primate's see; Bagai, the shrine of the martyrs of 347.
+	eminent_holy_sites = {
+		carthage_adoptionist
+	}
+
+	holy_sites = {
+		wk_bagai
+	}
+}
+
+# The Eunomians (Anomoeans): a small, learned communion with its own bishops,
+# condemned by every other party. No single head.
+wk_eunomian = {
+	main_rite = wk_eunomian
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.45 0.3 0.6 }
+		icon = christianity_anchored_cross_01
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Constantinople, near which Eunomius lives; Cyzicus, his see; Antioch,
+	# where Aetius was made deacon.
+	eminent_holy_sites = {
+		constantinople
+	}
+
+	holy_sites = {
+		wk_cyzicus
+		antioch
+	}
+
+	doctrines = {
+		doctrine_no_head
 	}
 }

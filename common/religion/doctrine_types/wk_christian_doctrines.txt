@@ -87,7 +87,7 @@ wk_doctrine_creed_anomoean = {
 	}
 }
 
-##### Party: the rival parties of the catholic church
+##### Party: the rival parties of the catholic church and the separate communions
 
 # "Same faith, different rite" opinion is how characters of the other rites
 # of the faith regard a character of this rite, and the popular opinion how
@@ -96,8 +96,8 @@ wk_doctrine_creed_anomoean = {
 # opinion of a hostile faith, ten of an astray one
 # (HOSTILITY_OPINION_EFFECTS, common/defines/00_defines.txt).
 
-# Persecuted in the East, the party of Rome and Alexandria, seen by the
-# Homoians as astray.
+# Persecuted in the East, the party of Rome and Alexandria. Allied with the
+# Novatians under Valens, and seen by the Homoians as astray.
 wk_doctrine_party_nicene = {
 	doctrine_group_type = wk_christian_party
 	icon = "special_doctrine_default"
@@ -108,6 +108,12 @@ wk_doctrine_party_nicene = {
 		same_faith_different_rite_opinion = -10
 		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
 		same_faith_different_rite_popular_opinion_add = -5
+	}
+
+	special_parameters = {
+		hostility_level_override = {
+			wk_doctrine_party_novatian = astray
+		}
 	}
 }
 
@@ -151,5 +157,22 @@ wk_doctrine_party_apollinarian = {
 		same_faith_different_rite_opinion = -20
 		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
 		same_faith_different_rite_popular_opinion_add = -10
+	}
+}
+
+# Nicene in doctrine and the Nicenes' allies under Valens: each counts the
+# other astray rather than hostile. The divergence keeps the two above the
+# engine's threshold (RITE_DIVERGENCE_HOSTILITY_THRESHOLD), at or below which
+# a level drops by one and astray would become righteous.
+wk_doctrine_party_novatian = {
+	doctrine_group_type = wk_christian_party
+	icon = "special_doctrine_default"
+	visible = no
+	divergence = 5
+
+	special_parameters = {
+		hostility_level_override = {
+			wk_doctrine_party_nicene = astray
+		}
 	}
 }

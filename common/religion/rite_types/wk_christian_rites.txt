@@ -1,7 +1,9 @@
 ﻿# The rites of the Christian faiths of 373 (common/religion/faith_types/wk_christian_faiths.txt).
 #
 # The parties that contest the one imperial church, and the churches of Persia
-# and Armenia, are rites of the catholic church, christian_faith.
+# and Armenia, are rites of the catholic church, christian_faith. Each separate
+# communion has one main rite with its own key, as vanilla's mainline rites
+# have (common/religion/rite_types/02_mainline_rite_types.txt).
 #
 # Common to all: clergy may marry, as they still did across the church in 373.
 # The parties of the empire take no eastern or western classification
@@ -213,5 +215,111 @@ wk_armenian_rite = {
 		BishopNeuterPlural = wk_armenian_rite_bishop_male_plural
 		HouseOfWorship = wk_armenian_rite_house_of_worship
 		HouseOfWorshipPlural = wk_armenian_rite_house_of_worship_plural
+	}
+}
+
+##### The separate communions
+
+# Rigorists who refuse to readmit the lapsed.
+wk_novatian = {
+	faith = wk_novatian
+	color = { 0.4 0.55 0.8 }
+	icon = custom_faith_dove
+
+	tenets = {
+		tenet_communion
+		tenet_unrelenting_faith
+		tenet_legalism
+	}
+
+	doctrines = {
+		wk_doctrine_creed_homoousian
+		wk_doctrine_party_novatian
+		special_doctrine_is_eastern_christian_faith
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_clerical_marriage_allowed
+	}
+
+	localization = {
+		PriestMale = wk_novatian_priest_male
+		PriestMalePlural = wk_novatian_priest_male_plural
+		PriestNeuter = wk_novatian_priest_male
+		PriestNeuterPlural = wk_novatian_priest_male_plural
+	}
+}
+
+# The church of the martyrs, which holds that a bishop who handed over the
+# scriptures could ordain no one, and rebaptizes.
+wk_donatist = {
+	faith = wk_donatist
+	color = { 0.25 0.55 0.35 }
+	icon = custom_faith_lamb
+
+	tenets = {
+		tenet_unrelenting_faith
+		tenet_ritual_celebrations
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_apostolic_succession
+		fallback_tenet = tenet_communion
+	}
+
+	doctrines = {
+		wk_doctrine_creed_homoousian
+		special_doctrine_is_western_christian_faith
+		doctrine_pluralism_fundamentalist
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_clerical_marriage_allowed
+	}
+}
+
+# The Rogatists of Cartenna in Mauretania, a handful of bishops who broke
+# with the Donatists and with their violence.
+wk_rogatist = {
+	faith = wk_donatist
+	color = { 0.35 0.65 0.45 }
+	icon = custom_faith_lamb_02
+
+	tenets = {
+		tenet_unrelenting_faith
+		tenet_pacifism
+	}
+	tenet_selection_pair = {
+		requires_dlc_flag = by_god_alone
+		tenet = tenet_apostolic_succession
+		fallback_tenet = tenet_communion
+	}
+
+	doctrines = {
+		wk_doctrine_creed_homoousian
+		special_doctrine_is_western_christian_faith
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_clerical_marriage_allowed
+	}
+}
+
+# Aetius and Eunomius' dialectic, which claims to know God's essence as the
+# Unbegotten; Aetius learned it at Alexandria.
+wk_eunomian = {
+	faith = wk_eunomian
+	color = { 0.45 0.3 0.6 }
+	icon = christianity_anchored_cross_01
+
+	tenets = {
+		tenet_communion
+		tenet_esotericism
+		tenet_alexandrian_catechism
+	}
+
+	doctrines = {
+		wk_doctrine_creed_anomoean
+		special_doctrine_is_eastern_christian_faith
+		doctrine_diet_unrestricted
+		doctrine_alcohol_permitted
+		doctrine_clerical_marriage_allowed
 	}
 }

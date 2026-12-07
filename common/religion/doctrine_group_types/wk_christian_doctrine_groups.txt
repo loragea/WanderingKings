@@ -22,10 +22,12 @@ wk_trinitarian_creed = {
 	}
 }
 
-# The party a rite of the catholic church belongs to. Hidden markers: they
-# carry the opinion between the rival parties, which the engine cannot express
-# as hostility because rites of one faith are always righteous to each other
-# (common/religion/doctrine_types/_doctrine_types.info). A rite or faith created in play does
+# The party a rite of the catholic church belongs to, and the communion a
+# separate Christian faith keeps. Hidden markers: they carry the opinion
+# between the rival parties, which the engine cannot express as hostility
+# because rites of one faith are always righteous to each other
+# (common/religion/doctrine_types/_doctrine_types.info), and the hostility
+# overrides between particular bodies. A rite or faith created in play does
 # not inherit its parent's party.
 wk_christian_party = {
 	category = not_creatable
