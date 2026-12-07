@@ -1,0 +1,16 @@
+﻿# Title history of region 1, Thrace, on 1 January 373. Each entry is added to
+# vanilla's history for the same title. What a region sets at the start is
+# dated 373.1.1, so that it follows every vanilla entry before the start; the
+# rules are in docs/modding/history-files.md.
+
+##### d_dobrudja
+
+# The duke of Scythia holds the province, under the eastern emperor. The duchy
+# of Scythia comes with the mod's de jure titles; until then his liege is the
+# empire, held by vanilla's Valens.
+c_constanta = {
+	373.1.1 = {
+		holder = wk_junius_soranus
+		liege = e_byzantium
+	}
+}

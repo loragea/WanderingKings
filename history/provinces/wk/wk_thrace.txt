@@ -1,0 +1,35 @@
+﻿# Province history of region 1, Thrace, on 1 January 373: the culture, faith
+# and rite of each county capital, and the holding of each barony. Each entry
+# is added to vanilla's entry for the same province, key by key; how the two
+# combine is in docs/modding/history-files.md.
+#
+# The mod defines no cultures or faiths of its own yet. Until it does, a
+# county takes the nearest vanilla key, and the comment says what it stands for.
+
+##### d_dobrudja
+
+### c_constanta: the province of Scythia, its seat at Tomis
+
+# b_constanta: Tomis, with Histria
+510 = {
+	culture = greek				# Greek
+	faith = christian_faith		# the catholic church of 373
+	rite = byzantine_rite		# stands for the Nicene rite
+	holding = city_holding
+}
+
+# b_tulcha: Noviodunum and Troesmis, the legions' fortresses. The game gives a
+# county one culture, from its capital, so the Latin of the garrisons is not shown.
+3694 = {
+	holding = castle_holding
+}
+
+# b_sulina: the Danube delta, no city. Its free barony holds the see of Tomis.
+5010 = {
+	holding = church_holding
+}
+
+# b_mangalia: Callatis
+3695 = {
+	holding = city_holding
+}

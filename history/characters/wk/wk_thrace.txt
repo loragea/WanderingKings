@@ -1,0 +1,15 @@
+﻿# Characters of region 1, Thrace, on 1 January 373. Keys are wk_ and the
+# person's name; the rules are in docs/modding/history-files.md.
+
+# Junius Soranus, duke of Scythia, a Christian from Caesarea in Cappadocia.
+# Attested in office in 373 and 374; his birth year is invented. Lowborn: the
+# sources name no family the game needs.
+wk_junius_soranus = {
+	name = "Soranus"
+	culture = greek				# Greek
+	faith = christian_faith		# the catholic church of 373
+	rite = byzantine_rite		# stands for the Nicene rite
+	335.1.1 = {
+		birth = yes
+	}
+}
