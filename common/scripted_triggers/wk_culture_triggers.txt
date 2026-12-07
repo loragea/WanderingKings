@@ -1,0 +1,9 @@
+﻿# The cultures whose name lists give Roman names, nomen first (roman, greek).
+# A culture that diverges from them takes a name list of its own and the
+# engine's naming. Used in common/scripted_effects/wk_cadet_houses.txt.
+wk_culture_uses_roman_house_names_trigger = {
+	OR = {
+		this = culture:roman
+		this = culture:greek
+	}
+}
