@@ -61,20 +61,23 @@ The cultures, heritages and languages of 1 January 373 are defined in `common/cu
 
 | Vanilla culture | In | Changed |
 | --- | --- | --- |
-| `roman` | `wk_latin.txt` | traditions, name list, name order |
-| `greek` | `wk_greek.txt` | traditions, name list, name order |
-| `pictish` | `wk_brythonic.txt` | traditions |
-| `irish` | `wk_goidelic.txt` | traditions |
-| `basque` | `wk_iberian.txt` | traditions |
-| `assyrian` | `wk_syriac.txt` | traditions, name list, ethnicities; named Syrian |
-| `swabian` | `wk_west_germanic.txt` | language, traditions, name list, clothing; named Alamannic |
-| `old_saxon` | `wk_west_germanic.txt` | heritage, traditions, name list; named Saxon |
+| `roman` | `wk_latin.txt` | traditions (with Roads to Power the Roman ceremonies, in place of Roman legacy, noble adoption and Roman law), name list, name order |
+| `greek` | `wk_greek.txt` | traditions (formation fighting, legalism, philosophers, religious patronage and, with Roads to Power, the Roman ceremonies, in place of the tagmata, palace politics and cultivated sophistication), name list, name order |
+| `pictish` | `wk_brythonic.txt` | traditions (coastal raiding, or seafaring without The Northern Lords, in place of poetry) |
+| `irish` | `wk_goidelic.txt` | traditions (coastal raiding, or seafaring without The Northern Lords, in place of monastic communities and maritime mercantilism) |
+| `basque` | `wk_iberian.txt` | traditions (mountain homes in place of the Visigothic codes) |
+| `assyrian` | `wk_syriac.txt` | traditions (language scholars in place of loyal soldiers and philosophers), name list, ethnicities (no Turks); named Syrian |
+| `swabian` | `wk_west_germanic.txt` | ethos (bellicose for communal), language (Central Germanic for High German), traditions (swords for hire, hill dwellers and forest fighters in place of mountain homes, parochialism and hard work), name list, clothing; named Alamannic |
+| `old_saxon` | `wk_west_germanic.txt` | coastal raiding added with The Northern Lords, name list; named Saxon |
+| `frisian` | `wk_west_germanic.txt` | heritage (North Sea Germanic for Central Germanic) |
 | `langobard` | `wk_west_germanic.txt` | buildings, clothing, coat of arms, ethnicities |
-| `swedish`, `geatish`, `norwegian` | `wk_north_germanic.txt` | creation date and parents, traditions, name list; `swedish` named Suionic |
+| `swedish`, `geatish`, `norwegian` | `wk_north_germanic.txt` | creation date and parents; rune stones dropped; `swedish` seafaring and hereditary hierarchy in place of zealotry and the assembly; `norwegian` fishermen in place of storytellers and maritime mercantilism; name list; `swedish` named Suionic |
+
+Each file's comment gives the reason for each change. Vanilla splits the Norse into these cultures between 950 and 990 by copying the unused `norse` culture's traditions onto them; `common/on_action/wk_culture_setup.txt` sets at the start the global variable that marks the split done, so it never runs.
 
 **Languages.** A language the mod adds is in `common/culture/pillars/wk_languages.txt`: `wk_language_gothic`, the East Germanic tongue of the Goths and their kin, whom vanilla gives the Central Germanic language.
 
-**Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`, without being redefined where nothing else changes: `remenkimi` is Coptic, `hebrew` Jewish and `bavlim` Babylonian Jewish. Vanilla's `heritage_central_germanic` holds every West Germanic people of 373 and is named West Germanic; vanilla's `heritage_west_germanic`, left to the English cultures that form in Britain, is named Anglo-Saxon.
+**Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`, without being redefined where nothing else changes: `remenkimi` is Coptic, `hebrew` Jewish and `bavlim` Babylonian Jewish. `heritage_byzantine` is named Greek, the speech of its cultures, since the eastern empire of 373 is Roman and holds Syrians and Copts as well. The West Germanic peoples of 373 fall in two vanilla heritages: `heritage_central_germanic`, named Continental Germanic, holds the Rhine and Elbe peoples (Alamanni, Franks, Quadi, Langobards); `heritage_west_germanic`, named North Sea Germanic, holds the Saxons, Angles and Frisians, so that vanilla's content on that heritage (the witan, the longbow, the burhs, the Danelaw) and any English culture that diverges from them keep it.
 
 **Name lists.** Given names are their own localization keys, shared with vanilla where vanilla has the name; the names vanilla lacks are in `localization/english/wk_culture_names_l_english.yml`, which a character history with the same name uses as well. Dynasty and house names of the lists are keyed `wk_dynn_<name>` in the same file. A list says in its comment where its names come from. A people with few attested names takes in, at lower weight, the names of the stock it shared, in the same list.
 

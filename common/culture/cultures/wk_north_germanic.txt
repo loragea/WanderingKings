@@ -1,13 +1,21 @@
 ﻿# The North Germanic cultures of 1 January 373: the peoples of southern
 # Sweden and Norway. Vanilla's keys swedish, geatish and norwegian are
-# overridden here whole. Changed from each, and why:
-# - created and parents: vanilla has them split from the Norse in 900; here
-#   they are the peoples of Scandza Jordanes lists (Getica 16 to 25), and the
-#   Norse and Danes form later.
-# - traditions: rune stones belong to the Viking age and go; seafaring and,
-#   with The Northern Lords, coastal raiding stay.
-# - name list: the names of the runic inscriptions and of the Iron Age kings.
-# swedish is named Suionic. Everything else is vanilla's.
+# overridden here whole. Changed from vanilla, and why:
+# - all three: created and parents go, which split them from the Norse in 900;
+#   here they are the peoples of Scandza Jordanes lists (Getica 16 to 25), and
+#   the Norse and Danes form later. The rune stones, a Viking-age custom, go.
+#   The name list is the runic names and the Iron Age legends'.
+# - swedish, named Suionic: Tacitus' Suiones are strong in fleets and obey one
+#   king with no limit on his power (Germania 44), so seafaring and hereditary
+#   hierarchy replace vanilla's assembly and zealotry.
+# - norwegian: the skalds' storytelling and the Viking-age trade of maritime
+#   mercantilism go; the fishermen of the coast come in.
+# Everything else is vanilla's, including the retinue (tradition_hird) that
+# stands in for coastal raiding without The Northern Lords: Tacitus describes
+# the chief's following (Germania 13 to 14).
+#
+# Vanilla's yearly split of the Norse, which would rewrite these cultures
+# from the unused norse culture, is stopped in common/on_action/wk_culture_setup.txt.
 
 # The Suiones, strong at sea, under kings with strong power (Tacitus,
 # Germania 44).
@@ -26,7 +34,7 @@ swedish = {
 	dlc_tradition = {
 		trait = tradition_fp1_coastal_warriors
 		requires_dlc_flag = the_northern_lords
-		fallback = tradition_practiced_pirates
+		fallback = tradition_hird
 	}
 
 	name_list = wk_name_list_scandinavian
@@ -63,7 +71,7 @@ geatish = {
 	dlc_tradition = {
 		trait = tradition_fp1_coastal_warriors
 		requires_dlc_flag = the_northern_lords
-		fallback = tradition_seafaring
+		fallback = tradition_hird
 	}
 
 	name_list = wk_name_list_scandinavian
@@ -98,7 +106,7 @@ norwegian = {
 	dlc_tradition = {
 		trait = tradition_fp1_coastal_warriors
 		requires_dlc_flag = the_northern_lords
-		fallback = tradition_seafaring
+		fallback = tradition_hird
 	}
 
 	name_list = wk_name_list_scandinavian

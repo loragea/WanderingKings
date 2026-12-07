@@ -47,8 +47,8 @@ wk_tervingian = {
 }
 
 # The Greuthungi from the Dniester to the Don, on the steppe and the
-# forest-steppe (Ammianus 31.3), under Ermanaric; their horsemen fought
-# beside the Alans of Saphrax.
+# forest-steppe (Ammianus 31.3), under Ermanaric; their horsemen, led by
+# Alatheus and Saphrax after 376, decided Adrianople in 378 (31.12.17).
 wk_greuthungian = {
 	color = { 0.4 0.15 0.45 }
 
@@ -185,8 +185,8 @@ wk_vandal = {
 }
 
 # The Burgundians on the Main. Their king, the hendinos, is deposed if war or
-# the harvest fails (Ammianus 28.5.14); a farming people that decides in
-# assembly.
+# the harvest fails (Ammianus 28.5.14): the people removes its king, which
+# is an assembly's power, and judges him by the harvest.
 wk_burgundian = {
 	color = { 0.5 0.25 0.35 }
 
@@ -217,7 +217,8 @@ wk_burgundian = {
 }
 
 # The Rugians on the Baltic coast near the Vistula, with round shields, short
-# swords and obedience to kings (Tacitus, Germania 44).
+# swords and obedience to kings (Tacitus, Germania 44). Nothing is known of
+# their seafaring; they are given no more than the sources say.
 wk_rugian = {
 	color = { 0.3 0.45 0.55 }
 
@@ -228,7 +229,6 @@ wk_rugian = {
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_hereditary_hierarchy
-		tradition_seafaring
 		tradition_stand_and_fight
 	}
 

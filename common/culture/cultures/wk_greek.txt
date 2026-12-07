@@ -3,12 +3,16 @@
 # greek is vanilla's key (common/culture/cultures/00_byzantine.txt), overridden
 # here whole, so that vanilla content keyed on culture:greek keeps working.
 # Changed from vanilla, and why:
-# - traditions: vanilla's Roads to Power set is the medieval empire's. The
-#   imperial tagmata are not given at the start, the palace politics unlock the
-#   Varangian guard, and the fallbacks (Roman legacy, Byzantine succession) are
-#   given to no culture. The culture keeps formation fighting and written law,
-#   adds the philosophers of the eastern cities, and with Roads to Power the
-#   Roman ceremonies. The legionary system joins them once its innovations exist
+# - traditions: vanilla's Roads to Power set is the medieval empire's. Dropped:
+#   the imperial tagmata, which the mod gives no culture at the start; the
+#   palace politics, which unlock the Varangian guard; the cultivated
+#   sophistication, a court culture of the middle Byzantine period, for which
+#   the philosophers of the eastern schools stand (Themistius, Libanius); and
+#   the fallbacks Roman legacy and Byzantine succession, which no culture gets.
+#   Kept: the Roman ceremonies with Roads to Power, and religious patronage,
+#   which vanilla gives with or without it (Valens favours the Homoian church).
+#   Formation fighting and written law, vanilla's fallbacks, are given
+#   outright. The legionary system joins them once its innovations exist
 #   (issues #56 and #58 in the project repository).
 # - name list: the Greek names of the fourth century, the nomen shown first.
 # Everything else is vanilla's.
@@ -24,6 +28,7 @@ greek = {
 		tradition_formation_fighting
 		tradition_legalistic
 		tradition_philosopher_culture
+		tradition_religious_patronage
 	}
 	dlc_tradition = {
 		trait = tradition_ep3_roman_ceremonies
