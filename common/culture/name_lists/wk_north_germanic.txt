@@ -6,29 +6,29 @@
 # Scandinavian names of the Roman and Migration periods: the names of the
 # runic inscriptions of the third to fifth centuries, without the final -z
 # of the nominative (Hlewagast of the Gallehus horn, Godagast of Einang,
-# Wiwar of Tune), and the kings of the Iron Age legends of the Swedes, Geats
-# and Danes in their Old Norse forms (Adils, Ottar, Hrolf, Halfdan).
+# Wiwar of Tune), and the kings and queens of the Iron Age legends of the
+# Swedes, Geats and Danes in their Old Norse forms (Adils, Ottar, Hrolf, Yrsa).
+# Houses are the legendary royal kins in Old Norse form.
 wk_name_list_scandinavian = {
 	dynasty_names = {
-		wk_dynn_yngling wk_dynn_skjoldung wk_dynn_hrethling wk_dynn_waegmunding wk_dynn_wulfing
-		wk_dynn_helming wk_dynn_bronding wk_dynn_ylfing wk_dynn_hilding wk_dynn_budling
+		wk_dynn_yngling wk_dynn_skjoldung wk_dynn_skilfing wk_dynn_ylfing wk_dynn_hilding
+		wk_dynn_budling wk_dynn_volsung wk_dynn_hraudung
 	}
 	cadet_dynasty_names = {
-		wk_dynn_yngling wk_dynn_skjoldung wk_dynn_hrethling wk_dynn_waegmunding wk_dynn_wulfing
-		wk_dynn_helming wk_dynn_bronding wk_dynn_ylfing wk_dynn_hilding wk_dynn_budling
+		wk_dynn_yngling wk_dynn_skjoldung wk_dynn_skilfing wk_dynn_ylfing wk_dynn_hilding
+		wk_dynn_budling wk_dynn_volsung wk_dynn_hraudung
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
-		Adils Agnar Agni Alrek Angantyr Ansugisal Aun Beowulf Bidawarija Dag Domaldi Domar
-		Dyggvi Egil Eirik Eymund Eystein Fjolnir Frodi Frohila Godagast Hagirad Hagustald Haki
-		Halfdan Harija Hariuha Hariwulf Hathuwulf Haukoth Helgi Heruwulf Hlewagast Hrabn Hroar
-		Hrolf Hugleik Ingjald Jorund Laguthewa Olaf Onund Ottar Saligast Skjold Starkad Sveigdir
+		Adils Agnar Agni Alrek Angantyr Ansugisal Aun Bidawarija Dag Domaldi Domar Dyggvi Egil
+		Eirik Eymund Eystein Fjolnir Frodi Frohila Godagast Hagirad Hagustald Haki Halfdan
+		Harija Hariuha Hariwulf Hathuwulf Haukoth Helgi Heruwulf Hlewagast Hrabn Hroar Hrolf
+		Hugleik Ingjald Jorund Laguthewa Olaf Onund Ottar Saligast Skjold Starkad Sveigdir
 		Swabaharja Vanlandi Vestein Visbur Wagnijo Wakr Wiwar Woduride Yngvar Yngvi
 	}
 	female_names = {
-		Alfhild Alfsol Asa Aslaug Astrid Bera Brynhild Drifa Freawaru Gauthild Groa Gudrun
-		Gunnhild Hariso Hervor Hild Hildeburh Hlif Hygd Ingibjorg Ingigerd Olof Ragnhild Signy
-		Sigrid Sigrun Skjalf Svanhild Thora Thyra Ulfhild Wealhtheow Yrsa
+		Alfhild Alfsol Asa Aslaug Bera Brynhild Drifa Gauthild Groa Gudrun Hariso Hervor Hild
+		Olof Signy Sigrun Skjalf Svanhild Thora Yrsa
 	}
 	pat_grf_name_chance = 30
 	mat_grf_name_chance = 10

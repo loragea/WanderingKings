@@ -8,9 +8,10 @@
 # English references anglicize (Valentinian, Gratian, Julian, Jovian, Constantine).
 # A man is known by his cognomen, which is his given name here; the dynasty is
 # his nomen, shown before it as the culture's name order sets (Petronius Probus).
-# A cadet house takes a second nomen, as polyonymous senators carried one
-# (Ceionius Rufius Albinus). The engine has one dynasty name for both sexes, so
-# a woman shows the masculine nomen (Anicius Proba).
+# A cadet house takes a second nomen, as polyonymous senators carried one;
+# the engine shows it in the dynasty's place, as Ceionius Rufius Albinus is
+# also cited Rufius Albinus. No nomen is also a given name. The engine has one
+# dynasty name for both sexes, so a woman shows the masculine nomen.
 wk_name_list_latin = {
 	dynasty_names = {
 		wk_dynn_acilius wk_dynn_alfenius wk_dynn_amnius wk_dynn_anicius wk_dynn_antonius
@@ -18,33 +19,30 @@ wk_name_list_latin = {
 		wk_dynn_clodius wk_dynn_egnatius wk_dynn_fabius wk_dynn_faltonius wk_dynn_flavius
 		wk_dynn_furius wk_dynn_insteius wk_dynn_junius wk_dynn_lucilius wk_dynn_maecius
 		wk_dynn_memmius wk_dynn_naeratius wk_dynn_nonius wk_dynn_petronius wk_dynn_pompeius
-		wk_dynn_postumius wk_dynn_ragonius wk_dynn_rufius wk_dynn_sallustius wk_dynn_tarrutenius
-		wk_dynn_tullius wk_dynn_turcius wk_dynn_valerius wk_dynn_vettius wk_dynn_volusius
-		wk_dynn_vulcacius
+		wk_dynn_postumius wk_dynn_ragonius wk_dynn_tarrutenius wk_dynn_tullius wk_dynn_turcius
+		wk_dynn_valerius wk_dynn_vettius wk_dynn_volusius wk_dynn_vulcacius
 	}
 	cadet_dynasty_names = {
-		wk_dynn_agorius wk_dynn_auchenius wk_dynn_celsinus wk_dynn_faltonius wk_dynn_gennadius
-		wk_dynn_hermogenianus wk_dynn_lampadius wk_dynn_mavortius wk_dynn_olybrius
-		wk_dynn_orfitus wk_dynn_paulinus wk_dynn_praetextatus wk_dynn_probinus wk_dynn_rufius
-		wk_dynn_symmachus wk_dynn_tarrutenius wk_dynn_volusianus
+		wk_dynn_aconius wk_dynn_agorius wk_dynn_auchenius wk_dynn_cornelius wk_dynn_fulvius
+		wk_dynn_gavius wk_dynn_magnius wk_dynn_publilius wk_dynn_rufius
 	}
 	dynasty_name_first = yes
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
-		Ablabius Adelphius Aemilianus Agorius Albinus Alypius Amantius Ambrosius Anatolius
-		Antoninus Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus
-		Candidianus Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius
-		Crispinus Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius
-		Eugenius Eusebius Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus
-		Florentius Fortunatianus Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius
-		Hymetius Innocentius Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo
-		Liberius Lucillianus Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus
-		Maximinus Maximus Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Patricius
-		Paulinus Philippus Placidus Postumianus Praetextatus Primus Priscillianus Probinus
-		Probus Proculus Remigius Romanus Rufinus Rusticus Sabinus Sallustius Saturninus
-		Sebastianus Secundus Severus Silvanus Simplicius Siricius Syagrius Symmachus Tertullus
-		Theodorus Ursicinus Ursinus Ursulus Valens Valentinian Valerianus Venustus Victor
-		Victorinus Vincentius Vitalianus Viventius Volusianus
+		Ablabius Adelphius Aemilianus Albinus Alypius Amantius Ambrosius Anatolius Antoninus
+		Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus
+		Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus
+		Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius
+		Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus
+		Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius
+		Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus
+		Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus
+		Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Patricius Paulinus Philippus
+		Placidus Postumianus Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius
+		Romanus Rufinus Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus
+		Silvanus Simplicius Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus
+		Ursulus Valens Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus
+		Viventius Volusianus
 	}
 	female_names = {
 		Aemilia Albina Antonia Aquilina Asella Avita Blaesilla Caecilia Constantia Constantina

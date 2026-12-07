@@ -9,15 +9,21 @@
 # since Britons of the province bore Latin names as often (Patrick, son of
 # Calpurnius, son of Potitus).
 # It takes in, at lower weight, the names of wk_name_list_latin.
-# The British houses are invented, in the patronymic form of the founder's name.
+# British houses are named for their seat, in the Roman form of its name.
 wk_name_list_british = {
 	dynasty_names = {
-		wk_dynn_cunedding wk_dynn_vortigerning wk_dynn_coroticing wk_dynn_ambrosing
-		wk_dynn_maglocuning wk_dynn_catamaning wk_dynn_brigomagling wk_dynn_cuneglasing
+		{ dynnp_of wk_dynn_calleva } { dynnp_of wk_dynn_camulodunum }
+		{ dynnp_of wk_dynn_corinium } { dynnp_of wk_dynn_deva } { dynnp_of wk_dynn_durnovaria }
+		{ dynnp_of wk_dynn_eboracum } { dynnp_of wk_dynn_glevum } { dynnp_of wk_dynn_isca }
+		{ dynnp_of wk_dynn_lindum } { dynnp_of wk_dynn_luguvalium } { dynnp_of wk_dynn_venta }
+		{ dynnp_of wk_dynn_verulamium } { dynnp_of wk_dynn_viroconium }
 	}
 	cadet_dynasty_names = {
-		wk_dynn_cunedding wk_dynn_vortigerning wk_dynn_coroticing wk_dynn_ambrosing
-		wk_dynn_maglocuning wk_dynn_catamaning wk_dynn_brigomagling wk_dynn_cuneglasing
+		{ dynnp_of wk_dynn_calleva } { dynnp_of wk_dynn_camulodunum }
+		{ dynnp_of wk_dynn_corinium } { dynnp_of wk_dynn_deva } { dynnp_of wk_dynn_durnovaria }
+		{ dynnp_of wk_dynn_eboracum } { dynnp_of wk_dynn_glevum } { dynnp_of wk_dynn_isca }
+		{ dynnp_of wk_dynn_lindum } { dynnp_of wk_dynn_luguvalium } { dynnp_of wk_dynn_venta }
+		{ dynnp_of wk_dynn_verulamium } { dynnp_of wk_dynn_viroconium }
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
@@ -31,19 +37,19 @@ wk_name_list_british = {
 		}
 		# from wk_name_list_latin
 		1 = {
-			Ablabius Adelphius Aemilianus Agorius Albinus Alypius Amantius Anatolius Antoninus
-			Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus
-			Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus
-			Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius
-			Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus
-			Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius
-			Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus
-			Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus
-			Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Paulinus Philippus Placidus
-			Postumianus Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius Romanus
-			Rufinus Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus Silvanus
-			Simplicius Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus Ursulus
-			Valens Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus Viventius
+			Ablabius Adelphius Aemilianus Albinus Alypius Amantius Anatolius Antoninus Apronianus
+			Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus Castorius
+			Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus Dalmatius
+			Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius Eutropius
+			Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus Gallus
+			Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius Januarius
+			Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus Lupicinus
+			Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus Nebridius
+			Nectarius Olybrius Orfitus Palladius Pancratius Paulinus Philippus Placidus Postumianus
+			Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius Romanus Rufinus
+			Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus Silvanus Simplicius
+			Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus Ursulus Valens
+			Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus Viventius
 			Volusianus
 		}
 	}

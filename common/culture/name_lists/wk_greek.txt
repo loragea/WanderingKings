@@ -10,16 +10,12 @@
 # Tatianus, Domitius Modestus); the dynasty is that nomen, shown first.
 wk_name_list_greek = {
 	dynasty_names = {
-		wk_dynn_aelius wk_dynn_antonius wk_dynn_aurelius wk_dynn_cassius wk_dynn_claudius
-		wk_dynn_domitius wk_dynn_eutolmius wk_dynn_flavius wk_dynn_julius wk_dynn_junius
-		wk_dynn_licinius wk_dynn_pompeius wk_dynn_sallustius wk_dynn_septimius wk_dynn_statilius
-		wk_dynn_ulpius wk_dynn_valerius
+		wk_dynn_aurelius wk_dynn_claudius wk_dynn_domitius wk_dynn_flavius wk_dynn_julius
+		wk_dynn_pompeius wk_dynn_septimius wk_dynn_ulpius wk_dynn_valerius
 	}
 	cadet_dynasty_names = {
-		wk_dynn_aelius wk_dynn_antonius wk_dynn_aurelius wk_dynn_cassius wk_dynn_claudius
-		wk_dynn_domitius wk_dynn_eutolmius wk_dynn_flavius wk_dynn_julius wk_dynn_junius
-		wk_dynn_licinius wk_dynn_pompeius wk_dynn_sallustius wk_dynn_septimius wk_dynn_statilius
-		wk_dynn_ulpius wk_dynn_valerius
+		wk_dynn_aelius wk_dynn_antonius wk_dynn_cassius wk_dynn_eutolmius wk_dynn_junius
+		wk_dynn_licinius wk_dynn_statilius
 	}
 	dynasty_name_first = yes
 	dynasty_of_location_prefix = "dynnp_of"
@@ -28,10 +24,10 @@ wk_name_list_greek = {
 		Antiochus Apollinaris Apollonius Arcadius Aristaenetus Arsenius Asterius Athanasius
 		Basil Caesarius Celsus Chrysanthius Clearchus Cyril Cyrus Demetrius Demophilus Diodorus
 		Diogenes Dionysius Domnus Dorotheus Ecdicius Elpidius Epiphanius Eudoxius Eugenius
-		Eunapius Eunomius Eusebius Eustathius Eutolmius Eutropius Evagrius Gregory Helladius
-		Heraclius Hermogenes Hesychius Himerius Hypatius Isidorus John Leontius Libanius
-		Lucianus Macedonius Maximus Meletius Modestus Nectarius Olympius Palladius Paul Pelagius
-		Peter Philagrius Philippus Polychronius Priscus Proclus Procopius Prohaeresius Rufinus
+		Eunapius Eunomius Eusebius Eustathius Eutropius Evagrius Gregory Helladius Heraclius
+		Hermogenes Hesychius Himerius Hypatius Isidorus John Leontius Libanius Lucianus
+		Macedonius Maximus Meletius Modestus Nectarius Olympius Palladius Paul Pelagius Peter
+		Philagrius Philippus Polychronius Priscus Proclus Procopius Prohaeresius Rufinus
 		Sallustius Severus Sophronius Strategius Synesius Tatianus Taurus Thalassius Themistius
 		Theodorus Theodosius Theodotus Theophilus Timotheus Zeno Zosimus
 	}
@@ -79,7 +75,7 @@ wk_name_list_isaurian = {
 		# its own
 		3 = {
 			Athenodorus Conon Illus Indacus Kodisa Lilingis Longinus Mamas Nannas Papas
-			Tarasicodissa Tarasis Tarcondimotus Trocundes Zeno
+			Tarasicodissa Tarasis Trocundes Zeno
 		}
 		# from wk_name_list_greek
 		1 = {
@@ -87,10 +83,10 @@ wk_name_list_isaurian = {
 			Antiochus Apollinaris Apollonius Arcadius Aristaenetus Arsenius Asterius Athanasius
 			Basil Caesarius Celsus Chrysanthius Clearchus Cyril Cyrus Demetrius Demophilus Diodorus
 			Diogenes Dionysius Domnus Dorotheus Ecdicius Elpidius Epiphanius Eudoxius Eugenius
-			Eunapius Eunomius Eusebius Eustathius Eutolmius Eutropius Evagrius Gregory Helladius
-			Heraclius Hermogenes Hesychius Himerius Hypatius Isidorus John Leontius Libanius
-			Lucianus Macedonius Maximus Meletius Modestus Nectarius Olympius Palladius Paul Pelagius
-			Peter Philagrius Philippus Polychronius Priscus Proclus Procopius Prohaeresius Rufinus
+			Eunapius Eunomius Eusebius Eustathius Eutropius Evagrius Gregory Helladius Heraclius
+			Hermogenes Hesychius Himerius Hypatius Isidorus John Leontius Libanius Lucianus
+			Macedonius Maximus Meletius Modestus Nectarius Olympius Palladius Paul Pelagius Peter
+			Philagrius Philippus Polychronius Priscus Proclus Procopius Prohaeresius Rufinus
 			Sallustius Severus Sophronius Strategius Synesius Tatianus Taurus Thalassius Themistius
 			Theodorus Theodosius Theodotus Theophilus Timotheus Zosimus
 		}

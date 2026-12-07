@@ -20,13 +20,12 @@ wk_name_list_syrian = {
 		Awgin Babai Balai Baradatus Barbashmin Bardaisan Barhadbeshabba Barsamya Barsauma Barses
 		Barshabba Cyrillona Daniel Ephrem Eulogius Gurya Habib Hairan Hiba Isaac Jacob Julian
 		Limnaeus Malchus Malku Manu Mara Marcianus Maron Maruta Moqimu Narsai Odaenathus
-		Polychronius Protogenes Qune Rabbula Sabas Serapion Shadost Sharbel Shmona Simeon
-		Thalelaeus Wael Wahballath Yarhai Yohannan Zabdibol Zebinas
+		Polychronius Protogenes Qune Rabbula Sabas Serapion Sharbel Shmona Simeon Thalelaeus
+		Wael Wahballath Yarhai Yohannan Zabdibol Zebinas
 	}
 	female_names = {
-		Amashamash Anahid Anna Bathzabbai Cyra Domnina Euphemia Febronia Hanna Marana Maria
-		Mariam Mariamne Martha Publia Sabina Sarah Shalmath Shirin Shmuni Susanna Tarbo Thecla
-		Zenobia
+		Amashamash Anna Bathzabbai Cyra Domnina Euphemia Febronia Hanna Marana Maria Mariam
+		Mariamne Martha Publia Sabina Sarah Shalmath Shmuni Susanna Tarbo Thecla Zenobia
 	}
 	pat_grf_name_chance = 40
 	mat_grf_name_chance = 10

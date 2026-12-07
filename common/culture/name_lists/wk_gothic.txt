@@ -7,19 +7,20 @@
 # of the Passion of Saba and the Gothic calendar, the Amal line of Jordanes,
 # and the Goths of the fifth and sixth centuries in Italy and Spain, whose
 # names continue the same stock. Dynasties: the Amals and Balths of Jordanes;
-# the others are invented, in the patronymic form of a name of the Amal line.
+# the others are invented, in the patronymic form of a Gothic king of
+# Jordanes who lived before 373.
 wk_name_list_gothic = {
 	dynasty_names = {
 		wk_dynn_amal wk_dynn_balth wk_dynn_athaling wk_dynn_ansiling wk_dynn_hisarning
-		wk_dynn_gebering wk_dynn_achiulfing wk_dynn_hunuiling
+		wk_dynn_geberiching wk_dynn_achiulfing wk_dynn_hunuiling
 	}
 	cadet_dynasty_names = {
 		wk_dynn_amal wk_dynn_balth wk_dynn_athaling wk_dynn_ansiling wk_dynn_hisarning
-		wk_dynn_gebering wk_dynn_achiulfing wk_dynn_hunuiling
+		wk_dynn_geberiching wk_dynn_achiulfing wk_dynn_hunuiling
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
-		Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+		Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 		Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 		Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
 		Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
@@ -30,9 +31,9 @@ wk_name_list_gothic = {
 		Wereka Winguric Witiges
 	}
 	female_names = {
-		Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida
-		Egilona Ereleuva Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho
-		Mamica Matasuntha Moico Ostrogotho Ragnahild Reciberga Sunilda Theodegotha Virko
+		Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+		Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+		Ragnahild Sunilda Theodegotha Virko
 	}
 	pat_grf_name_chance = 30
 	mat_grf_name_chance = 10
@@ -62,7 +63,7 @@ wk_name_list_vandal = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
 			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
@@ -76,13 +77,13 @@ wk_name_list_vandal = {
 	female_names = {
 		# its own
 		3 = {
-			Amalafrida Eudocia
+			Amalafrida
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Alla Amalaberga Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida Egilona Ereleuva
-			Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho Mamica Matasuntha
-			Moico Ostrogotho Ragnahild Reciberga Sunilda Theodegotha Virko
+			Alla Amalaberga Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva Gaatha
+			Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho Ragnahild
+			Sunilda Theodegotha Virko
 		}
 	}
 	pat_grf_name_chance = 30
@@ -113,7 +114,7 @@ wk_name_list_burgundian = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
 			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
@@ -131,9 +132,9 @@ wk_name_list_burgundian = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida
-			Egilona Ereleuva Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho
-			Mamica Matasuntha Moico Ragnahild Reciberga Sunilda Theodegotha Virko
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ragnahild Sunilda
+			Theodegotha Virko
 		}
 	}
 	pat_grf_name_chance = 30
@@ -148,12 +149,13 @@ wk_name_list_burgundian = {
 # kings and princes of the fifth and sixth centuries. The culture adds the
 # Gothic list.
 # It takes in, at lower weight, the names of wk_name_list_gothic.
+# Houses: Fastida, king about 250, and Berig, who led Goths and Gepids from Scandza (Getica 25, 94).
 wk_name_list_gepid = {
 	dynasty_names = {
-		wk_dynn_fastiding wk_dynn_ardaricing
+		wk_dynn_fastiding wk_dynn_bering
 	}
 	cadet_dynasty_names = {
-		wk_dynn_fastiding wk_dynn_ardaricing
+		wk_dynn_fastiding wk_dynn_bering
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
@@ -164,7 +166,7 @@ wk_name_list_gepid = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
 			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
@@ -182,9 +184,9 @@ wk_name_list_gepid = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida
-			Egilona Ereleuva Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho
-			Mamica Matasuntha Moico Ostrogotho Ragnahild Reciberga Sunilda Theodegotha Virko
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
 		}
 	}
 	pat_grf_name_chance = 30
@@ -198,12 +200,13 @@ wk_name_list_gepid = {
 # Rugian names: the kings of Noricum in Eugippius' Life of Severinus and their
 # kin. The culture adds the Gothic list.
 # It takes in, at lower weight, the names of wk_name_list_gothic.
+# No Rugian is named before the fifth century; the houses are invented.
 wk_name_list_rugian = {
 	dynasty_names = {
-		wk_dynn_flacciting wk_dynn_feletheing
+		wk_dynn_hrodiling wk_dynn_austiling
 	}
 	cadet_dynasty_names = {
-		wk_dynn_flacciting wk_dynn_feletheing
+		wk_dynn_hrodiling wk_dynn_austiling
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
@@ -213,7 +216,7 @@ wk_name_list_rugian = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 			Ediulf Egathrax Eriulf Ermanaric Euric Fravitta Fritigern Gainas Gapt Geberic Gensimund
 			Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil Ildibad Lagariman
@@ -231,9 +234,9 @@ wk_name_list_rugian = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida
-			Egilona Ereleuva Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho
-			Mamica Matasuntha Moico Ostrogotho Ragnahild Reciberga Sunilda Theodegotha Virko
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
 		}
 	}
 	pat_grf_name_chance = 30
@@ -247,12 +250,13 @@ wk_name_list_rugian = {
 # Herulian names: Naulobatus of the third century, Rodulf of Jordanes, and the
 # Heruli in Roman service in Procopius. The culture adds the Gothic list.
 # It takes in, at lower weight, the names of wk_name_list_gothic.
+# Houses: Naulobatus, of the 260s, and an invented one.
 wk_name_list_herulian = {
 	dynasty_names = {
-		wk_dynn_naulobating wk_dynn_rodulfing
+		wk_dynn_naulobating wk_dynn_hariling
 	}
 	cadet_dynasty_names = {
-		wk_dynn_naulobating wk_dynn_rodulfing
+		wk_dynn_naulobating wk_dynn_hariling
 	}
 	dynasty_of_location_prefix = "dynnp_of"
 	male_names = {
@@ -263,7 +267,7 @@ wk_name_list_herulian = {
 		}
 		# from wk_name_list_gothic
 		1 = {
-			Achiulf Agila Alaric Alatheus Alavivus Amal Amalaric Ansila Aoric Ariaric Arimer Arpylas
+			Achiulf Agila Alaric Alatheus Alavivus Amalaric Ansila Aoric Ariaric Arimer Arpylas
 			Athal Athalaric Athanagild Athanaric Atharid Athaulf Augis Batwin Beremud Cniva Colias
 			Ediulf Egathrax Eraric Eriulf Ermanaric Euric Fravitta Frederic Fritigern Gainas Gapt
 			Geberic Gensimund Gesalec Gesimund Hagias Hermenegild Hisarnis Hulmul Hunimund Hunuil
@@ -277,9 +281,9 @@ wk_name_list_herulian = {
 	female_names = {
 		# from wk_name_list_gothic
 		1 = {
-			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Cixilo Duklida
-			Egilona Ereleuva Ermenberga Gaatha Galswintha Goiswintha Gudeliva Larissa Liuvigotho
-			Mamica Matasuntha Moico Ostrogotho Ragnahild Reciberga Sunilda Theodegotha Virko
+			Alla Amalaberga Amalafrida Amalasuintha Animais Anna Baddo Brunhild Duklida Ereleuva
+			Gaatha Galswintha Goiswintha Gudeliva Larissa Mamica Matasuntha Moico Ostrogotho
+			Ragnahild Sunilda Theodegotha Virko
 		}
 	}
 	pat_grf_name_chance = 30
