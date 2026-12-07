@@ -1,0 +1,11 @@
+﻿l_english:
+ # Cultures the mod adds. A culture's key is its adjective, _collective_noun
+ # names its people and _prefix begins a hybrid's name.
+ wk_isaurian: "Isaurian"
+ wk_isaurian_collective_noun: "Isaurians"
+ wk_isaurian_prefix: "Isauro"
+
+ # Name lists, by the stock of names each holds.
+ wk_name_list_latin: "Latin"
+ wk_name_list_greek: "Greek"
+ wk_name_list_isaurian: "Isaurian"

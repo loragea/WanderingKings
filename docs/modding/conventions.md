@@ -54,3 +54,18 @@ Vanilla images, icons and sounds are reused wherever they fit the period. A reus
 ## Validation
 
 The mod is checked with ck3-tiger. Where tiger lags behind the game and reports valid script, such as a token added in 1.21 that vanilla uses, the report is suppressed with a `# tiger-ignore(...)` comment as narrow as works (a key or text filter, a line or block before a whole file) that says why. A comment that follows the parentheses must not contain a comma.
+
+## Cultures
+
+The cultures, heritages and languages of 1 January 373 are defined in `common/culture`, one file per heritage group: `cultures/wk_<heritage>.txt` and the name lists in `name_lists/wk_<heritage>.txt`. A people the mod adds gets a `wk_` culture key, such as `wk_isaurian`. Where a vanilla culture stands for a people of 373, the mod keeps its key, so that vanilla content keyed on it keeps working, and redefines it whole in the mod's file for its heritage: the game takes the later definition of a culture. Each such file says what it changed from vanilla and why. Vanilla cultures that do not exist at the start stay as vanilla defines them, unused.
+
+| Vanilla culture | In | Changed |
+| --- | --- | --- |
+| `roman` | `wk_latin.txt` | traditions, name list, name order |
+| `greek` | `wk_greek.txt` | traditions, name list, name order |
+
+**Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`.
+
+**Name lists.** Given names are their own localization keys, shared with vanilla where vanilla has the name; the names vanilla lacks are in `localization/english/wk_culture_names_l_english.yml`, which a character history with the same name uses as well. Dynasty and house names of the lists are keyed `wk_dynn_<name>` in the same file. A list says in its comment where its names come from. A people with few attested names takes in, at lower weight, the names of the stock it shared, in the same list.
+
+**Roman names.** A late Roman was known by his nomen and cognomen, as Petronius Probus. The Latin and Greek cultures show the dynasty first (`name_order_convention = dynasty_always_first`), with nomina as dynasty names and cognomina as given names, and a cadet house takes a second nomen. The engine gives a dynasty one name for both sexes, so a woman shows the masculine nomen.

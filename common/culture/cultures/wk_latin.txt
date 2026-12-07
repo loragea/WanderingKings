@@ -1,0 +1,49 @@
+﻿# The Latin cultures of 1 January 373.
+#
+# roman is vanilla's key (common/culture/cultures/00_latin.txt), overridden
+# here whole, so that vanilla content keyed on culture:roman keeps working.
+# Changed from vanilla, and why:
+# - traditions: tradition_roman_legacy is given to no culture; the mod's
+#   legionary system takes its place once its innovations exist (issues #56 and
+#   #58 in the project repository). tradition_noble_adoption and the Silk and
+#   Silver tradition_roman_law (the medieval law of the later empire) are
+#   dropped. Roads to Power adds the Roman ceremonies: triumphs, chariot races
+#   and co-emperors, as Valentinian I and Gratian reign together in 373.
+# - name list: the Latin names of the fourth century, the nomen shown first.
+# Everything else is vanilla's.
+roman = {
+	color = { 0.8 0.1 0.1 }
+
+	ethos = ethos_bellicose
+	heritage = heritage_latin
+	language = language_latin
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_formation_fighting
+		tradition_legalistic
+		tradition_hereditary_hierarchy
+	}
+	dlc_tradition = {
+		trait = tradition_ep3_roman_ceremonies
+		requires_dlc_flag = roads_to_power
+	}
+
+	name_list = wk_name_list_latin
+	name_order_convention = dynasty_always_first
+
+	coa_gfx = { latin_group_coa_gfx western_coa_gfx }
+	building_gfx = { mediterranean_building_gfx }
+	clothing_gfx = { byzantine_clothing_gfx }
+	clothing_gfx = { italian_clothing_gfx western_clothing_gfx }
+	unit_gfx = { eastern_unit_gfx }
+	house_coa_frame = house_frame_22
+	house_coa_mask_offset = { 0.0 0.11 }
+	house_coa_mask_scale = { 0.85 0.85 }
+
+	ethnicities = {
+		85 = mediterranean
+		10 = mediterranean_fair_hair
+		5 = mediterranean_ginger
+	}
+}
