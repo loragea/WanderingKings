@@ -51,6 +51,16 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 
 Vanilla images, icons and sounds are reused wherever they fit the period. A reused file is copied under the mod's own name when the game looks a file up by key, and the script that uses it says where it came from.
 
+## Faiths
+
+The faiths and rites of 1 January 373 are defined in `common/religion`, one file per kind and religion, such as `faith_types/wk_christian_faiths.txt` and `rite_types/wk_christian_rites.txt`. Their state at the start, the main rite, the rites each faith holds and its tenets, is in `history/faiths/wk_<religion>.txt`, dated 373.1.1. The keys that province and character history use are in [faith-keys.md](faith-keys.md).
+
+A faith or rite the mod adds gets a `wk_` key. Where a vanilla faith stands for a body of 373 and vanilla content hangs on its key, the mod keeps the key and redefines the faith whole in its own file, saying what changed: the game takes the later definition of a faith. A rite type with a parent faith exists at every start unless it sets `create = no`, so vanilla's rites of a kept faith stay in it and are closed to conversion in the faith's history. Vanilla faiths that do not exist at the start stay defined and unused: a faith that no county or character follows counts as not yet founded, and nobody can convert to it (`history/faiths/_faith_history.info`).
+
+| Vanilla key | In | Changed |
+| --- | --- | --- |
+| `christian_faith` | `faith_types/wk_christian_faiths.txt` | the catholic church of 373: main rite, icon, holy sites, no holy order names; renamed in `localization/english/replace/wk_christian_faiths_l_english.yml`; its medieval rites closed to conversion in `history/faiths/wk_christianity.txt` |
+
 ## Validation
 
 The mod is checked with ck3-tiger. Where tiger lags behind the game and reports valid script, such as a token added in 1.21 that vanilla uses, the report is suppressed with a `# tiger-ignore(...)` comment as narrow as works (a key or text filter, a line or block before a whole file) that says why. A comment that follows the parentheses must not contain a comma.

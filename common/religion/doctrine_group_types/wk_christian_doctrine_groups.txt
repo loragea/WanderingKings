@@ -1,0 +1,36 @@
+﻿# Doctrine groups for the Christian bodies of 373.
+
+# Where a body stands in the dispute over how the Son relates to the Father:
+# of the same substance (Nicene), like in substance (Homoiousian), like
+# (Homoian), unlike (Eunomian). The positions lie on one line, so the group
+# counts the distance between two of them as divergence (doctrine values in
+# common/religion/doctrine_types/wk_christian_doctrines.txt). Shown with the
+# faith's special doctrines. A rite keeps its creed when it moves to another
+# faith of the same religion.
+wk_trinitarian_creed = {
+	category = special
+	divergence = sequence
+	doctrine_lock = religion
+
+	is_available_on_create = {
+		OR = {
+			has_doctrine = wk_doctrine_creed_homoousian
+			has_doctrine = wk_doctrine_creed_homoiousian
+			has_doctrine = wk_doctrine_creed_homoian
+			has_doctrine = wk_doctrine_creed_anomoean
+		}
+	}
+}
+
+# The party a rite of the catholic church belongs to. Hidden markers: they
+# carry the opinion between the rival parties, which the engine cannot express
+# as hostility because rites of one faith are always righteous to each other
+# (common/religion/doctrine_types/_doctrine_types.info). A rite or faith created in play does
+# not inherit its parent's party.
+wk_christian_party = {
+	category = not_creatable
+
+	is_available_on_create = {
+		always = no
+	}
+}

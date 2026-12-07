@@ -1,0 +1,70 @@
+﻿# The Christian faiths on 1 January 373 (common/religion/faith_types/wk_christian_faiths.txt).
+# Tenets that need By God Alone are ignored without it. Tenets of the fifth
+# century and later (the Christological ones of 451, scholasticism, purgatory,
+# the crusading tenets and the like) are left unknown.
+
+christian_faith = {
+	373.1.1 = {
+		# Valens' Homoians hold Constantinople, Antioch and Jerusalem.
+		main_rite = wk_homoian_rite
+
+		rites = {
+			wk_nicene_rite = {}
+			wk_homoian_rite = {}
+			wk_homoiousian_rite = {}
+			wk_persian_rite = {}
+			wk_armenian_rite = {}
+
+			# Vanilla's medieval rites keep this faith as parent, because
+			# vanilla script names them. Nobody can convert to them; no county
+			# or character of 373 follows them.
+			roman_rite = { enabled = no }
+			insular_celtic = { enabled = no }
+			mozarabic_church = { enabled = no }
+			ambrosian_rite = { enabled = no }
+			beneventan_rite = { enabled = no }
+			carolingian_christianity = { enabled = no }
+			byzantine_rite = { enabled = no }
+			georgian_rite = { enabled = no }
+			slavic_rite = { enabled = no }
+		}
+
+		permitted = {
+			tenet_communion
+			tenet_asceticism
+			tenet_anachoresis
+			tenet_vows_of_poverty
+			tenet_mortification_of_the_flesh
+			tenet_unrelenting_faith
+			tenet_apostolic_succession
+			tenet_divine_liturgy
+			tenet_dulia
+			tenet_philanthropia
+			tenet_love_thy_neighbour
+			tenet_acts_of_apostles
+			tenet_alexandrian_catechism
+			tenet_ritual_celebrations
+			tenet_legalism
+		}
+
+		prohibited = {
+			tenet_adoptionism
+			tenet_gnosticism
+			tenet_polyamory
+			tenet_natural_primitivism
+			tenet_simony
+		}
+
+		known = {
+			tenet_aniconism
+			tenet_esotericism
+			tenet_religious_legal_pronouncements
+			tenet_pacifism
+			tenet_adaptive
+			tenet_confession
+			tenet_original_sin
+			tenet_hyperdulia
+			tenet_holy_myron
+		}
+	}
+}

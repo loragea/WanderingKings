@@ -1,0 +1,155 @@
+﻿# Doctrines for the Christian bodies of 373. The groups are in
+# common/religion/doctrine_group_types/wk_christian_doctrine_groups.txt.
+
+##### Creed: the Trinitarian dispute
+
+# Divergence between two creeds is the difference of their values. The steps
+# are kept small enough that every rite of the catholic church stays below the
+# heresy threshold (65) at the start, while the Homoian and Nicene rites stand
+# furthest apart; tenets and doctrines add the rest. Every creed but the
+# Eunomian one counts the Eunomians evil: the other parties all condemned them.
+
+wk_doctrine_creed_homoousian = {
+	doctrine_group_type = wk_trinitarian_creed
+	icon = "special_doctrine_teachings_of_jesus"
+	index = 0
+	divergence = 0
+
+	piety_cost = {
+		value = faith_doctrine_cost_massive
+		if = {
+			limit = { rite_has_doctrine = wk_doctrine_creed_homoousian }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	special_parameters = {
+		hostility_level_override = {
+			wk_doctrine_creed_anomoean = evil
+		}
+	}
+}
+
+wk_doctrine_creed_homoiousian = {
+	doctrine_group_type = wk_trinitarian_creed
+	icon = "special_doctrine_teachings_of_jesus"
+	index = 1
+	divergence = 10
+
+	piety_cost = {
+		value = faith_doctrine_cost_massive
+		if = {
+			limit = { rite_has_doctrine = wk_doctrine_creed_homoiousian }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	special_parameters = {
+		hostility_level_override = {
+			wk_doctrine_creed_anomoean = evil
+		}
+	}
+}
+
+wk_doctrine_creed_homoian = {
+	doctrine_group_type = wk_trinitarian_creed
+	icon = "special_doctrine_teachings_of_jesus"
+	index = 2
+	divergence = 20
+
+	piety_cost = {
+		value = faith_doctrine_cost_massive
+		if = {
+			limit = { rite_has_doctrine = wk_doctrine_creed_homoian }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+
+	special_parameters = {
+		hostility_level_override = {
+			wk_doctrine_creed_anomoean = evil
+		}
+	}
+}
+
+wk_doctrine_creed_anomoean = {
+	doctrine_group_type = wk_trinitarian_creed
+	icon = "special_doctrine_teachings_of_jesus"
+	index = 3
+	divergence = 40
+
+	piety_cost = {
+		value = faith_doctrine_cost_massive
+		if = {
+			limit = { rite_has_doctrine = wk_doctrine_creed_anomoean }
+			multiply = faith_unchanged_doctrine_cost_mult
+		}
+	}
+}
+
+##### Party: the rival parties of the catholic church
+
+# "Same faith, different rite" opinion is how characters of the other rites
+# of the faith regard a character of this rite, and the popular opinion how
+# their counties regard him as ruler (the same keys tenet_communal_identity
+# uses, common/religion/tenet_types/00_tenet_types.txt). Twenty points is the
+# opinion of a hostile faith, ten of an astray one
+# (HOSTILITY_OPINION_EFFECTS, common/defines/00_defines.txt).
+
+# Persecuted in the East, the party of Rome and Alexandria, seen by the
+# Homoians as astray.
+wk_doctrine_party_nicene = {
+	doctrine_group_type = wk_christian_party
+	icon = "special_doctrine_default"
+	visible = no
+
+	character_modifier = {
+		name = wk_doctrine_party_nicene_opinion
+		same_faith_different_rite_opinion = -10
+		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
+		same_faith_different_rite_popular_opinion_add = -5
+	}
+}
+
+# The emperor's party in the East, which exiles the bishops of the others:
+# the Nicenes and the Homoiousians both count it hostile.
+wk_doctrine_party_homoian = {
+	doctrine_group_type = wk_christian_party
+	icon = "special_doctrine_default"
+	visible = no
+
+	character_modifier = {
+		name = wk_doctrine_party_homoian_opinion
+		same_faith_different_rite_opinion = -20
+		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
+		same_faith_different_rite_popular_opinion_add = -10
+	}
+}
+
+# The middle party, courted by the Nicenes and pressed by the Homoians.
+wk_doctrine_party_homoiousian = {
+	doctrine_group_type = wk_christian_party
+	icon = "special_doctrine_default"
+	visible = no
+
+	character_modifier = {
+		name = wk_doctrine_party_homoiousian_opinion
+		same_faith_different_rite_opinion = -10
+		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
+		same_faith_different_rite_popular_opinion_add = -5
+	}
+}
+
+# Once it forms its own church, the Nicenes count it hostile.
+wk_doctrine_party_apollinarian = {
+	doctrine_group_type = wk_christian_party
+	icon = "special_doctrine_default"
+	visible = no
+
+	character_modifier = {
+		name = wk_doctrine_party_apollinarian_opinion
+		same_faith_different_rite_opinion = -20
+		# tiger-ignore(key=missing-item, text="same_faith_different_rite_popular_opinion") a modifier vanilla's tenet_communal_identity uses
+		same_faith_different_rite_popular_opinion_add = -10
+	}
+}
