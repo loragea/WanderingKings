@@ -7,9 +7,17 @@
  wk_british: "British"
  wk_british_collective_noun: "Britons"
  wk_british_prefix: "Brito"
+ wk_moorish: "Moorish"
+ wk_moorish_collective_noun: "Moors"
+ wk_moorish_prefix: "Mauro"
+ wk_garamantian: "Garamantian"
+ wk_garamantian_collective_noun: "Garamantes"
+ wk_garamantian_prefix: "Garamanto"
 
  # Name lists, by the stock of names each holds.
  wk_name_list_latin: "Latin"
  wk_name_list_greek: "Greek"
  wk_name_list_isaurian: "Isaurian"
  wk_name_list_british: "British"
+ wk_name_list_moorish: "Moorish"
+ wk_name_list_syrian: "Syrian"
