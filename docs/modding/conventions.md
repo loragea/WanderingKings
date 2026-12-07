@@ -68,6 +68,8 @@ The cultures, heritages and languages of 1 January 373 are defined in `common/cu
 | `basque` | `wk_iberian.txt` | traditions |
 | `assyrian` | `wk_syriac.txt` | traditions, name list, ethnicities; named Syrian |
 
+**Languages.** A language the mod adds is in `common/culture/pillars/wk_languages.txt`: `wk_language_gothic`, the East Germanic tongue of the Goths and their kin, whom vanilla gives the Central Germanic language.
+
 **Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`, without being redefined where nothing else changes: `remenkimi` is Coptic, `hebrew` Jewish and `bavlim` Babylonian Jewish.
 
 **Name lists.** Given names are their own localization keys, shared with vanilla where vanilla has the name; the names vanilla lacks are in `localization/english/wk_culture_names_l_english.yml`, which a character history with the same name uses as well. Dynasty and house names of the lists are keyed `wk_dynn_<name>` in the same file. A list says in its comment where its names come from. A people with few attested names takes in, at lower weight, the names of the stock it shared, in the same list.

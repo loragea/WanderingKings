@@ -1,0 +1,24 @@
+﻿# Languages the mod adds. Each follows vanilla's pattern in
+# common/culture/pillars/00_language.txt.
+
+# Gothic, the East Germanic language Ulfila wrote down. The Vandals, Gepids
+# and the other East Germanic peoples spoke it too (Procopius, Wars 3.2.5).
+# Vanilla gives its gothic culture the Central Germanic language of the
+# Langobards and Suebi.
+wk_language_gothic = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = wk_language_gothic
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = wk_language_gothic }
+			multiply = 10
+		}
+	}
+
+	color = gothic
+}
