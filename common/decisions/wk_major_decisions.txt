@@ -6,9 +6,11 @@
 # From common/decisions/80_major_decisions.txt. A tribal vassal who feudalizes
 # after his liege gets bonus cities and temples when the liege's culture is in a
 # later era than his own. Vanilla checks the three medieval eras; the mod adds
-# its antique era, Late Antiquity, so that a Gothic vassal of a Roman liege in
-# 373 gets the bonus (WK-PM docs/systems/technology-eras.md). The rest is
-# vanilla's.
+# its antique era, Late Antiquity, so that a tribal vassal of a feudal liege in
+# that era, such as an Arab chief under the Persian King of Kings, gets the
+# bonus (WK-PM docs/systems/technology-eras.md). The decision is shown only
+# under a feudal, clan or Japanese feudal liege, so it never applies under the
+# administrative Roman emperors. The rest is vanilla's.
 convert_to_feudalism_liege_converted_decision = {
 	picture = {
 		trigger = {
