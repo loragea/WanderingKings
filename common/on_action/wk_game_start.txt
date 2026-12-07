@@ -3359,8 +3359,14 @@ on_game_start_after_lobby = {
 			trigger_event = gdp_merchant.1004
 		}
 
-		every_independent_ruler = {
-			# Treasury setup for any government using treasury
+		# Treasury setup for any government using treasury
+		# Includes vassals whose liege doesn't use treasury, as they may set the budgets for their part of the realm
+		every_ruler = {
+			limit = {
+				has_treasury = yes
+				# tiger-ignore(key=unknown-field, text="`is_treasury_budget_controller`") a 1.21.1 trigger that vanilla uses here
+				is_treasury_budget_controller = yes
+			}
 			tgp_treasury_setup_effect = yes
 		}
 
