@@ -1,0 +1,44 @@
+﻿# The Goidelic cultures of 1 January 373.
+#
+# irish is vanilla's key (common/culture/cultures/00_goidelic.txt), overridden
+# here whole. Changed from vanilla, and why: Ireland in 373 has no monasteries
+# and no trading towns, so vanilla's monastic communities and maritime
+# mercantilism go; the Scots raided Britain by sea in 367 (Ammianus 27.8.5),
+# so with The Northern Lords they are coastal warriors, without it seafarers.
+# Everything else is vanilla's.
+irish = {
+	color = hsv { 0.43 0.86 0.61 }
+
+	ethos = ethos_courtly
+	heritage = heritage_goidelic
+	language = language_goidelic
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_pastoralists
+		tradition_poetry
+		tradition_polygamous
+	}
+	dlc_tradition = {
+		trait = tradition_fp1_coastal_warriors
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_seafaring
+	}
+
+	name_list = name_list_irish
+
+	coa_gfx = { irish_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	house_coa_frame = house_frame_24
+	house_coa_mask_offset = { 0.0 0.055 }
+	house_coa_mask_scale = { 0.9 0.9 }
+
+	ethnicities = {
+		5 = caucasian_blond
+		30 = caucasian_ginger
+		35 = caucasian_brown_hair
+		30 = caucasian_dark_hair
+	}
+}

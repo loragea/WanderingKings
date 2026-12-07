@@ -63,6 +63,9 @@ The cultures, heritages and languages of 1 January 373 are defined in `common/cu
 | --- | --- | --- |
 | `roman` | `wk_latin.txt` | traditions, name list, name order |
 | `greek` | `wk_greek.txt` | traditions, name list, name order |
+| `pictish` | `wk_brythonic.txt` | traditions |
+| `irish` | `wk_goidelic.txt` | traditions |
+| `basque` | `wk_iberian.txt` | traditions |
 
 **Localization.** The names of the mod's cultures and languages are in `localization/english/wk_cultures_l_english.yml`: the key is the adjective, `_collective_noun` the people and `_prefix` the first part of a hybrid's name. A vanilla culture or heritage whose name is wrong for 373 is renamed in `localization/english/replace/wk_cultures_l_english.yml`.
 

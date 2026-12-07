@@ -1,0 +1,69 @@
+﻿# Name lists of the mod's cultures. Each list says where its names come from;
+# docs/history/peoples-373*.md in the project's research repository holds the
+# peoples. Names are localization keys, shared with vanilla where vanilla has
+# them; the rest are in localization/english/wk_culture_names_l_english.yml.
+
+# British names: the Celtic names of Roman Britain's inscriptions and tablets
+# and of the sub-Roman Britons of Patrick, Gildas and the early inscribed
+# stones (Brigomaglos, Voteporix, Catamanus). The culture adds the Latin list,
+# since Britons of the province bore Latin names as often (Patrick, son of
+# Calpurnius, son of Potitus).
+# It takes in, at lower weight, the names of wk_name_list_latin.
+# The British houses are invented, in the patronymic form of the founder's name.
+wk_name_list_british = {
+	dynasty_names = {
+		wk_dynn_cunedding wk_dynn_vortigerning wk_dynn_coroticing wk_dynn_ambrosing
+		wk_dynn_maglocuning wk_dynn_catamaning wk_dynn_brigomagling wk_dynn_cuneglasing
+	}
+	cadet_dynasty_names = {
+		wk_dynn_cunedding wk_dynn_vortigerning wk_dynn_coroticing wk_dynn_ambrosing
+		wk_dynn_maglocuning wk_dynn_catamaning wk_dynn_brigomagling wk_dynn_cuneglasing
+	}
+	dynasty_of_location_prefix = "dynnp_of"
+	male_names = {
+		# its own
+		3 = {
+			Ambrosius Brigomaglos Bruccius Calpurnius Cantiorix Caratacus Carausius Catamanus
+			Catavignus Coroticus Cunedag Cuneglasus Cunocennus Cunovalus Docco Docilianus Dubricius
+			Fastidius Gildas Iltutus Maglocunus Patricius Pelagius Potitus Riothamus Samson Senacus
+			Senicianus Senomaglus Tigernus Vinisius Vinnemaglus Vitalinus Vortigern Vortimer
+			Vortiporius Voteporix
+		}
+		# from wk_name_list_latin
+		1 = {
+			Ablabius Adelphius Aemilianus Agorius Albinus Alypius Amantius Anatolius Antoninus
+			Apronianus Arcadius Asterius Ausonius Avitus Bassus Bonifatius Caecilianus Candidianus
+			Castorius Celsinus Censorinus Cerealis Claudianus Constantine Constantius Crispinus
+			Dalmatius Damasus Decentius Dexter Dometius Donatus Dulcitius Equitius Eugenius Eusebius
+			Eutropius Exuperius Faustinus Faustus Felix Firminus Flavianus Florentius Fortunatianus
+			Gallus Gaudentius Gratian Hesperius Hilarius Honoratus Honorius Hymetius Innocentius
+			Januarius Jovian Jovinus Julian Justinus Lampadius Laurentius Leo Liberius Lucillianus
+			Lupicinus Mamertinus Marcellinus Marcellus Martinianus Maternus Maximinus Maximus
+			Nebridius Nectarius Olybrius Orfitus Palladius Pancratius Paulinus Philippus Placidus
+			Postumianus Praetextatus Primus Priscillianus Probinus Probus Proculus Remigius Romanus
+			Rufinus Rusticus Sabinus Sallustius Saturninus Sebastianus Secundus Severus Silvanus
+			Simplicius Siricius Syagrius Symmachus Tertullus Theodorus Ursicinus Ursinus Ursulus
+			Valens Valentinian Valerianus Venustus Victor Victorinus Vincentius Vitalianus Viventius
+			Volusianus
+		}
+	}
+	female_names = {
+		# its own
+		3 = {
+			Boudica Cartimandua Enica Regina Senovara Tancorix Velvinna
+		}
+		# from wk_name_list_latin
+		1 = {
+			Aemilia Albina Antonia Aquilina Asella Avita Blaesilla Caecilia Constantia Constantina
+			Demetrias Eustochium Eutropia Fabiola Faltonia Fausta Felicitas Furia Galla Helena Julia
+			Juliana Justina Laeta Lea Licinia Lucina Marcella Marina Maxima Melania Paula Paulina
+			Perpetua Placidia Principia Proba Rufina Serena Severa Sulpicia Titiana Valeria Victoria
+		}
+	}
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	pat_grm_name_chance = 30
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+}

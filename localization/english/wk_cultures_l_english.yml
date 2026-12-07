@@ -4,8 +4,12 @@
  wk_isaurian: "Isaurian"
  wk_isaurian_collective_noun: "Isaurians"
  wk_isaurian_prefix: "Isauro"
+ wk_british: "British"
+ wk_british_collective_noun: "Britons"
+ wk_british_prefix: "Brito"
 
  # Name lists, by the stock of names each holds.
  wk_name_list_latin: "Latin"
  wk_name_list_greek: "Greek"
  wk_name_list_isaurian: "Isaurian"
+ wk_name_list_british: "British"
