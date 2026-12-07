@@ -1,0 +1,171 @@
+﻿# The Christian faiths of 373: the catholic church, whose contesting parties
+# and regional churches are rites (common/religion/rite_types/wk_christian_rites.txt),
+# and the communions that keep their own hierarchy outside it. Their state at
+# the start is in history/faiths/wk_christianity.txt.
+
+# The catholic church of 373. Overrides vanilla's christian_faith
+# (common/religion/faith_types/00_faith_types.txt) by key: vanilla content
+# hangs on this key, among it the block on creating a head of faith before
+# the Great Schism (can_create_spiritual_head_of_faith_title_trigger), the
+# clergy's dress by culture for a rite without an eastern or western
+# classification (portrait_christian_faith_orthodox_trigger), and the faiths
+# that name it as their origin, catholic and orthodox. Changed from vanilla:
+# the main rite, the icon, the holy sites, and no medieval holy order names.
+# Vanilla's medieval rites keep this faith as parent and are disabled at 373
+# in its history.
+christian_faith = {
+	main_rite = wk_homoian_rite
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 1 0.6 0.0 }
+		icon = custom_faith_chi_rho
+		graphical_faith = "orthodox_gfx"
+		# The bishop of Rome heads his own rite, the Nicene, ahead of its
+		# metropolitans. No title heads the faith: the emperor decides between
+		# the parties.
+		head_of_rite = k_papal_state
+	}
+
+	# The apostolic sees and the new capital. The Homoians hold three at the
+	# start, so the main rite stays with them until the Nicenes hold as many.
+	eminent_holy_sites = {
+		jerusalem
+		rome
+		constantinople
+	}
+
+	holy_sites = {
+		antioch
+		alexandria
+	}
+
+	doctrines = {
+		special_doctrine_ecumenical_christian
+		special_doctrine_has_clerical_electors
+	}
+
+	localization = { # Utilizes the 'West Christian' Saints, as vanilla does
+		#FertilityGod
+		FertilityGodName = west_christian_fertility_god_name
+		FertilityGodNamePossessive = west_christian_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_SHE
+		FertilityGodHerHis = CHARACTER_HERHIS_HER
+		FertilityGodHerHim = CHARACTER_HERHIM_HER
+
+		#WealthGod
+		WealthGodName = west_christian_wealth_god_name
+		WealthGodNamePossessive = west_christian_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = west_christian_household_god_name
+		HouseholdGodNamePossessive = west_christian_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#KnowledgeGod
+		KnowledgeGodName = west_christian_knowledge_god_name
+		KnowledgeGodNamePossessive = west_christian_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+		#WarGod
+		WarGodName = west_christian_war_god_name
+		WarGodNamePossessive = west_christian_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WaterGod
+		WaterGodName = west_christian_water_god_name
+		WaterGodNamePossessive = west_christian_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM
+	}
+}
+
+# The Novatians: a rigorist church since 251, Nicene in doctrine, with its own
+# bishops in many cities; strongest in Phrygia and Paphlagonia. A federation
+# of bishops with no single head.
+wk_novatian = {
+	main_rite = wk_novatian
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.4 0.55 0.8 }
+		icon = custom_faith_dove
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Constantinople, where they keep a bishop of their own; Rome, Novatian's
+	# city; Pazus, where their Phrygian bishops met in synod.
+	eminent_holy_sites = {
+		constantinople
+		rome
+	}
+
+	holy_sites = {
+		wk_pazus
+	}
+
+	doctrines = {
+		doctrine_no_head
+	}
+}
+
+# The Donatists: the majority church of Numidia, with its own bishop of
+# Carthage, who rebaptize converts from the catholic church. The bishop of
+# Carthage is their primate, so the faith may raise a head.
+wk_donatist = {
+	main_rite = wk_donatist
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.25 0.55 0.35 }
+		icon = custom_faith_lamb
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Carthage, their primate's see; Bagai, the shrine of the martyrs of 347.
+	eminent_holy_sites = {
+		carthage_adoptionist
+	}
+
+	holy_sites = {
+		wk_bagai
+	}
+}
+
+# The Eunomians (Anomoeans): a small, learned communion with its own bishops,
+# condemned by every other party. No single head.
+wk_eunomian = {
+	main_rite = wk_eunomian
+
+	faith_details = {
+		religion = christianity_religion
+		color = { 0.45 0.3 0.6 }
+		icon = christianity_anchored_cross_01
+		graphical_faith = "orthodox_gfx"
+	}
+
+	# Constantinople, near which Eunomius lives; Cyzicus, his see; Antioch,
+	# where Aetius was made deacon.
+	eminent_holy_sites = {
+		constantinople
+	}
+
+	holy_sites = {
+		wk_cyzicus
+		antioch
+	}
+
+	doctrines = {
+		doctrine_no_head
+	}
+}

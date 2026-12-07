@@ -1,0 +1,60 @@
+﻿# Holy sites of the separate Christian communions of 373 where vanilla has
+# none in the place (common/religion/faith_types/wk_christian_faiths.txt).
+# Modifiers on the scale of vanilla's lesser Christian sites.
+
+# Pazus, near the sources of the Sangarius in Phrygia, where the Novatian
+# bishops met in synod.
+wk_pazus = {
+	county = c_pacatiana
+
+	county_holder_character_modifier = {
+		piety_level_impact_mult = 0.05
+	}
+
+	faith_character_modifier = {
+		monthly_piety_gain_mult = 0.05
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		monthly_piety_gain_mult = 0.01
+	}
+}
+
+# Bagai in Numidia, the shrine of the Donatist martyrs of 347.
+wk_bagai = {
+	county = c_bilizma
+	barony = b_baghaya
+
+	county_holder_character_modifier = {
+		dread_baseline_add = 3
+	}
+
+	faith_character_modifier = {
+		same_faith_opinion = 5
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		same_faith_opinion = 0.5
+	}
+}
+
+# Cyzicus on the Propontis, Eunomius' see.
+wk_cyzicus = {
+	county = c_nikaea
+	barony = b_kyzikos
+
+	county_holder_character_modifier = {
+		learning = 1
+	}
+
+	faith_character_modifier = {
+		learning_per_piety_level = 1
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		monthly_piety_gain_mult = 0.01
+	}
+}

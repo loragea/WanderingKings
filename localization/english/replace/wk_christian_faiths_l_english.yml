@@ -1,0 +1,8 @@
+﻿l_english:
+ # christian_faith is the catholic church of 373, of which the parties are
+ # rites; vanilla names it for the Council of Chalcedon (451).
+ christian_faith: "Catholic Church"
+ christian_faith_adj: "Catholic"
+ christian_faith_adherent: "Catholic"
+ christian_faith_adherent_plural: "Catholics"
+ christian_faith_desc: "The one church of the empire and of the Christian peoples beyond it, in communion from Rome to Seleucia-Ctesiphon. Every party claims to be it, and which party holds a city's churches depends on its bishop and on the emperor."
