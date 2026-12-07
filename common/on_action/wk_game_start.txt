@@ -21,9 +21,10 @@
 # characters, the Norse adventurer events, Japanese and Korean setup, historical
 # house relations and blocs, Guelphs and Ghibellines, historical merchant
 # companies, monastic and military orders, the Hungarian migration rule, the
-# Ruler of Munster and Norman conquest rules, achievements, the easter-egg duel,
-# and debug portraits. The mod's own start setup (acceptance, regencies,
-# modifiers and the like) is added here as the 373 history is written.
+# Ruler of Munster and Norman conquest rules, achievements, the historical
+# regalia and court artifacts, the easter-egg duel, and debug portraits. The
+# mod's own start setup (acceptance, regencies, modifiers and the like) is added
+# here as the 373 history is written.
 
 # ck3-tiger does not yet know these 1.21 script tokens, which vanilla uses
 # throughout. Only its unknown-field reports that name them are suppressed, and
@@ -3477,9 +3478,13 @@ on_game_start_after_lobby = {
 	events = {
 		# Starting holy-site relics; since 1.20 a holy site without one is inactive.
 		historical_artifacts.0050
-		# Court artifacts for every royal court; its title-specific parts test that the title is held.
-		# tiger-ignore(key=strict-scopes) the artifact effects test that scope:inspiration_sponsor exists
-		historical_artifacts.0023
+		# Cut from vanilla: historical_artifacts.0023. Besides the starting banners
+		# and relics of royal courts, it gives regalia to the holders of vanilla's
+		# titles, which at 373 would hand Valens the Crown of Justinian and the
+		# Pentapyrgion and the Bishop of Rome the papal tiara. Three of its Persian
+		# artifacts test that a kingdom exists rather than that it is held, and
+		# fail at 373, where those kingdoms have no holder. The mod's own artifact
+		# setup will give the courts of 373 their banners and treasures.
 		# Coronations: crowns for crowned rulers who lack one.
 		coronation_events.0302
 	}
