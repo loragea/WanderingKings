@@ -40,6 +40,9 @@ The mod does not use `replace_path` in `descriptor.mod`: it hides whole vanilla 
 | Key | In | Value | Reason |
 | --- | --- | --- | --- |
 | `NCulture.FIRST_ERA_START_YEAR` | `common/defines/wk_defines.txt` | 1 (vanilla 476) | A bookmark dated before this year hangs the game at "Initializing Game". The mod's first era starts with the calendar, as the tribal era does. |
+| `building_holding_early_medieval_trigger` | `common/scripted_triggers/wk_building_requirement_triggers.txt` | asks for Late Antiquity | The second tier of the holding districts opens with the mod's antique era, in which the empires of 373 start. |
+
+A key redefined in a later file replaces vanilla's for scripted triggers, script values, men-at-arms types and decisions, so these copy only the entry they change, whole, and mark the change.
 
 ## Localization
 
