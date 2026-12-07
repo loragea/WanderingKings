@@ -4,13 +4,13 @@ This doc says how the mod's script is named, laid out and localized, and how it 
 
 ## The `wk_` prefix
 
-Every key the mod adds starts with `wk_`: bookmarks and bookmark groups, events and their namespaces, scripted effects and triggers, script values, modifiers, flags and variables, on_actions, localization keys, and new titles, cultures, faiths, dynasties and characters. A vanilla key the mod changes keeps its vanilla name.
+Every key the mod adds starts with `wk_`: bookmarks and bookmark groups, events and their namespaces, scripted effects and triggers, script values, modifiers, flags and variables, on_actions, localization keys, and new titles, cultures, faiths, dynasties and characters. A vanilla key the mod changes keeps its vanilla name. Character first names are the one exception: a name's localization key is the name itself, as vanilla's are, because culture name lists share those keys ([history-files.md](history-files.md)).
 
 The prefix keeps the mod's keys apart from vanilla's and from other mods', so that a vanilla update cannot collide with them.
 
 ## File names
 
-- A new file is named `wk_<subject>.txt` (or `.yml`, `.gui`, `.dds`), in the folder where the game reads its kind, for example `common/bookmarks/bookmarks/wk_bookmarks.txt`.
+- A new file is named `wk_<subject>.txt` (or `.yml`, `.gui`, `.dds`), in the folder where the game reads its kind, for example `common/bookmarks/bookmarks/wk_bookmarks.txt`. History files go in a subfolder `wk/` of their history folder, named by region, as [history-files.md](history-files.md) sets out.
 - A file that carries a vanilla file's name replaces that file whole. The mod does this only on purpose, and every such file is listed below with its reason.
 - Files are UTF-8 with a byte-order mark, as vanilla's are, and indented with tabs.
 
@@ -18,7 +18,7 @@ The prefix keeps the mod's keys apart from vanilla's and from other mods', so th
 
 Change as little of vanilla as works, so that game updates and DLC keep working. In order of preference:
 
-1. **Add, do not replace.** Most databases take new keys from any file. Title history from several files is added together, so a mod file can add a dated entry to a vanilla title without replacing vanilla's history file (`history/titles/wk_dead_holders_373.txt` does this).
+1. **Add, do not replace.** Most databases take new keys from any file. Province and title history from several files is added together, so a mod file can add an entry to a vanilla province or title without replacing vanilla's history file. How the entries combine, and which wins, is in [history-files.md](history-files.md).
 2. **Hook in.** To add to a vanilla on_action, give it an `on_actions = { wk_... }` entry in a `wk_` file and put the effects in the mod's own on_action, as `common/on_action/_on_actions.info` describes.
 3. **Override one key.** Where a database lets a later definition of a key replace the earlier one, redefine only that key in a `wk_` file.
 4. **Override the file.** Only where none of the above can work. Copy into the mod only what it keeps, and say in the file why each kept part stays.
